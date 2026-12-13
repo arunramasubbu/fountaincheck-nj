@@ -524,3 +524,22 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 .our-solution { margin-top: var(--s4); padding: var(--s4) var(--s5); border: 1.5px solid var(--green); border-radius: 16px; background: #fff; }
 .our-solution p { margin: 0 0 var(--s3); font-size: 1.1rem; }
 .big-btn { font-size: 1.1rem; padding: 15px 28px; }
+
+/* ---- one consistent background on every page; color lives in cards and type ---- */
+main section.block, main section.page-head, .story-steps .step { background: var(--paper) !important; color: var(--ink); }
+main section.block.grain::after { display: none; }
+.bg-blue .big-text, .bg-blue .big-text b { color: var(--blue); }
+.bg-blue .kicker { color: var(--green); }
+.bg-blue .reveal .w { opacity: var(--o, .22); }
+.bg-blue .btn.light { background: var(--blue); color: #fff; }
+.wavy { background-image: linear-gradient(var(--paper), var(--paper)), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6' viewBox='0 0 16 6'%3E%3Cpath d='M0 3q4-4 8 0t8 0' fill='none' stroke='%231d6d0d' stroke-width='1.8'/%3E%3C/svg%3E"); }
+.hl { background-image: linear-gradient(transparent 58%, rgba(127, 201, 104, .5) 58%, rgba(127, 201, 104, .5) 92%, transparent 92%); }
+.bg-navy h2, .bg-navy h3 { color: var(--ink); }
+.bg-navy .lede, .bg-navy .note { color: var(--ink-soft); }
+.bg-navy a:not(.tile):not(.btn) { color: var(--blue); }
+.tile.t-white { border: 1.5px solid #d6dfec; }
+
+/* homepage: every section is a full-screen slide that slides in */
+.slides > section.block { min-height: 100vh; display: flex; align-items: center; }
+.slides > section.block > .wrap { width: 100%; }
+@media (max-width: 860px) { .slides > section.block { min-height: 0; } }
