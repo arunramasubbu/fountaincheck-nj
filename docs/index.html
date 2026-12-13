@@ -4,262 +4,221 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FountainCheck NJ</title>
+  <script>try{if(sessionStorage.getItem("fc-wipe")){document.documentElement.classList.add("arrive");sessionStorage.removeItem("fc-wipe")}}catch(e){}</script>
   <meta name="description" content="New Jersey tests every school fountain for lead. We make the results findable, comparable and checkable.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c5 7 9 11.5 9 16.5A9 9 0 0 1 7 19.5C7 14.5 11 10 16 3z' fill='%231b1320'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#1B4079">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FountainCheck NJ">
+  <meta property="og:title" content="FountainCheck NJ: Is there lead in your school's water?">
+  <meta property="og:description" content="New Jersey tests every school fountain for lead. We make the results findable, comparable and checkable.">
+  <meta property="og:url" content="https://arunramasubbu.github.io/fountaincheck-nj/">
+  <meta property="og:image" content="https://arunramasubbu.github.io/fountaincheck-nj/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FountainCheck NJ logo and the headline: Is there lead in your NJ school's water?">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FountainCheck NJ: Is there lead in your school's water?">
+  <meta name="twitter:description" content="New Jersey tests every school fountain for lead. We make the results findable, comparable and checkable.">
+  <meta name="twitter:image" content="https://arunramasubbu.github.io/fountaincheck-nj/img/og.png">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="sr-only" href="#explore">Skip to the school map</a>
-
+<a class="skip" href="#main">Skip to content</a>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="./">
-      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c5 7 9 11.5 9 16.5A9 9 0 0 1 7 19.5C7 14.5 11 10 16 3z" fill="#1b1320"/><circle cx="12.5" cy="19" r="2.2" fill="#ffdf4f"/></svg>
-      FountainCheck NJ
-    </a>
+    <a class="brand" href="./"><img src="img/logo.svg" alt="" width="46" height="46">FountainCheck NJ</a>
     <nav class="nav" aria-label="Main">
-      <a href="#problem">The problem</a>
-      <a href="#numbers">The numbers</a>
-      <a href="methods.html">Methods &amp; data</a>
-      <a class="cta" href="#explore">Find a school</a>
+      <a href="./">Home</a><a href="problem.html">The Problem</a><a href="map.html">Explore Map</a><a href="methods.html">Methods &amp; Data</a><a href="about.html">About Us</a>
     </nav>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span></span></button>
   </div>
 </header>
+<div class="sheet-backdrop" hidden></div>
+<nav class="sheet" id="sheet" aria-label="Menu" hidden data-lenis-prevent>
+  <button class="close" type="button" aria-label="Close menu">&times;</button>
+  <a href="./">Home</a><a href="problem.html">The Problem</a><a href="map.html">Explore Map</a><a href="methods.html">Methods &amp; Data</a><a href="about.html">About Us</a>
+</nav>
 
-<main>
-  <!-- 1. Hero -->
-  <section class="hero bg-yellow" aria-labelledby="hero-h">
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="hero" aria-labelledby="hero-h">
+    <canvas id="spray" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="hero-copy">
-        <h1 id="hero-h">Is there lead in your school&rsquo;s <span class="serif">water?</span></h1>
+        <h1 id="hero-h">Is there lead in your <span class="nj">NJ</span> school&rsquo;s <span class="wave-word"><span class="serif">water?</span><span class="wave-line" aria-hidden="true"><svg viewBox="0 0 400 24" preserveAspectRatio="none"><g><path class="w1" pathLength="1" d="M2 13 C 14 4, 30 3, 50 12 S 84 22, 100 12 S 134 3, 150 12 S 186 22, 200 12 S 234 3, 250 12 S 284 22, 300 12 S 334 3, 350 12 S 386 22, 398 13"/><path class="w2" pathLength="1" d="M4 17 C 16 9, 32 8, 50 16 S 84 24, 100 16 S 134 8, 150 16 S 186 24, 200 16 S 234 8, 250 16 S 284 24, 300 16 S 334 8, 350 16 S 386 24, 396 17"/></g></svg></span></span></h1>
         <p class="lede">New Jersey tests every school fountain for lead. We make the results findable, comparable and checkable.</p>
-        <form class="search" role="search" data-search="hero" autocomplete="off">
+        <form class="search" role="search" id="heroSearchForm" autocomplete="off">
           <label class="sr-only" for="heroSearch">School, district or town</label>
           <input id="heroSearch" type="search" placeholder="School, district or town" aria-autocomplete="list" aria-controls="heroSuggest" aria-expanded="false">
-          <button type="submit">Find</button>
+          <button class="btn" type="submit">Find</button>
           <ul class="suggest" id="heroSuggest" role="listbox" hidden></ul>
         </form>
         <p class="small" style="margin-top:14px">Results reflect the most recent posted test, not current water quality.</p>
       </div>
-      <div class="hero-map">
-        <div id="heroMap" role="img" aria-label="Map of New Jersey with a dot for every public school"></div>
-        <div class="hero-legend" aria-hidden="true">
-          <span><i class="dot ex"></i>District reported outlets over 15 ppb</span>
-          <span><i class="dot ok"></i>None reported</span>
-          <span><i class="dot na"></i>No state record found</span>
-        </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 460">
+          <!-- thin-line geometry that draws itself in -->
+          <polygon class="draw" pathLength="1" style="--d:.1s" points="397,210 303.5,371.9 116.5,371.9 23,210 116.5,48.1 303.5,48.1" transform="rotate(-10 210 210)" fill="none" stroke="#1B4079" stroke-opacity=".22" stroke-width="1.2"/>
+          <circle class="draw" pathLength="1" style="--d:.35s" cx="210" cy="206" r="164" fill="none" stroke="#1D6D0D" stroke-opacity=".35" stroke-width="1.2"/>
+          <ellipse class="draw" pathLength="1" style="--d:.7s" cx="210" cy="418" rx="204" ry="38" fill="none" stroke="#1B4079" stroke-opacity=".35" stroke-width="1.2"/>
+          <ellipse class="draw" pathLength="1" style="--d:.95s" cx="210" cy="416" rx="148" ry="26" fill="none" stroke="#1B4079" stroke-opacity=".45" stroke-width="1.2"/>
+          <ellipse class="draw" pathLength="1" style="--d:1.2s" cx="210" cy="414" rx="92" ry="15" fill="none" stroke="#1D6D0D" stroke-opacity=".55" stroke-width="1.2"/>
+          <!-- the fountain -->
+          <rect x="148" y="400" width="124" height="16" rx="8" fill="#0E2347"/>
+          <path d="M178 236 H242 L252 402 H168 Z" fill="#1B4079"/>
+          <path d="M210 236 H242 L252 402 H210 Z" fill="#fff" opacity=".08"/>
+          <line x1="210" y1="290" x2="210" y2="392" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+          <circle cx="210" cy="263" r="10" fill="#fff" opacity=".92"/>
+          <circle cx="210" cy="263" r="15" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+          <path d="M118 192 H302 L286 238 H134 Z" fill="#1D6D0D"/>
+          <path d="M210 192 H302 L286 238 H210 Z" fill="#000" opacity=".12"/>
+          <rect x="108" y="182" width="204" height="14" rx="7" fill="#155209"/>
+          <ellipse cx="210" cy="189" rx="88" ry="4" fill="#CFE0F5"/>
+          <ellipse cx="196" cy="189.5" rx="7" ry="1.6" fill="#0E2347" opacity=".5"/>
+          <path d="M236 184 V170 a7 7 0 0 1 14 0 V184 Z" fill="#0E2347"/>
+          <circle id="nozzle" cx="243" cy="164" r="1" fill="none"/>
+          <circle id="basinTarget" cx="176" cy="189" r="1" fill="none"/>
+          <!-- shown instead of the animation when reduced motion is on -->
+          <path class="static-arc" d="M243 163 C 238 100, 192 96, 178 184" fill="none" stroke="#1B4079" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="0.1 9"/>
+        </svg>
       </div>
     </div>
+    <a class="scroll-cue" href="#problem-teaser"><span class="drop"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>Scroll</a>
   </section>
 
-  <!-- 2. The problem -->
-  <section class="block dotgrid" id="problem" aria-labelledby="problem-h">
+  <!-- The problem, in short -->
+  <section class="block bg-white" id="problem-teaser" aria-labelledby="pt-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="problem-h">The headlines moved on. <span class="serif">The lead didn&rsquo;t.</span></h2>
-      </div>
-      <ol class="timeline">
-        <li>
-          <span class="yr">1988</span>
-          <p>After reports of lead in school water coolers, Congress passes the Lead Contamination Control Act. It does not require schools to test.</p>
-          <a class="src" href="https://law.justia.com/cases/federal/appellate-courts/F3/81/1387/530274/">Source: ACORN v. Edwards opinion</a>
-        </li>
-        <li>
-          <span class="yr">1996</span>
-          <p>A federal appeals court strikes down the part of the law that made states run school lead programs (ACORN v. Edwards).</p>
-          <a class="src" href="https://law.justia.com/cases/federal/appellate-courts/F3/81/1387/530274/">Source: 81 F.3d 1387 (5th Cir.)</a>
-        </li>
-        <li>
-          <span class="yr">2016</span>
-          <p>Newark shuts off drinking water in 30 school buildings after high lead readings. New Jersey starts requiring schools to test.</p>
-          <a class="src" href="https://www.nj.gov/health/news/2016/approved/20160309b.shtml">Source: NJ Dept. of Health, March 2016</a>
-        </li>
-        <li>
-          <span class="yr">2018</span>
-          <p>Federal auditors estimate 41% of US school districts, serving 12 million students, had not tested for lead.</p>
-          <a class="src" href="https://www.gao.gov/products/gao-18-382">Source: GAO-18-382</a>
-        </li>
-        <li>
-          <span class="yr">Today</span>
-          <p>NJ schools must test every outlet every 3 years (next: 2027&ndash;28) and post results online. The state collects links and yes/no answers, not the readings.</p>
-          <a class="src" href="https://www.nj.gov/education/lead/">Source: NJ Dept. of Education</a>
-        </li>
-      </ol>
-      <p class="core">The results exist. They&rsquo;re scattered across hundreds of district websites, and <span class="serif">we found no public check of them.</span></p>
+      <p class="kicker" id="pt-h">The problem</p>
+      <p class="big-text" data-reveal>In 2016, lead in school water made headlines. New Jersey responded with real rules: test every drinking outlet every three years and post the results online. But the state collects only links and yes/no answers. The results exist. They&rsquo;re scattered across hundreds of district websites, and we found no public check of them.</p>
+      <p style="margin-top:32px"><a class="btn ghost" href="problem.html">Read the full story</a></p>
     </div>
   </section>
 
-  <!-- 3. Our solution -->
+  <!-- State vs pediatrician standard -->
+  <section class="block tight bg-mist grain" aria-label="Lead standards">
+    <div class="wrap">
+      <div class="standard">
+        <div class="nums">
+          <div class="n state"><b>15</b><span>ppb, NJ action level</span></div>
+          <span class="vs">vs.</span>
+          <div class="n aap"><b>1</b><span>ppb, pediatricians</span></div>
+        </div>
+        <p><b>15 ppb is New Jersey&rsquo;s state action level. The American Academy of Pediatrics recommends school fountains stay at or below 1 ppb.</b> An action level is the point where the state requires action, not a safe level.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our solution -->
   <section class="block" aria-labelledby="solution-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="solution-h">So we <span class="serif">checked.</span></h2>
+        <h2 id="solution-h">So we <span class="serif accent">checked.</span></h2>
+        <p class="lede" data-reveal>We opened every results link schools gave the state, put the schools on one map, and started reading the fountain-by-fountain results that districts post as PDFs.</p>
       </div>
       <div class="cards">
-        <article class="card bg-orange">
-          <span class="num">1</span>
+        <article class="card on-blue">
+          <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 26a7 7 0 0 0 10 0l6-6a7 7 0 0 0-10-10l-2 2"/><path d="M26 18a7 7 0 0 0-10 0l-6 6a7 7 0 0 0 10 10l2-2"/></svg>
           <h3>Statewide link check</h3>
           <p>We opened every results link schools gave the state and recorded what a parent would actually find: results, a homepage, or an error.</p>
-          <span class="meta"><span data-stat="soa_rows_total">—</span> state records checked</span>
+          <span class="meta" data-needs="soa_rows_total"><span data-stat="soa_rows_total"></span> state records checked</span>
+          <a class="btn light" href="methods.html#stat-links" style="align-self:flex-start">How we checked</a>
         </article>
-        <article class="card bg-lavender">
-          <span class="num">2</span>
+        <article class="card on-green">
+          <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6h14l8 8v24H12z"/><path d="M26 6v8h8"/><path d="M17 24h12M17 30h8"/></svg>
           <h3>Fountain-level data</h3>
-          <p>For Somerset County we pull every fountain&rsquo;s reading out of district PDFs, then check our counts against the district&rsquo;s own.</p>
-          <span class="meta" data-somerset-status>Somerset County, in progress</span>
+          <p>For Somerset County, we pull every fountain&rsquo;s reading out of district PDFs, then check our counts against the district&rsquo;s own.</p>
+          <span class="meta" id="somersetMeta">Somerset County, in progress</span>
+          <a class="btn light" href="methods.html#stat-somerset" style="align-self:flex-start">See progress</a>
         </article>
-        <article class="card bg-pink">
-          <span class="num">3</span>
+        <article class="card bg-white" style="border-color:var(--line)">
+          <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#1B4079" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 38s-11-10-11-19a11 11 0 0 1 22 0c0 9-11 19-11 19z"/><circle cx="22" cy="19" r="4"/></svg>
           <h3>One searchable map</h3>
-          <p>All <span data-stat="nces_public_schools">—</span> public schools in the federal school directory, plus special-education schools, each with its district&rsquo;s latest state report where we found one.</p>
-          <span class="meta"><span data-stat="schools_mapped">—</span> schools mapped with a state report</span>
+          <p>All <span data-stat="nces_public_schools"></span> public schools in the federal school directory, plus special-education schools, each with its district&rsquo;s latest state report where we found one.</p>
+          <span class="meta" data-needs="schools_mapped"><span data-stat="schools_mapped"></span> schools mapped with a state report</span>
+          <a class="btn" href="map.html" style="align-self:flex-start">Open the map</a>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 4. The numbers -->
-  <section class="block bg-plum" id="numbers" aria-labelledby="numbers-h">
+  <!-- What we found: real numbers only -->
+  <section class="block bg-navy grain" id="numbers" aria-labelledby="numbers-h">
     <div class="wrap">
       <div class="section-head">
         <h2 id="numbers-h">What we <span class="serif">found</span></h2>
-        <p>Every number comes from our own data files. Click a tile to see where it comes from.</p>
+        <p class="lede">Every number is computed from our published data files. Click a tile to see how.</p>
       </div>
       <div class="tiles">
-        <a class="tile bg-yellow" href="methods.html#stat-links">
-          <span class="big"><span data-count="k12_pct_no_direct_results" data-decimals="1">—</span><small>%</small></span>
-          <span class="what">of K-12 results links don&rsquo;t lead straight to results: broken, missing, or just a homepage (<span data-stat="k12_no_direct_results">—</span> of <span data-stat="k12_entities_checked">—</span>)</span>
-          <span class="src">How we counted</span>
+        <a class="tile t-white" href="methods.html#stat-links" data-needs="k12_pct_no_direct_results">
+          <span class="big"><span data-count="k12_pct_no_direct_results" data-decimals="1">0</span><small>%</small></span>
+          <span class="what">of K-12 results links don&rsquo;t lead straight to results: broken, missing, or just a homepage (<span data-stat="k12_no_direct_results"></span> of <span data-stat="k12_entities_checked"></span>)</span>
+          <span class="src">Our link check</span>
         </a>
-        <a class="tile bg-orange" href="methods.html#stat-contradictions">
-          <span class="big" data-count="soa_said_no_but_counted">—</span>
+        <a class="tile t-green" href="methods.html#stat-contradictions" data-needs="soa_said_no_but_counted">
+          <span class="big" data-count="soa_said_no_but_counted">0</span>
           <span class="what">state reports answer &ldquo;No&rdquo; to &ldquo;Any exceedances?&rdquo; while listing outlets over 15 ppb</span>
-          <span class="src">See the list</span>
+          <span class="src">Reported by schools to NJDOE</span>
         </a>
-        <a class="tile bg-lavender" href="methods.html#stat-outlets">
-          <span class="big" data-count="k12_outlets_over_15">—</span>
-          <span class="what">outlets over 15 ppb reported by NJ schools in 2024&ndash;25, out of <span data-stat="k12_outlets_tested">—</span> tested</span>
+        <a class="tile t-mist" href="methods.html#stat-outlets" data-needs="k12_outlets_over_15">
+          <span class="big" data-count="k12_outlets_over_15">0</span>
+          <span class="what">outlets over 15 ppb, out of <span data-stat="k12_outlets_tested"></span> tested in the latest posted round</span>
           <span class="src">Reported by districts to NJDOE</span>
         </a>
-        <a class="tile bg-pink" href="methods.html#stat-map">
-          <span class="big" data-count="schools_mapped">—</span>
+        <a class="tile t-blue" href="methods.html#stat-map" data-needs="schools_mapped">
+          <span class="big" data-count="schools_mapped">0</span>
           <span class="what">schools on our map, each linked to its state report</span>
           <span class="src">How we matched them</span>
         </a>
-        <a class="tile bg-yellow" href="methods.html#stat-childcare">
-          <span class="big" data-count="childcare_no_submission">—</span>
-          <span class="what">of <span data-stat="childcare_listed">—</span> listed childcare centers never filed a 2024&ndash;25 report</span>
+        <a class="tile t-sage" href="methods.html#stat-childcare" data-needs="childcare_no_submission">
+          <span class="big" data-count="childcare_no_submission">0</span>
+          <span class="what">of <span data-stat="childcare_listed"></span> listed childcare centers never filed a 2024&ndash;25 report</span>
           <span class="src">Reported to NJDOE</span>
         </a>
-        <a class="tile bg-orange" href="methods.html#stat-somerset" data-pending="somerset_fountains">
-          <span class="big" data-count="somerset_fountains">—</span>
-          <span class="what">Somerset County fountains with readings we extracted</span>
+        <a class="tile t-white" href="methods.html#stat-somerset" data-needs="somerset_fountains">
+          <span class="big" data-count="somerset_fountains">0</span>
+          <span class="what">Somerset County fountain readings we extracted</span>
           <span class="src">Extracted by us from district PDFs</span>
         </a>
-        <a class="tile bg-lavender" href="methods.html#stat-somerset" data-pending="somerset_over_15">
-          <span class="big" data-count="somerset_over_15">—</span>
-          <span class="what">Somerset fountains over 15 ppb, New Jersey&rsquo;s action level</span>
+        <a class="tile t-green" href="methods.html#stat-somerset" data-needs="somerset_over_15">
+          <span class="big" data-count="somerset_over_15">0</span>
+          <span class="what">Somerset fountains over 15 ppb, NJ&rsquo;s action level</span>
           <span class="src">Extracted by us from district PDFs</span>
         </a>
-        <a class="tile bg-pink" href="methods.html#stat-somerset" data-pending="somerset_over_1">
-          <span class="big" data-count="somerset_over_1">—</span>
+        <a class="tile t-mist" href="methods.html#stat-somerset" data-needs="somerset_over_1">
+          <span class="big" data-count="somerset_over_1">0</span>
           <span class="what">Somerset fountains over 1 ppb, the level pediatricians recommend</span>
           <span class="src">Extracted by us from district PDFs</span>
         </a>
       </div>
-      <p class="note">Numbers we haven&rsquo;t computed yet are left out, never estimated. Links checked <span data-stat="links_checked_et">—</span>.</p>
+      <p class="note">Results reflect the most recent posted test, not current water quality. Links checked <span data-stat="links_checked_et"></span>.</p>
     </div>
   </section>
 
-  <!-- 5. Explore -->
-  <section class="block" id="explore" aria-labelledby="explore-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="explore-h">Find your <span class="serif">school</span></h2>
-        <p>Every school shows its district&rsquo;s latest report to the state. Somerset County schools will also show each fountain.</p>
-      </div>
-      <div class="explore-bar">
-        <label class="sr-only" for="fText">Search schools</label>
-        <input id="fText" type="search" placeholder="Filter by school, district or town">
-        <label class="sr-only" for="fCounty">County</label>
-        <select id="fCounty"><option value="">All counties</option></select>
-        <label class="sr-only" for="fLink">Results link</label>
-        <select id="fLink">
-          <option value="">Any results link</option>
-          <option value="opens">Link opens results or a page</option>
-          <option value="home">Link is only a homepage</option>
-          <option value="broken">Link broken or site down</option>
-          <option value="missing">No link given</option>
-          <option value="unchecked">Couldn&rsquo;t check automatically</option>
-        </select>
-        <label class="check"><input type="checkbox" id="fEx"> Reported outlets over the limit</label>
-        <div class="toggle" role="group" aria-label="Lead limit">
-          <button type="button" data-limit="15" aria-pressed="true">NJ limit: 15 ppb</button>
-          <button type="button" data-limit="1" aria-pressed="false">Pediatricians: 1 ppb</button>
-        </div>
-      </div>
-      <div class="split">
-        <div class="list" aria-label="Schools">
-          <div class="list-head" id="listHead" aria-live="polite">Loading schools…</div>
-          <ul id="list"></ul>
-        </div>
-        <div id="exploreMap" aria-label="Map of filtered schools"></div>
-      </div>
-      <p class="std-note"><b>Results reflect the most recent posted test, not current water quality.</b> Dot colors come from district-level reports, not individual buildings.</p>
-      <p class="std-note" id="limitNote">Red dots: the district reported at least one outlet over 15 ppb in 2024&ndash;25. The count covers the whole district, not one building.</p>
-    </div>
-  </section>
-
-  <!-- 7. About -->
-  <section class="block bg-pink about" aria-labelledby="about-h">
-    <div class="wrap">
-      <h2 id="about-h" class="sr-only">About us</h2>
-      <p class="one">Why we built FountainCheck NJ, and how we used AI to do it.</p>
-      <details>
-        <summary><span class="btn">Learn more</span></summary>
-        <div class="more-text">
-          <p>We built FountainCheck NJ for the Blind Spot hackathon, whose theme is problems that left the news without being solved. Lead in school water made headlines in 2016. New Jersey responded with real rules: test every outlet, post every result. What&rsquo;s missing is anyone pulling those results together and checking them.</p>
-          <p>Everything here is built from public data, and every number links back to its source. We used Claude, an AI assistant, to help write code and read messy PDFs. Our <a href="methods.html">Methods &amp; data</a> page explains exactly how, and what we couldn&rsquo;t do.</p>
-        </div>
-      </details>
+  <section class="block tight" aria-label="Find your school">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+      <h2>Find your <span class="serif accent">school</span></h2>
+      <a class="btn green" href="map.html">Open the map</a>
     </div>
   </section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <h2>Read this before you worry</h2>
-    <ul class="honesty">
-      <li><b>Results are a snapshot.</b> They reflect the most recent posted test, not current water quality. Failing outlets must be shut off, so results may come from before a fix.</li>
-      <li><b>15 ppb is not a safe level.</b> It&rsquo;s New Jersey&rsquo;s action level. The American Academy of Pediatrics recommends no more than 1 ppb from school fountains.</li>
-      <li><b>Water is one source.</b> &ldquo;Drinking water alone is not typically associated with elevated blood lead levels. It is the buildup of lead from all sources over time&rdquo; that matters. (<a href="https://www.nj.gov/health/news/2016/approved/20160309b.shtml">NJ Dept. of Health, 2016</a>)</li>
-      <li><b>Fountain-level data is Somerset County only,</b> for now. Other counties show the district&rsquo;s summary report.</li>
-    </ul>
-    <div class="fine">
-      <a href="methods.html">Methods &amp; data</a>
-      <a href="https://www.nj.gov/education/lead/soa.shtml.shtml">State source data (NJDOE)</a>
-      <a href="https://nces.ed.gov/programs/edge/Geographic/SchoolLocations">School locations (NCES)</a>
-      <span>Map data &copy; OpenStreetMap contributors</span>
-    </div>
+    <a class="brand" href="./"><img src="img/logo.svg" alt="" width="46" height="46">FountainCheck NJ</a>
+    <a class="link" href="methods.html">Methods &amp; Data</a>
   </div>
 </footer>
+<div class="wipe" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 60 C 240 6 480 0 720 28 S 1200 62 1440 12 V60 Z" fill="#1B4079"/></svg></div>
 
-<!-- 6. School detail drawer -->
-<div class="drawer-backdrop" id="backdrop" hidden></div>
-<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dName" hidden>
-  <div class="drawer-top">
-    <button class="close" id="dClose" aria-label="Close school details">&times;</button>
-    <span class="small" id="dWhere"></span>
-    <h2 id="dName"></h2>
-  </div>
-  <div class="drawer-body" id="dBody"></div>
-</aside>
-
-<script src="vendor/leaflet/leaflet.js"></script>
-<script src="js/app.js"></script>
+<script src="vendor/lenis/lenis.min.js"></script>
+<script src="js/site.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

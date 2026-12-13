@@ -4,7 +4,7 @@ Every number the website shows is computed HERE from the CSVs (never typed by ha
 If a dataset doesn't exist yet (e.g. Somerset fountains), its stats are null and the site shows "—".
 
 Run:  python pipeline/07_build_site_data.py
-Out:  docs/data/site.json, docs/data/nj_counties.geojson, docs/data/*.csv (downloads)
+Out:  docs/data/site.json, docs/data/stats.json, docs/data/nj_counties.geojson, docs/data/*.csv (downloads)
 """
 import json
 import shutil
@@ -116,6 +116,8 @@ def main():
     if acc is not None:
         out["accuracy"] = json.loads(acc.to_json(orient="records"))
     (SITE / "site.json").write_text(json.dumps(out, separators=(",", ":"), default=str), encoding="utf-8")
+    # Tiny file for the homepage (loads fast; the full site.json loads only on the map/search)
+    (SITE / "stats.json").write_text(json.dumps(stats, separators=(",", ":"), default=str), encoding="utf-8")
 
     # CSV downloads for the Methods page
     for f in ["audit.csv", "audit_summary.csv", "schools_geo.csv", "geocode_matches.csv",
