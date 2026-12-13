@@ -47,14 +47,14 @@
       const n = (v) => (v === null || v === undefined || Number.isNaN(v) ? "—" : fmt(v));
       const short = (x) => x.district.replace(/\s*\(\d{4}\)\s*$/, "");
       document.getElementById("somersetBlock").innerHTML = `
-        <p>We downloaded every results document we could reach for Somerset County&rsquo;s ${a.length} school districts and charter schools, and read the lead result for each outlet with a script (pdfplumber). We got readable results for <b>${done.length} of ${a.length}</b>. Those ${done.length} give <b>${n(st.somerset_fountains)}</b> first-draw outlet readings from the 2024&ndash;25 round: <b>${n(st.somerset_over_15)}</b> over 15&nbsp;ppb and <b>${n(st.somerset_over_1)}</b> measured above 1&nbsp;ppb.</p>
-        <ul>
+        <p id="som-readings">We downloaded every results document we could reach for Somerset County&rsquo;s ${a.length} school districts and charter schools, and read the lead result for each outlet with a script (pdfplumber). We got readable results for <b>${done.length} of ${a.length}</b>. Those ${done.length} give <b>${n(st.somerset_fountains)}</b> first-draw outlet readings from the 2024&ndash;25 round: <b>${n(st.somerset_over_15)}</b> over 15&nbsp;ppb and <b>${n(st.somerset_over_1)}</b> measured above 1&nbsp;ppb.</p>
+        <ul id="som-limits">
           <li>&ldquo;ND&rdquo; and &ldquo;&lt;1&rdquo; are stored as &ldquo;below the lab&rsquo;s limit&rdquo;, never as zero. Where a lab&rsquo;s limit was 2&nbsp;ppb, we don&rsquo;t claim the outlet is under 1&nbsp;ppb.</li>
           <li>Results printed in mg/L are converted to ppb (&times;1000); the original text is kept in the data file.</li>
           <li>Lab field blanks (quality checks) and flushed &ldquo;after run&rdquo; samples are kept in the file but not counted as outlets.</li>
           <li>We compared all ${n(st.somerset_over_15)} readings over 15&nbsp;ppb, plus one random reading per district, with an image of the PDF page: all 22 matched. This check was done by AI (Claude), not a person; <a href="data/somerset_spot_checks.csv">see the list</a>. No row has been checked by a person yet.</li>
         </ul>
-        <h3>Accuracy check: our count vs. the district&rsquo;s report to the state</h3>
+        <h3 id="som-accuracy">Accuracy check: our count vs. the district&rsquo;s report to the state</h3>
         <p>For ${n(st.somerset_over15_match)} of ${done.length} districts, our count of outlets over 15&nbsp;ppb matches the state report exactly. Small outlet-count gaps usually come from whether lab blanks or flushed samples were counted.</p>
         <div class="table-scroll"><table><thead><tr><th>District</th><th>Outlets: state report</th><th>Outlets: our count</th><th>Over 15&nbsp;ppb: state report</th><th>Over 15&nbsp;ppb: our count</th><th>Result</th></tr></thead><tbody>${
           done.map((x) => `<tr><td>${esc(short(x))}</td><td>${n(x.soa_outlets_tested)}</td><td>${n(x.our_outlets)}</td><td>${n(x.soa_over_15)}</td><td>${n(x.our_over_15)}</td><td>${esc(x.result)}</td></tr>`).join("")
@@ -75,6 +75,8 @@
          <li><a href="data/somerset_manifest.csv">somerset_manifest.csv</a>: every Somerset document we tried, including ones we couldn&rsquo;t get</li>
          <li><a href="data/somerset_school_matches.csv">somerset_school_matches.csv</a>: which map pin each building&rsquo;s readings are attached to</li>
          <li><a href="data/somerset_spot_checks.csv">somerset_spot_checks.csv</a>: the 22 readings compared with the PDF page image</li>`);
+      const h = location.hash && document.querySelector(location.hash);
+      if (h && location.hash.startsWith("#som-")) setTimeout(() => h.scrollIntoView(), 50);
     }
   });
 })();
