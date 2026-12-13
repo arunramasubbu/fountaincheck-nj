@@ -543,3 +543,55 @@ main section.block.grain::after { display: none; }
 .slides > section.block { min-height: 100vh; display: flex; align-items: center; }
 .slides > section.block > .wrap { width: 100%; }
 @media (max-width: 860px) { .slides > section.block { min-height: 0; } }
+
+/* ===== Palette: no plain white anywhere; one page background ===== */
+:root { --paper: #EEF3FA; --white: #F7FAFD; --card-blue: #F7FAFD; --card-green: #EEF6EC; --card-deep: #E4ECF7; }
+.viz svg, .ev-img { background: var(--card-blue); }
+.our-solution, .fact, .person:nth-child(2) { background: var(--card-green); }
+.callout.info, .map-notes p, .list-head, .standard { background: var(--card-deep); }
+.dot.na { background: var(--card-blue); }
+.leaflet-tooltip.fc-tip, .fc-pop .leaflet-popup-content-wrapper, .fc-pop .leaflet-popup-tip { background: var(--card-blue); }
+/* footer: deep blue band */
+.foot { background: var(--blue); color: #fff; border-top: 0; }
+.foot a, .foot a.link, .foot .brand { color: #fff; }
+.foot .brand img { background: var(--paper); border-radius: 50%; padding: 3px; }
+.foot a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+/* ===== Avatars + hobby icons ===== */
+.avatar { width: 88px; height: 88px; display: block; background: none !important; }
+.hobby { display: inline-block; width: 30px; height: 30px; vertical-align: -4px; margin-left: 6px; }
+.hobby svg { width: 100%; height: 100%; }
+
+/* ===== Small decorative illustrations ===== */
+.wrap:has(> .deco), .has-deco { position: relative; }
+.deco { position: absolute; top: 0; width: 104px; height: 104px; pointer-events: auto; z-index: 1;
+  opacity: 0; transform: translateY(14px) rotate(var(--rot, -4deg)); transition: opacity .7s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+.deco svg { width: 100%; height: 100%; display: block; }
+.deco-l { left: -116px; --rot: -5deg; }
+.deco-r { right: -116px; --rot: 5deg; }
+.deco-l + .deco-r, .deco-r + .deco-l { top: 40%; }
+.deco.on { opacity: 1; transform: translateY(0) rotate(var(--rot)); }
+.deco.on:hover { animation: deco-bob 1s ease-in-out; }
+@keyframes deco-bob { 0%,100% { transform: translateY(0) rotate(var(--rot)); } 30% { transform: translateY(-8px) rotate(calc(var(--rot) * -1)); } 60% { transform: translateY(-2px) rotate(var(--rot)); } }
+h2.has-deco .deco { top: -30px; width: 72px; height: 72px; right: -96px; }
+/* medium screens: no side margin, so tuck them into the section's top padding */
+@media (max-width: 1459px) {
+  .deco { width: 60px; height: 60px; top: -68px; }
+  .deco-l { left: var(--s5); } .deco-r { right: var(--s5); }
+  .deco-l + .deco-r, .deco-r + .deco-l { top: -68px; }
+  .page-head .deco { top: -52px; width: 48px; height: 48px; }
+  .doc > .deco, h2.has-deco .deco { display: none; }
+}
+@media (max-width: 860px) { .deco { display: none; } }
+/* chain icon beside the 44.2% stat */
+.tile { position: relative; }
+.tile-ico { position: absolute; top: 18px; right: 18px; width: 52px; height: 52px; }
+.tile-ico svg { width: 100%; height: 100%; }
+.tile:hover .tile-ico { animation: deco-wiggle .6s ease-in-out; }
+@keyframes deco-wiggle { 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+@media (max-width: 860px) { .tile-ico { width: 40px; height: 40px; } }
+@media (prefers-reduced-motion: reduce) {
+  .deco, .deco.on { opacity: 1; transform: rotate(var(--rot)); transition: none; animation: none !important; }
+  .tile:hover .tile-ico { animation: none; }
+}
+.top { background: rgba(238, 243, 250, .9); }

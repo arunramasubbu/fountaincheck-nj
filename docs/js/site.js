@@ -143,7 +143,7 @@
     secs.forEach((w) => { w.classList.add("pre"); so.observe(w); });
   }
   // green marker sweeps in once the phrase is on screen
-  const hls = $$(".hl, .wavy");
+  const hls = $$(".hl, .wavy, .deco");
   if (hls.length && "IntersectionObserver" in window) {
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), { threshold: 0.8 });
     hls.forEach((h) => io.observe(h));
