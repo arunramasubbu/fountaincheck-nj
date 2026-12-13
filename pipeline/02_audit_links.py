@@ -93,11 +93,16 @@ def load_soa() -> pd.DataFrame:
     return df
 
 
+EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+
+
 def clean_url(raw):
     """Return (url, was_fixed). Adds https:// when the district omitted it."""
     if raw is None or (isinstance(raw, float) and pd.isna(raw)):
         return None, False
     s = str(raw).strip()
+    if EMAIL_RE.search(s):  # an email address was typed where the link belongs
+        return None, False
     m = URL_RE.search(s)
     if not m:
         return None, False
@@ -244,12 +249,15 @@ def main():
             merged.append({**blank, "label": "no_submission"})
         elif not isinstance(row.link_url, str):
             raw = "" if pd.isna(row.link_raw) else str(row.link_raw).strip()
-            merged.append({**blank, "label": "missing",
-                           "detail": f"cell has no web address: {raw[:80]}" if raw else ""})
+            note = ("gives an email address instead of a link" if EMAIL_RE.search(raw)
+                    else f"cell has no web address: {raw[:80]}" if raw else "")
+            merged.append({**blank, "label": "missing", "detail": note})
         else:
             merged.append(results[row.link_url])
     df = pd.concat([df.reset_index(drop=True), pd.DataFrame(merged)], axis=1)
     df["checked_utc"] = checked
+    # Never republish personal contact details that schools typed into the link cell
+    df["link_raw"] = df["link_raw"].astype("string").str.replace(EMAIL_RE, "[email removed]", regex=True)
     df.to_csv(OUT, index=False)
     summ = summarize(df)
     summ.to_csv(SUMMARY, index=False)
