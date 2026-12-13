@@ -630,3 +630,10 @@ main section.block, main section.page-head, main section.sec-sand, .story-steps 
 .map-credit { background: rgba(238, 243, 250, .9) !important; }
 .leaflet-bar a, .leaflet-bar a:hover { background: var(--white) !important; }
 .leaflet-control-attribution { background: rgba(238, 243, 250, .85) !important; }
+
+/* Methods: pipeline gears */
+.gearbox { margin: var(--s6) 0 0; max-width: 720px; cursor: default; border-radius: var(--r-md); }
+.gearbox svg { width: 100%; height: auto; display: block; overflow: visible; }
+.gear-label { font: 600 13px var(--sans); fill: var(--ink); }
+.gearbox:focus-visible { outline: 2px solid var(--blue); outline-offset: 6px; }
+@media (max-width: 560px) { .gear-label { font-size: 17px; } }
