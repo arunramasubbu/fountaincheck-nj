@@ -200,6 +200,9 @@ def main():
         if (DATA / f).exists():
             shutil.copy(DATA / f, SITE / f)
     print(json.dumps(stats, indent=1))
+    # write the same numbers into the HTML so pages are right without JavaScript
+    import runpy
+    runpy.run_path(str(ROOT / "tools" / "bake_stats.py"), run_name="__main__")
     print(f"site.json: {(SITE / 'site.json').stat().st_size/1024:.0f} KB")
 
 

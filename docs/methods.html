@@ -59,7 +59,7 @@
     <h2 id="stat-links">The link check</h2>
     <p>K-12 entries only (districts, charters, special-education schools). &ldquo;Doesn&rsquo;t lead straight to results&rdquo; counts links that are missing, broken, failed to load twice, or point only to a homepage. It does not count Google Drive links or sites we couldn&rsquo;t check.</p>
     <div class="table-scroll"><table id="labelTable"><thead><tr><th>What a parent finds</th><th>Count</th><th>Counted as &ldquo;not straight to results&rdquo;?</th></tr></thead><tbody></tbody></table></div>
-    <p class="small">Links checked <span data-stat="links_checked_utc"></span> (UTC). A link that works for us may break later, and vice versa. A &ldquo;working page&rdquo; means the page loaded. It doesn&rsquo;t prove the page contains current results.</p>
+    <p class="small">Links checked <span data-stat="links_checked_utc">2026-12-13T01:12Z</span> (UTC). A link that works for us may break later, and vice versa. A &ldquo;working page&rdquo; means the page loaded. It doesn&rsquo;t prove the page contains current results.</p>
 
     <h3 style="margin-top:28px">By county</h3>
     <div class="table-scroll"><table id="countyTable"><thead><tr><th>County</th><th>K-12 entries</th><th>Not straight to results</th><th>%</th><th>Reports that contradict themselves</th></tr></thead><tbody></tbody></table></div>
@@ -70,15 +70,15 @@
 
     <h2 id="stat-outlets">Outlets over 15 ppb</h2>
     <p><span class="src-tag">Reported by districts to NJDOE</span></p>
-    <p>The sum of the state spreadsheet&rsquo;s &ldquo;# Exceeded&rdquo; column across K-12 entries that filed a 2024&ndash;25 report (<span data-stat="k12_outlets_over_15"></span> of <span data-stat="k12_outlets_tested"></span> outlets tested). Testing dates vary, since NJ&rsquo;s cycle is every three years, and some reports may repeat an earlier test.</p>
-    <p><span data-stat="soa_impossible"></span> records contain values that can&rsquo;t be true, so we leave them out of these totals. They&rsquo;re still shown on the map exactly as published, with a warning:</p>
+    <p>The sum of the state spreadsheet&rsquo;s &ldquo;# Exceeded&rdquo; column across K-12 entries that filed a 2024&ndash;25 report (<span data-stat="k12_outlets_over_15">1,703</span> of <span data-stat="k12_outlets_tested">71,052</span> outlets tested). Testing dates vary, since NJ&rsquo;s cycle is every three years, and some reports may repeat an earlier test.</p>
+    <p><span data-stat="soa_impossible">4</span> records contain values that can&rsquo;t be true, so we leave them out of these totals. They&rsquo;re still shown on the map exactly as published, with a warning:</p>
     <div class="table-scroll"><table id="impossibleTable"><thead><tr><th>Name</th><th>Outlets tested</th><th>Over 15 ppb</th></tr></thead><tbody></tbody></table></div>
 
     <h2 id="stat-childcare">Childcare centers</h2>
-    <p>The state lists <span data-stat="childcare_listed"></span> early childcare centers. <span data-stat="childcare_no_submission"></span> have no submission date and no data in the 2024&ndash;25 spreadsheet. Childcare centers are included in the link check but not on the map.</p>
+    <p>The state lists <span data-stat="childcare_listed">513</span> early childcare centers. <span data-stat="childcare_no_submission">249</span> have no submission date and no data in the 2024&ndash;25 spreadsheet. Childcare centers are included in the link check but not on the map.</p>
 
     <h2 id="stat-map">How schools are matched</h2>
-    <p><span data-stat="schools_mapped"></span> schools have a map location and a linked state report. Most districts matched by exact name within their county, and the rest by close spelling within the county. One match was checked by hand. Four state entries have no NCES match, and some schools in the NCES file belong to no state entry; those appear with a grey outline. The full match log is in <a href="data/geocode_matches.csv">geocode_matches.csv</a>.</p>
+    <p><span data-stat="schools_mapped">2,605</span> schools have a map location and a linked state report. Most districts matched by exact name within their county, and the rest by close spelling within the county. One match was checked by hand. Four state entries have no NCES match, and some schools in the NCES file belong to no state entry; those appear with a grey outline. The full match log is in <a href="data/geocode_matches.csv">geocode_matches.csv</a>.</p>
     <p><b>Important:</b> a district files one report covering all its schools. A red dot means the <em>district</em> reported at least one outlet over 15&nbsp;ppb, not necessarily that building.</p>
 
     <h2 id="stat-somerset">Somerset County fountain data</h2>
