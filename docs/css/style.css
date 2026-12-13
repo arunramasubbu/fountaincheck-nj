@@ -409,3 +409,24 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 .tiles { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
 .tile .big { font-size: clamp(2.6rem, 4.4vw, 4.2rem); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { .hl { background-size: 100% 100%; transition: none; } }
+
+/* ---- timeline visuals (problem page) ---- */
+.viz { margin: var(--s4) 0 var(--s3); max-width: 420px; cursor: pointer; }
+.viz svg { width: 100%; height: auto; display: block; background: #fff; border: 1.5px solid #d6dfec; border-radius: 14px; }
+.viz figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: 6px; }
+.viz-today .pg { transform-box: view-box; opacity: 0; }
+.viz-today .row { opacity: 0; }
+.viz-today .tbl > g:first-child, .viz-today .tbl > text, .viz-today .tbl > line { opacity: .25; transition: opacity .4s; }
+.viz-today.play .pg { animation: pgIn 2.4s var(--d) cubic-bezier(.3,.7,.3,1) both; }
+.viz-today.play .row { animation: rowIn .45s var(--d) ease-out both; }
+.viz-today.play .tbl > g:first-child, .viz-today.play .tbl > text, .viz-today.play .tbl > line,
+.viz-today.done .tbl > g:first-child, .viz-today.done .tbl > text, .viz-today.done .tbl > line { opacity: 1; transition-delay: 1.3s; }
+.viz-today.done .row { opacity: 1; }
+@keyframes pgIn {
+  0%   { opacity: 0; transform: translate(var(--x), -70px) rotate(calc(var(--r) * -2)); }
+  30%  { opacity: 1; transform: translate(var(--x), var(--y)) rotate(var(--r)); }
+  52%  { opacity: 1; transform: translate(var(--x), var(--y)) rotate(var(--r)); }
+  78%  { opacity: 1; transform: translate(150px, calc(var(--ty) + 34px)) rotate(0deg) scale(.5); }
+  100% { opacity: 0; transform: translate(150px, calc(var(--ty) + 34px)) rotate(0deg) scale(.35); }
+}
+@keyframes rowIn { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }

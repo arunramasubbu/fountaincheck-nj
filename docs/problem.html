@@ -82,6 +82,18 @@
           <span class="yr-m">Today</span>
           <h3>Results exist, but they&rsquo;re scattered</h3>
           <p>New Jersey schools must test every drinking outlet every three years (next: 2027&ndash;28) and post results online. The state collects a link and yes/no answers, not the readings themselves.</p>
+          <figure class="viz viz-today" aria-label="Animation: scattered PDF pages are sorted into one table of readings">
+            <svg viewBox="0 0 320 150" role="img" aria-hidden="true">
+              <g class="tbl">
+                <g transform="translate(180 18)"><path d="M10 0l10 6v12l-10 6L0 18V6z" fill="#1b4079"/><path d="M0 13q5-4 10 0t10 0v5l-10 6L0 18z" fill="#1d6d0d"/></g>
+                <text x="206" y="34" font-size="10" font-weight="700" fill="#1b4079">Our table</text>
+                <line x1="180" y1="46" x2="310" y2="46" stroke="#1b4079" stroke-width="1.2"/>
+                <g class="row" style="--d:1.50s"><rect x="180" y="52" width="130" height="15" rx="2" fill="#fde8eb"/><text x="186" y="63" font-size="9" fill="#141a24">Kitchen sink</text><text x="304" y="63" font-size="9" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" fill="#c8102e">428</text></g><g class="row" style="--d:1.62s"><rect x="180" y="69" width="130" height="15" rx="2" fill="#fde8eb"/><text x="186" y="80" font-size="9" fill="#141a24">Rm 102 sink</text><text x="304" y="80" font-size="9" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" fill="#c8102e">47.7</text></g><g class="row" style="--d:1.74s"><rect x="180" y="86" width="130" height="15" rx="2" fill="#eef3e9"/><text x="186" y="97" font-size="9" fill="#141a24">Gym fountain</text><text x="304" y="97" font-size="9" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" fill="#1d6d0d">&lt;1</text></g><g class="row" style="--d:1.86s"><rect x="180" y="103" width="130" height="15" rx="2" fill="#fde8eb"/><text x="186" y="114" font-size="9" fill="#141a24">Bubbler C113</text><text x="304" y="114" font-size="9" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" fill="#c8102e">38.2</text></g><g class="row" style="--d:1.98s"><rect x="180" y="120" width="130" height="15" rx="2" fill="#eef3e9"/><text x="186" y="131" font-size="9" fill="#141a24">Hall cooler</text><text x="304" y="131" font-size="9" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" fill="#1d6d0d">&lt;1</text></g>
+              </g>
+              <g class="pg" style="--x:-12px;--y:30px;--r:-14deg;--ty:0px;--d:0.00s"><rect x="40" y="0" width="38" height="48" rx="3" fill="#fff" stroke="#1b4079" stroke-width="1.5"/><path d="M46 10h22M46 17h26M46 24h18M46 31h24" stroke="#c9d3e6" stroke-width="2.4" stroke-linecap="round"/><text x="47" y="44" font-size="8" font-weight="700" fill="#c8102e">PDF</text></g><g class="pg" style="--x:18px;--y:46px;--r:9deg;--ty:17px;--d:0.12s"><rect x="40" y="0" width="38" height="48" rx="3" fill="#fff" stroke="#1b4079" stroke-width="1.5"/><path d="M46 10h22M46 17h26M46 24h18M46 31h24" stroke="#c9d3e6" stroke-width="2.4" stroke-linecap="round"/><text x="47" y="44" font-size="8" font-weight="700" fill="#c8102e">PDF</text></g><g class="pg" style="--x:44px;--y:22px;--r:-6deg;--ty:34px;--d:0.24s"><rect x="40" y="0" width="38" height="48" rx="3" fill="#fff" stroke="#1b4079" stroke-width="1.5"/><path d="M46 10h22M46 17h26M46 24h18M46 31h24" stroke="#c9d3e6" stroke-width="2.4" stroke-linecap="round"/><text x="47" y="44" font-size="8" font-weight="700" fill="#c8102e">PDF</text></g><g class="pg" style="--x:-4px;--y:70px;--r:16deg;--ty:51px;--d:0.36s"><rect x="40" y="0" width="38" height="48" rx="3" fill="#fff" stroke="#1b4079" stroke-width="1.5"/><path d="M46 10h22M46 17h26M46 24h18M46 31h24" stroke="#c9d3e6" stroke-width="2.4" stroke-linecap="round"/><text x="47" y="44" font-size="8" font-weight="700" fill="#c8102e">PDF</text></g><g class="pg" style="--x:38px;--y:64px;--r:-11deg;--ty:68px;--d:0.48s"><rect x="40" y="0" width="38" height="48" rx="3" fill="#fff" stroke="#1b4079" stroke-width="1.5"/><path d="M46 10h22M46 17h26M46 24h18M46 31h24" stroke="#c9d3e6" stroke-width="2.4" stroke-linecap="round"/><text x="47" y="44" font-size="8" font-weight="700" fill="#c8102e">PDF</text></g>
+            </svg>
+            <figcaption>Hundreds of PDFs in, one checkable table out. Tap to replay.</figcaption>
+          </figure>
           <a class="src" href="https://www.nj.gov/education/lead/">Source: NJ Department of Education</a>
         </li>
       </ol>
@@ -147,6 +159,24 @@
     if (e.isIntersecting) show(steps.indexOf(e.target));
   }), { rootMargin: "-45% 0px -45% 0px" });
   steps.forEach((s) => io.observe(s));
+})();
+</script>
+<script>
+/* Timeline visuals: play once when scrolled into view; hover or tap replays. */
+(() => {
+  const vizzes = [...document.querySelectorAll(".viz")];
+  if (!vizzes.length || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    vizzes.forEach((v) => v.classList.add("done")); return;
+  }
+  const play = (v) => { v.classList.remove("play"); void v.getBoundingClientRect(); v.classList.add("play"); };
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { play(e.target); io.unobserve(e.target); }
+  }), { threshold: 0.6 });
+  vizzes.forEach((v) => {
+    io.observe(v);
+    v.addEventListener("click", () => play(v));
+    v.addEventListener("mouseenter", () => play(v));
+  });
 })();
 </script>
 </body>
