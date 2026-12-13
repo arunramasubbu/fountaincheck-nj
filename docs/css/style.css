@@ -474,3 +474,5 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 .ev-text h2 .mono { color: var(--lead-o15); }
 @media (prefers-reduced-motion: reduce) { .ink { stroke-dashoffset: 0; } }
 @media (max-width: 860px) { .ev-grid { grid-template-columns: 1fr; } .ev-arrow { margin-left: calc(59% - 29px); } }
+
+.team-note { margin-top: var(--s5); max-width: 46em; font-size: 1.05rem; }
