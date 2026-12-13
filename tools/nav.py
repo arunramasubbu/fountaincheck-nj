@@ -21,6 +21,7 @@ NAV = [
     ("problem.html", "The Problem"),
     ("map.html", "Explore Map"),
     ("methods.html", "Methods &amp; Data"),
+    ("future.html", "Where We&rsquo;re Going"),
     ("about.html", "About Us"),
 ]
 
