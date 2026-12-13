@@ -305,6 +305,7 @@ section { position: relative; }
 .fc-tipbody { padding: 10px 12px; font-size: .82rem; line-height: 1.45; min-width: 200px; max-width: 260px; white-space: normal; }
 .fc-tipbody b { font-size: .92rem; }
 .fc-tipbody .dl { color: var(--ink-soft); font-style: italic; }
+.fc-tipbody .fl { color: var(--green); font-weight: 600; }
 .fc-pop .leaflet-popup-content { margin: 0; }
 .fc-pop .btn { height: 38px; padding: 0 14px; margin: 0 12px 12px; font-size: .85rem; color: #fff; }
 

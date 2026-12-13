@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def main():
     o = pd.read_csv(ROOT / "data" / "somerset_outlets.csv")
     a = pd.read_csv(ROOT / "data" / "audit.csv").dropna(subset=["entity_code"])
-    a["soa_id"] = a.group + "-" + a.entity_code.astype(int).astype(str)
+    a["soa_id"] = a.group + "-" + a.entity_code.astype(int).astype(str).str.zfill(4)
     som = a[a.county.str.contains("Somerset", case=False, na=False) & a.group.isin(["district", "charter"])]
     man = pd.read_csv(ROOT / "data" / "somerset_manifest.csv")
 

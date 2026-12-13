@@ -43,14 +43,38 @@
     document.querySelector("#impossibleTable tbody").innerHTML = rows.filter((r) => r.soa_impossible).map((r) =>
       `<tr><td>${esc(r.name)}</td><td>${fmt(r.outlets_tested)}</td><td>${fmt(r.exceeded_count)}</td></tr>`).join("");
     if (d.accuracy) {
-      const a = d.accuracy, pass = a.filter((x) => x.result === "pass").length;
-      document.getElementById("somersetBlock").innerHTML =
-        `<p>${fmt(st.somerset_fountains)} outlet readings extracted. Accuracy check: <b>${pass} of ${a.length}</b> comparisons pass.</p>
-        <div class="table-scroll"><table><thead><tr>${Object.keys(a[0]).map((k) => `<th>${esc(k)}</th>`).join("")}</tr></thead><tbody>${a.map((x) => `<tr>${Object.values(x).map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+      const a = d.accuracy, done = a.filter((x) => x.result !== "not extracted");
+      const n = (v) => (v === null || v === undefined || Number.isNaN(v) ? "—" : fmt(v));
+      const short = (x) => x.district.replace(/\s*\(\d{4}\)\s*$/, "");
+      document.getElementById("somersetBlock").innerHTML = `
+        <p>We downloaded every results document we could reach for Somerset County&rsquo;s ${a.length} school districts and charter schools, and read the lead result for each outlet with a script (pdfplumber). We got readable results for <b>${done.length} of ${a.length}</b>. Those ${done.length} give <b>${n(st.somerset_fountains)}</b> first-draw outlet readings from the 2024&ndash;25 round: <b>${n(st.somerset_over_15)}</b> over 15&nbsp;ppb and <b>${n(st.somerset_over_1)}</b> measured above 1&nbsp;ppb.</p>
+        <ul>
+          <li>&ldquo;ND&rdquo; and &ldquo;&lt;1&rdquo; are stored as &ldquo;below the lab&rsquo;s limit&rdquo;, never as zero. Where a lab&rsquo;s limit was 2&nbsp;ppb, we don&rsquo;t claim the outlet is under 1&nbsp;ppb.</li>
+          <li>Results printed in mg/L are converted to ppb (&times;1000); the original text is kept in the data file.</li>
+          <li>Lab field blanks (quality checks) and flushed &ldquo;after run&rdquo; samples are kept in the file but not counted as outlets.</li>
+          <li>We compared all ${n(st.somerset_over_15)} readings over 15&nbsp;ppb, plus one random reading per district, with an image of the PDF page: all 22 matched. This check was done by AI (Claude), not a person; <a href="data/somerset_spot_checks.csv">see the list</a>. No row has been checked by a person yet.</li>
+        </ul>
+        <h3>Accuracy check: our count vs. the district&rsquo;s report to the state</h3>
+        <p>For ${n(st.somerset_over15_match)} of ${done.length} districts, our count of outlets over 15&nbsp;ppb matches the state report exactly. Small outlet-count gaps usually come from whether lab blanks or flushed samples were counted.</p>
+        <div class="table-scroll"><table><thead><tr><th>District</th><th>Outlets: state report</th><th>Outlets: our count</th><th>Over 15&nbsp;ppb: state report</th><th>Over 15&nbsp;ppb: our count</th><th>Result</th></tr></thead><tbody>${
+          done.map((x) => `<tr><td>${esc(short(x))}</td><td>${n(x.soa_outlets_tested)}</td><td>${n(x.our_outlets)}</td><td>${n(x.soa_over_15)}</td><td>${n(x.our_over_15)}</td><td>${esc(x.result)}</td></tr>`).join("")
+        }</tbody></table></div>
+        <p class="small">Montgomery: the posted lab reports list 267 first-draw samples and 4 over 15&nbsp;ppb (one is 15.3&nbsp;ppb); its state report lists 212 and 3. We show both and don&rsquo;t guess the reason. Thomas Edison EnergySmart reported 38, which equals its 19 outlets each sampled twice (first draw and after running the water).</p>
+        <h3>What we couldn&rsquo;t extract (${a.length - done.length})</h3>
+        <div class="table-scroll"><table><thead><tr><th>District</th><th>Why</th></tr></thead><tbody>${
+          a.filter((x) => x.result === "not extracted").map((x) => `<tr><td>${esc(short(x))}</td><td>${esc(x.note || "")}</td></tr>`).join("")
+        }</tbody></table></div>
+        <p class="small">&ldquo;Client Challenge&rdquo; sites run an automated bot check. The page opens normally in a browser, but we don&rsquo;t get around such checks, so those districts are counted as not extracted.</p>
+        ${d.school_matches ? `<h3>Which map pin each building&rsquo;s readings go to</h3>
+        <div class="table-scroll"><table><thead><tr><th>Building in the PDF</th><th>Readings</th><th>Map school</th><th>Note</th></tr></thead><tbody>${
+          d.school_matches.map((m) => `<tr><td>${esc(m.pdf_school)}</td><td>${n(m.samples)}</td><td>${esc(m.map_names || "not placed on the map")}</td><td>${esc(m.note || "")}</td></tr>`).join("")
+        }</tbody></table></div>` : ""}`;
       document.getElementById("downloads").insertAdjacentHTML("beforeend",
-        `<li><a href="data/somerset_outlets.csv">somerset_outlets.csv</a>: every extracted Somerset outlet reading with its source page</li>
-         <li><a href="data/accuracy_check.csv">accuracy_check.csv</a>: our counts versus the district’s own</li>
-         <li><a href="data/somerset_manifest.csv">somerset_manifest.csv</a>: every Somerset document, including ones we couldn’t extract</li>`);
+        `<li><a href="data/somerset_outlets.csv">somerset_outlets.csv</a>: every extracted Somerset reading with its source PDF and page</li>
+         <li><a href="data/accuracy_check.csv">accuracy_check.csv</a>: our counts versus each district&rsquo;s report to the state</li>
+         <li><a href="data/somerset_manifest.csv">somerset_manifest.csv</a>: every Somerset document we tried, including ones we couldn&rsquo;t get</li>
+         <li><a href="data/somerset_school_matches.csv">somerset_school_matches.csv</a>: which map pin each building&rsquo;s readings are attached to</li>
+         <li><a href="data/somerset_spot_checks.csv">somerset_spot_checks.csv</a>: the 22 readings compared with the PDF page image</li>`);
     }
   });
 })();

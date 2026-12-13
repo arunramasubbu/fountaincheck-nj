@@ -1,8 +1,8 @@
 soa_id,district,document,reason
-district-240,Bedminster Township Public School District (0240),,"results link is 'error', nothing to download"
-district-350,Bernards Township School District (0350),https://www.bernardsboe.com/cms/one.aspx?portalId=3096972&pageId=72079133,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
-district-490,Bound Brook School District (0490),https://files.smartsites.parentsquare.com/9630/water_testing_final_report-241_2.pdf,summary report only (no per-outlet table); used for the accuracy check
-district-555,Bridgewater-Raritan Regional School District (0555),https://www.brrsd.org/departments/facilities,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
+district-0240,Bedminster Township Public School District (0240),,"results link is 'error', nothing to download"
+district-0350,Bernards Township School District (0350),https://www.bernardsboe.com/cms/one.aspx?portalId=3096972&pageId=72079133,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
+district-0490,Bound Brook School District (0490),https://files.smartsites.parentsquare.com/9630/water_testing_final_report-241_2.pdf,summary report only (no per-outlet table); used for the accuracy check
+district-0555,Bridgewater-Raritan Regional School District (0555),https://www.brrsd.org/departments/facilities,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
 district-1610,Franklin Township Public School District (1610),https://www.franklinboe.org/page/lead-testing-in-ftps-copy,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
 district-1810,Green Brook Township Public School District (1810),https://www.gbtps.org/wp-content/uploads/2025/05/24-0913-Green-Brook-Lead-in-Water-Report.pdf,"results link is 'broken_404', nothing to download"
 district-2170,Hillsborough Township Public School District (2170),https://www.htps.us/documents/services/business-office/water-testing/water-testing-results-2025/826790,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)

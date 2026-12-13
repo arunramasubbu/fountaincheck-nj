@@ -1,0 +1,35 @@
+soa_id,pdf_school,samples,map_pins,map_names,note
+charter-6081,Thomas Edison EnergySmart Charter School,19,340074603143,Thomas Edison EnergySmart Charter School,
+district-0490,Bound Brook High School,13,340210005144,Bound Brook High School,
+district-0490,Community School,9,340210003340,Community Middle School,
+district-0490,Field House,2,,,"athletic building, not a school on the federal list"
+district-0490,LaMonte Annex,8,340210000790,LaMonte-Annex Elementary School,
+district-0490,LaMonte School,15,,,"no separate federal listing; only 'LaMonte-Annex Elementary' exists, so not placed"
+district-0490,Lafayette School,17,340210003360,Lafayette Elementary School,
+district-0490,Smalley School,14,340210003331,Smalley Elementary School,
+district-0510,Branchburg Central Middle School,31,340216005154,Branchburg Central Middle School,
+district-0510,Branchburg Stony Brook Elementary School,20,340216005158,Stony Brook School,
+district-0510,Branchburg Whiton Elementary School,57,340216000199,Whiton Elementary School,
+district-3320,Montgomery BOE Offices,4,,,"district offices, not a school"
+district-3320,Montgomery Early Childhood center,19,,,not on the federal school list
+district-3320,Montgomery High School,69,341059005250,Montgomery High School,
+district-3320,Montgomery LMS Additional LDW,2,341059006130,Montgomery Lower Middle School,retest at Lower Middle School
+district-3320,Montgomery Lower Middle School,46,341059006130,Montgomery Lower Middle School,
+district-3320,Montgomery Upper Middle School,27,341059006031,Montgomery Upper Middle School,
+district-3320,Orchard Hill Elementary - East,33,341059005254,Orchard Hill Elementary School,one federal listing (Orchard Hill Elementary) covers East and West
+district-3320,Orchard Hill West Elementary,26,341059005254,Orchard Hill Elementary School,one federal listing (Orchard Hill Elementary) covers East and West
+district-3320,Village Elementary School,44,341059000398,Village Elementary School,
+district-3670,Concession Stand,4,,,"athletic field building, not a school"
+district-3670,East End School,8,341164005260,East End School,
+district-3670,Harrison School,2,,,not on the federal school list
+district-3670,North Plainfield High School,30,341164005258,North Plainfield High School,
+district-3670,North Plainfield Middle School,10,341164003337,North Plainfield Middle School,
+district-3670,Somerset School,10,341164005262,Somerset School,
+district-3670,Stony Brook School,8,341164005264,Stony Brook School,
+district-3670,Watchung Board Office- 33 Mountain Avenue,1,,,"district office, not a school"
+district-3670,West End School,14,341164005268,West End School,
+district-4805,Somerset Academy,27,348028000070; 348028005918,Somerset Elementary Academy; Somerset Secondary Academy,both federal listings share the tested building at 7 Finderne Ave
+district-4810,Somerset County Vocational & Technical School,58,341506005278,Somerset County Vocational Technical High School,
+district-5540,Bayberry Elementary School,40,341719005316,Bayberry School,
+district-5540,Valley View Middle School,17,341719005318,Valley View School,
+district-5550,Watchung Hills Regional High School,70,341722005320,Watchung Hills Regional High School,

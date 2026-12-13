@@ -66,6 +66,7 @@
   fetch("data/site.json").then((r) => r.json()).then((d) => {
     DATA = d;
     d.stats.links_checked_et = FC.fmtET(d.stats.links_checked_utc);
+    FC.fillStats(d.stats);
     (d.fountains || []).forEach((f) => { (fountainsBySchool[f.school_id] ||= []).push(f); });
     SCHOOLS = d.pins.map(([id, name, city, county, lat, lon, soa]) => {
       const r = soa ? d.soa[soa] : null;
@@ -113,6 +114,16 @@
     applyFilters();
   }
 
+  // readings we extracted for THIS building (first draw, 2024-25 round, retests left out)
+  function fountainSummary(s) {
+    const f = (fountainsBySchool[s.id] || []).filter((o) => !String(o.round).includes("retest"));
+    if (!f.length) return null;
+    return { n: f.length, o15: f.filter((o) => o.result_ppb > 15).length, o1: f.filter((o) => o.result_ppb > 1).length };
+  }
+  function fountainLine(s) {
+    const k = fountainSummary(s);
+    return k ? `<br><span class="fl">Fountains we read: ${k.n}, over 15 ppb: ${k.o15}, over 1 ppb: ${k.o1}</span>` : "";
+  }
   function tipHTML(s) {
     const r = soaOf(s);
     if (!r) return `<div class="fc-tipbody"><b>${esc(s.name)}</b><br>No state report found for this school.</div>`;
@@ -120,7 +131,8 @@
       Last test: ${dateStr(r.testing_date)}<br>
       Outlets tested: ${fmt(r.outlets_tested)}, over 15 ppb: ${fmt(r.exceeded_count)}<br>
       ${esc((LINK[r.label] || {}).text || "")}
-      ${r.group === "district" ? `<br><span class="dl">District-level report, not this building</span>` : ""}</div>`;
+      ${r.group === "district" ? `<br><span class="dl">District-level report, not this building</span>` : ""}
+      ${fountainLine(s)}</div>`;
   }
 
   function applyFilters() {
@@ -230,18 +242,23 @@
     </div>`;
     h += `<div><h3>Fountain by fountain</h3>`;
     if (f.length) {
+      const k = fountainSummary(s);
       h += `<p><span class="src-tag ours">Extracted by us from the district’s PDFs</span></p>
+        ${k ? `<p>We read <b>${k.n}</b> first-draw samples for this building: <b>${k.o15}</b> over 15&nbsp;ppb and <b>${k.o1}</b> measured above 1&nbsp;ppb.</p>` : ""}
+        <p class="small">Lab field blanks and flushed samples are left out. “&lt;” means below the lab’s detection limit, not zero. Each result links to the page of the PDF it came from.</p>
         <div class="lead-key" style="margin:8px 0">${["u1", "l5", "l15", "o15"].map((c, i) => `<span class="lead ${c}">${ICON[c]}${["under 1 ppb", "1–5", "5–15", "over 15 ppb"][i]}</span>`).join("")}</div>
         <div class="table-scroll"><table><thead><tr><th>Outlet</th><th>Result</th><th>Date</th><th>Source</th></tr></thead><tbody>` +
         f.map((o) => {
           const lc = leadClass(o.result_ppb, o.nondetect, o.qualifier);
           const val = o.nondetect ? (o.qualifier || "not detected") : (o.result_ppb === null ? "—" : `${o.result_ppb} ppb`);
           return `<tr><td>${esc(o.outlet_location)}</td><td><span class="lead ${lc.c}">${ICON[lc.c] || ""}${esc(val)}</span><br><span class="small">${esc(lc.t)}</span></td>
-            <td>${esc(o.sample_date || "")}${o.round === "retest" ? "<br><span class='small'>retest</span>" : ""}</td>
+            <td>${esc(dateStr(o.sample_date))}${String(o.round).includes("retest") ? "<br><span class='small'>retest</span>" : ""}</td>
             <td><a href="${esc(o.source_url)}" target="_blank" rel="noopener">p. ${esc(o.source_page)}</a></td></tr>`;
         }).join("") + `</tbody></table></div>`;
     } else if (s.county === "Somerset") {
-      h += `<p class="small">Fountain-level readings for this school aren’t extracted yet. Somerset County is in progress; see <a href="methods.html#stat-somerset">what we couldn’t extract</a>.</p>`;
+      const a = (DATA.accuracy || []).find((x) => x.soa_id === s.soa);
+      const why = a && a.result === "not extracted" ? a.note : "the district’s files don’t list this building separately";
+      h += `<p class="small">We couldn’t read fountain-level results for this school: ${esc(why || "no readable results file")}. See <a href="methods.html#stat-somerset">what we couldn’t extract</a>.</p>`;
     } else {
       h += `<p class="small">Fountain-level readings cover Somerset County only, for now. Use the results link above to see this district’s full results.</p>`;
     }

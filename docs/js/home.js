@@ -9,7 +9,7 @@
     FC.fillStats(st);
     FC.countUp(st);
     if (st.somerset_fountains !== null && st.somerset_fountains !== undefined)
-      $("#somersetMeta").textContent = `${FC.fmt(st.somerset_fountains)} Somerset fountain readings extracted`;
+      $("#somersetMeta").textContent = `${FC.fmt(st.somerset_fountains)} readings from ${st.somerset_districts_extracted} of ${st.somerset_districts_total} Somerset districts`;
   }).catch(() => { document.querySelectorAll("[data-needs]").forEach((t) => { t.hidden = true; }); });
 
   // ---------- fountain spray (canvas particles) ----------

@@ -124,7 +124,7 @@ def main(list_only=False):
     rows = []
     for _, e in s.iterrows():
         ec = int(e.entity_code)
-        code = f"{e.group}-{ec}"
+        code = f"{e.group}-{ec:04d}"
         base = dict(soa_id=code, entity=e["name"], audit_label=e.label, page_url=e.final_url)
         if e.label == "working_pdf":
             docs = [(e.final_url, "direct link from SOA")]
