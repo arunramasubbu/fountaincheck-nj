@@ -134,6 +134,14 @@
     update();
   };
   FC.initReveal();
+  // section contents slide in once (not the hero, not the map page)
+  if (!RM && "IntersectionObserver" in window && !document.getElementById("exploreMap")) {
+    const secs = $$("main section:not(.hero) > .wrap").filter((w) => w.getBoundingClientRect().top > innerHeight);
+    const so = new IntersectionObserver((es) => es.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add("in"); so.unobserve(e.target); }
+    }), { threshold: 0.08 });
+    secs.forEach((w) => { w.classList.add("pre"); so.observe(w); });
+  }
   // green marker sweeps in once the phrase is on screen
   const hls = $$(".hl, .wavy");
   if (hls.length && "IntersectionObserver" in window) {

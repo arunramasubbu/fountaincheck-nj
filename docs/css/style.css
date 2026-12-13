@@ -454,3 +454,8 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
   transition: background-size 2.4s cubic-bezier(.4,.1,.2,1) .5s; }
 .wavy.on { background-size: 0% 7px, 16px 6px; }
 @media (prefers-reduced-motion: reduce) { .wavy { background-size: 0% 7px, 16px 6px; transition: none; } }
+
+/* sections slide in as they enter the screen (JS adds .pre then .in) */
+.pre { opacity: 0; transform: translateY(28px); }
+.pre.in { opacity: 1; transform: none; transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .pre { opacity: 1; transform: none; } }

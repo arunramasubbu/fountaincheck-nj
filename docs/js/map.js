@@ -135,6 +135,23 @@
       ${fountainLine(s)}</div>`;
   }
 
+  let dropped = false;
+  function dropIn(list) {
+    if (dropped || RM) return;
+    dropped = true;
+    const t0 = performance.now(), dur = 650;
+    const back = (p) => 1 + 2.2 * Math.pow(p - 1, 3) + 1.2 * Math.pow(p - 1, 2);
+    const tick = (t) => {
+      let busy = false;
+      list.forEach(([m, r, i]) => {
+        const p = Math.min(1, Math.max(0, (t - t0 - (i % 40) * 12) / dur));
+        if (p < 1) busy = true;
+        m.setRadius(Math.max(0.01, r * back(p)));
+      });
+      if (busy) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
   function applyFilters() {
     const q = $("#fText").value.trim().toLowerCase();
     const county = $("#fCounty").value, link = $("#fLink").value, ex = $("#fEx").checked;
@@ -162,6 +179,7 @@
       }
       markers[s.id] = m; layer.addLayer(m);
     });
+    dropIn(Object.values(markers).map((m, i) => [m, m.getRadius(), i]));
     const noGeo = filtered.filter((s) => s.lat === null).length;
     $("#listHead").textContent = `${fmt(filtered.length)} schools` + (noGeo ? ` (${noGeo} without a map location)` : "");
     $("#list").innerHTML = ""; shown = 0; renderMore();
