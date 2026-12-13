@@ -75,12 +75,16 @@ def load_soa() -> pd.DataFrame:
     # The state's own yes/no answer disagrees with its own count
     df["soa_contradiction"] = (((df["exceeded_answer"] == "NO") & (df["exceeded_count"] > 0)) |
                                ((df["exceeded_answer"] == "YES") & (df["exceeded_count"] == 0)))
+    # Values that can't be true (more failures than outlets tested, negative counts).
+    # Kept exactly as written, but flagged and left out of totals.
+    df["soa_impossible"] = ((df["exceeded_count"] > df["outlets_tested"]) |
+                            (df["outlets_tested"] < 0) | (df["exceeded_count"] < 0))
     df["submitted"] = df["Submission Date"].notna()
     keep = {"group": "group", "Entity Type": "entity_type", "County": "county", "name": "name",
             "entity_code": "entity_code", "address": "address", "Submission Date": "submission_date",
             "Testing Complete": "testing_date", "outlets_tested": "outlets_tested",
             "exceeded_count": "exceeded_count", "exceeded_answer": "exceeded_answer",
-            "soa_contradiction": "soa_contradiction", "Exempt": "exempt", "submitted": "submitted",
+            "soa_contradiction": "soa_contradiction", "soa_impossible": "soa_impossible", "Exempt": "exempt", "submitted": "submitted",
             "link_raw": "link_raw"}
     df = df[list(keep)].rename(columns=keep)
     df["county"] = df["county"].astype(str).str.strip().str.title()

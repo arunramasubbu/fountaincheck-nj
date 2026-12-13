@@ -61,7 +61,7 @@ def main():
     for r in k12.itertuples():
         soa[r.soa_id] = {k: clean(getattr(r, k)) for k in [
             "name", "group", "county", "testing_date", "submission_date", "outlets_tested",
-            "exceeded_count", "exceeded_answer", "soa_contradiction", "link_url", "final_url",
+            "exceeded_count", "exceeded_answer", "soa_contradiction", "soa_impossible", "link_url", "final_url",
             "label", "detail", "http_status"]}
 
     # Map pins as compact arrays: [id, name, city, county, lat, lon, soa_id]
@@ -89,8 +89,10 @@ def main():
         "k12_broken_or_down": int(sub.label.isin(["broken_404", "broken_other", "error"]).sum()),
         "k12_missing": int((sub.label == "missing").sum()),
         "k12_homepage_only": int(sub.label.isin(["homepage_only", "redirect"]).sum()),
-        "k12_outlets_tested": int(sub.outlets_tested.sum()),
-        "k12_outlets_over_15": int(sub.exceeded_count.sum()),
+        # Totals leave out records with impossible values (listed on the Methods page)
+        "k12_outlets_tested": int(sub[~sub.soa_impossible].outlets_tested.sum()),
+        "k12_outlets_over_15": int(sub[~sub.soa_impossible].exceeded_count.sum()),
+        "soa_impossible": int(sub.soa_impossible.sum()),
         "soa_said_no_but_counted": len(contra_no),
         "soa_rows_total": len(audit),
         "schools_mapped": int(((geo.soa_id != "") & geo.lat.notna()).sum()),

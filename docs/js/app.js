@@ -283,6 +283,8 @@
       <div class="fact"><b style="color:${r.exceeded_count > 0 ? COLORS.ex : "inherit"}">${fmt(r.exceeded_count)}</b><span>Outlets over 15 ppb</span></div>
       <div class="fact"><b>${date(r.submission_date)}</b><span>Report filed with the state</span></div>
     </div>`;
+    if (r.soa_impossible)
+      h += `<div class="callout warn">These numbers can’t both be right (for example, more outlets over the limit than outlets tested). We show them exactly as the state published them and leave them out of our totals.</div>`;
     if (r.soa_contradiction && r.exceeded_answer === "NO")
       h += `<div class="callout warn">This report answers <b>“No”</b> to “Any exceedances?” but also lists <b>${fmt(r.exceeded_count)}</b> outlet${r.exceeded_count === 1 ? "" : "s"} over 15 ppb.</div>`;
     else if (r.soa_contradiction)

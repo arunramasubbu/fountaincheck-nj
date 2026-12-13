@@ -40,6 +40,8 @@
       `<tr><td>${esc(r.name)}</td><td>${esc(r.county)}</td><td>${fmt(r.outlets_tested)}</td><td>${fmt(r.exceeded_count)}</td><td>No</td></tr>`).join("") +
       `<tr><td colspan="5" class="small">${contra.length} K-12 records shown. Childcare records with the same problem are in audit.csv (column soa_contradiction). Total across all groups: ${fmt(st.soa_said_no_but_counted)}.</td></tr>`;
 
+    document.querySelector("#impossibleTable tbody").innerHTML = rows.filter((r) => r.soa_impossible).map((r) =>
+      `<tr><td>${esc(r.name)}</td><td>${fmt(r.outlets_tested)}</td><td>${fmt(r.exceeded_count)}</td></tr>`).join("");
     if (d.accuracy) {
       const a = d.accuracy, pass = a.filter((x) => x.result === "pass").length;
       document.getElementById("somersetBlock").innerHTML =
