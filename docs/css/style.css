@@ -509,3 +509,8 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 @keyframes flip { from { transform: perspective(200px) rotateX(-95deg); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-1300px); } }
 .s2016:not(.play) .ticker text { transform: translateX(-380px); }
+
+/* 2018 */
+.s2018 .nt path { fill: #b9c0cb; }
+.s2018.play .nt path { animation: gray .5s var(--d) ease-out both; }
+@keyframes gray { from { fill: #1b4079; } to { fill: #b9c0cb; } }
