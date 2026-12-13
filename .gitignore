@@ -6,3 +6,6 @@ data/raw/somerset/
 data/raw/nces/
 .DS_Store
 Thumbs.db
+
+# State original contains officials' names/emails; re-download with pipeline/01_download_soa.py
+data/raw/soa_2024_25.xlsx
