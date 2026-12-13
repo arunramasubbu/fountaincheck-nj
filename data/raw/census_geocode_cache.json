@@ -1,0 +1,500 @@
+{
+ "1000 BURTON AVENUE, NORTHFIELD NJ 08225": {
+  "lat": 39.379680104041,
+  "lon": -74.554599037787,
+  "matched": "1000 BURTON AVE, NORTHFIELD, NJ, 08225"
+ },
+ "140 Park St": null,
+ "29-01 Berkshire Road, Fair Lawn, NJ 07410": {
+  "lat": 40.920942423316,
+  "lon": -74.105419547454,
+  "matched": "29-01 BERKSHIRE RD, FAIR LAWN, NJ, 07410"
+ },
+ "347 N Farview Ave, Paramus, NJ 07652": {
+  "lat": 40.943237183438,
+  "lon": -74.05987929003,
+  "matched": "347 N FARVIEW AVE, PARAMUS, NJ, 07652"
+ },
+ "46 Spring Street": null,
+ "14 Hope Street": null,
+ "56 Passaic Street, Ridgewood, NJ 07450": {
+  "lat": 40.978064248618,
+  "lon": -74.119664169232,
+  "matched": "56 PASSAIC ST, RIDGEWOOD, NJ, 07450"
+ },
+ "24 Glenolden Lane, Willingboro, NJ 08046": {
+  "lat": 40.019198310514,
+  "lon": -74.877842757055,
+  "matched": "24 GLENOLDEN LN, WILLINGBORO, NJ, 08046"
+ },
+ "Chairville Elementary School, 36 Chairville Rd, Medford, NJ 08055": {
+  "lat": 39.896712581936,
+  "lon": -74.803579851923,
+  "matched": "36 CHAIRVILLE RD, MEDFORD, NJ, 08055"
+ },
+ "200 State St. Camden NJ": {
+  "lat": 39.953540325345,
+  "lon": -75.122803001729,
+  "matched": "200 STATE ST, CAMDEN, NJ, 08102"
+ },
+ "1009 bERLIN Road": null,
+ "800 Kings Highway": {
+  "lat": 41.153998814119,
+  "lon": -73.244441842603,
+  "matched": "800 KINGS HIGHWAY CUTOFF, FAIRFIELD, CT, 06824"
+ },
+ "800 PENNSLYVANIA AVE, CHERRY HILL NJ 08002": {
+  "lat": 39.917647955606,
+  "lon": -75.020469466796,
+  "matched": "800 PENNSYLVANIA AVE, CHERRY HILL, NJ, 08002"
+ },
+ "7 Sanford Avenue, Belleville NJ 07109": {
+  "lat": 40.786930130754,
+  "lon": -74.176696504197,
+  "matched": "7 SANFORD AVE, BELLEVILLE, NJ, 07109"
+ },
+ "1 Henderson Drive West Caldwell NJ 07006": {
+  "lat": 40.856511097831,
+  "lon": -74.306913761205,
+  "matched": "1 HENDERSON DR, WEST CALDWELL, NJ, 07006"
+ },
+ "24 Dwight Place Fairfield NJ 07004": {
+  "lat": 40.873655689032,
+  "lon": -74.289101307071,
+  "matched": "24 DWIGHT PL, FAIRFIELD, NJ, 07004"
+ },
+ "28 Dwight Place": null,
+ "51 Old Road Livingston": null,
+ "71-77 Okner Parkway Livingston": {
+  "lat": 40.803230520042,
+  "lon": -74.353205886664,
+  "matched": "71-77 OKNER PKWY, LIVINGSTON, NJ, 07039"
+ },
+ "60 West Street, Bloomfield NJ 07003": {
+  "lat": 40.790675435709,
+  "lon": -74.191407753887,
+  "matched": "60 WEST ST, BLOOMFIELD, NJ, 07003"
+ },
+ "208 South Mountain Ave Montclair, NJ": {
+  "lat": 40.805744783672,
+  "lon": -74.231746142132,
+  "matched": "208 S MOUNTAIN AVE, MONTCLAIR, NJ, 07042"
+ },
+ "230 N. Evergreen Avenue Woodbury NJ 08096": {
+  "lat": 39.839761435735,
+  "lon": -75.143559716566,
+  "matched": "230 N EVERGREEN AVE, WOODBURY, NJ, 08096"
+ },
+ "4511 Liberty Ave North Bergen, NJ 07047": {
+  "lat": 40.78385974427,
+  "lon": -74.032241007372,
+  "matched": "4511 LIBERTY AVE, NORTH BERGEN, NJ, 07047"
+ },
+ "761 Summit Avenue": null,
+ "3071 Bordentown Avenue, Parlin NJ 08859": {
+  "lat": 40.452949712971,
+  "lon": -74.311598422242,
+  "matched": "3071 BORDENTOWN AVE, PARLIN, NJ, 08859"
+ },
+ "38 Arnold Blvd, Howell, NJ 07731": {
+  "lat": 40.112642158848,
+  "lon": -74.175825736616,
+  "matched": "38 ARNOLD BLVD, HOWELL, NJ, 07731"
+ },
+ "160 Conover Road Wickatunk, NJ 07765": null,
+ "157 W Parkway Pompton Plains NJ 07444": {
+  "lat": 40.968528807248,
+  "lon": -74.310762712212,
+  "matched": "157 W PKWY, POMPTON PLAINS, NJ, 07444"
+ },
+ "935 Bennetts Mills Rd, Jackson, NJ 08527": {
+  "lat": 40.131775485443,
+  "lon": -74.272542486926,
+  "matched": "935 BENNETTS MILLS RD, JACKSON, NJ, 08527"
+ },
+ "1400 Prospect Street Lakewood, NY 08701": {
+  "lat": 40.072327074899,
+  "lon": -74.239813754131,
+  "matched": "1400 PROSPECT ST, LAKEWOOD, NJ, 08701"
+ },
+ "810 Towbin Avenue Lakewood NJ 08701": {
+  "lat": 40.062520170619,
+  "lon": -74.187503106103,
+  "matched": "810 TOWBIN AVE, LAKEWOOD, NJ, 08701"
+ },
+ "620 Valley Road Wayne NJ 07470": {
+  "lat": 40.932403520041,
+  "lon": -74.227741607247,
+  "matched": "620 VALLEY RD, WAYNE, NJ, 07470"
+ },
+ "230-234 Wanaque Ave Pompton Lakes, NJ 07442": {
+  "lat": 41.004558782646,
+  "lon": -74.291819448221,
+  "matched": "234 WANAQUE AVE, POMPTON LAKES, NJ, 07442"
+ },
+ "3415 Valley Road Liberty Corner, NJ 07938": null,
+ "2 RIVERVIEW DR STE 1, Somerset, NJ 08873": {
+  "lat": 40.54741779023,
+  "lon": -74.553388014425,
+  "matched": "2 RIVERVIEW DR, SOMERSET, NJ, 08873"
+ },
+ "94 Readington Road, North Branch, New Jersey 08876": {
+  "lat": 40.594634729661,
+  "lon": -74.697410417295,
+  "matched": "94 READINGTON RD, NORTH BRANCH, NJ, 08876"
+ },
+ "188 Mount Airy Rd Ste 101 Basking Ridge, NJ 07920-2045": {
+  "lat": 40.69405761837,
+  "lon": -74.576308644582,
+  "matched": "188 MOUNT AIRY RD, BASKING RIDGE, NJ, 07920"
+ },
+ "109 Orchard Rd. Skillman NJ 08558": {
+  "lat": 40.417285846038,
+  "lon": -74.66323805814,
+  "matched": "109 ORCHARD RD, SKILLMAN, NJ, 08558"
+ },
+ "1140 Commerce Ave, Union NJ": {
+  "lat": 40.703472159292,
+  "lon": -74.277514549971,
+  "matched": "1140 COMMERCE AVE, UNION, NJ, 07083"
+ },
+ "1030 Plainfield Avenue, Plainfield, NJ 07060": {
+  "lat": 40.604888528451,
+  "lon": -74.420956818763,
+  "matched": "1030 PLAINFIELD AVE, PLAINFIELD, NJ, 07060"
+ },
+ "705 Central Avenue, New Providence, NJ 07974": {
+  "lat": 40.697484128964,
+  "lon": -74.410828360518,
+  "matched": "705 CENTRAL AVE, NEW PROVIDENCE, NJ, 07974"
+ },
+ "1701 Kneeley Boulevard, Wanamassa, NJ 07712": {
+  "lat": 40.240636822777,
+  "lon": -74.042777462616,
+  "matched": "1701 KNEELEY BLVD, ASBURY PARK, NJ, 07712"
+ },
+ "342 Madison Hill Road Clark, NJ 07066": {
+  "lat": 40.617735619423,
+  "lon": -74.318428442325,
+  "matched": "342 MADISON HILL RD, CLARK, NJ, 07066"
+ },
+ "60 West Midland Avenue, Paramus, NJ 07652": {
+  "lat": 40.948521158944,
+  "lon": -74.069529457448,
+  "matched": "60 MIDLAND AVE, PARAMUS, NJ, 07652"
+ },
+ "8 Columba Street, Morristown, NJ 07960": {
+  "lat": 40.803803104396,
+  "lon": -74.483137567588,
+  "matched": "8 COLUMBA ST, MORRISTOWN, NJ, 07960"
+ },
+ "2 Miller Road, Kinnelon, NJ 07405": {
+  "lat": 40.977292347798,
+  "lon": -74.378877215348,
+  "matched": "2 MILLER RD, KINNELON, NJ, 07405"
+ },
+ "240 Broad St. Eatontown, NJ 07724": {
+  "lat": 40.305872682764,
+  "lon": -74.049376365058,
+  "matched": "240 BROAD ST, EATONTOWN, NJ, 07724"
+ },
+ "1000 Cellar Avenue Scotch Plains NJ 07076": null,
+ "6 Regent St": null,
+ "73 Wickapecko Dr. Ocean Twp. NJ 07712": null,
+ "381 Madison Aveenue New Milford, NJ 07646": {
+  "lat": 40.940265172407,
+  "lon": -74.01367984766,
+  "matched": "381 MADISON AVE, NEW MILFORD, NJ, 07646"
+ },
+ "252 County Road 601, Belle Mead, NJ 08502": {
+  "lat": 40.465447587519,
+  "lon": -74.681876165598,
+  "matched": "252 CO RD 601, BELLE MEAD, NJ, 08502"
+ },
+ "11 West Forest Ave. Teaneck NJ 07666": {
+  "lat": 40.894123903227,
+  "lon": -74.002452071915,
+  "matched": "11 W FOREST AVE, TEANECK, NJ, 07666"
+ },
+ "1135 Teaneck Rd. Teaneck NJ 07666": {
+  "lat": 40.892239058978,
+  "lon": -74.002552706947,
+  "matched": "1135 TEANECK RD, TEANECK, NJ, 07666"
+ },
+ "130 Grove St., Montclair NJ 07042": {
+  "lat": 40.816629537329,
+  "lon": -74.206522608606,
+  "matched": "130 GROVE ST, MONTCLAIR, NJ, 07042"
+ },
+ "610 Hollydell Drive Sewell, NJ": {
+  "lat": 39.747470224841,
+  "lon": -75.110923595325,
+  "matched": "610 HOLLY DELL DR, SEWELL, NJ, 08080"
+ },
+ "505 N. Main Street Lanoka Harbor NJ 08734": {
+  "lat": 39.855339264142,
+  "lon": -74.180039178884,
+  "matched": "505 N MAIN ST, LANOKA HARBOR, NJ, 08734"
+ },
+ "107 Wyckoff Avenue, Waldwick, NJ 07463": {
+  "lat": 41.009924165138,
+  "lon": -74.128588178542,
+  "matched": "107 WYCKOFF AVE, WALDWICK, NJ, 07463"
+ },
+ "1 Sunset Ave Verona NJ 07044": {
+  "lat": 40.824725691033,
+  "lon": -74.227992752289,
+  "matched": "1 SUNSET AVE, VERONA, NJ, 07044"
+ },
+ "300 Cold Soil Road Princeton, NJ 08540": {
+  "lat": 40.331123995845,
+  "lon": -74.732438148954,
+  "matched": "300 COLD SOIL RD, PRINCETON, NJ, 08540"
+ },
+ "1604 Woodfield Avenue, Wall, NJ 07719": null,
+ "1100 Airport Road, Lakewood, NJ 08701": {
+  "lat": 40.056169206942,
+  "lon": -74.179788949224,
+  "matched": "1100 AIRPORT RD, LAKEWOOD, NJ, 08701"
+ },
+ "125 Bauer Drive, Oakland, NJ 07436": {
+  "lat": 41.007340938523,
+  "lon": -74.23953797569,
+  "matched": "125 BAUER DR, OAKLAND, NJ, 07436"
+ },
+ "1000 Voorhees Drive Voorhees, NJ 08043": {
+  "lat": 39.847744868324,
+  "lon": -74.980381037829,
+  "matched": "1000 VOORHEES DR, VOORHEES, NJ, 08043"
+ },
+ "31 Chapel Hill Road, Lincoln Park, NJ 07035": {
+  "lat": 40.921014850501,
+  "lon": -74.303936533958,
+  "matched": "31 CHAPEL HILL RD, LINCOLN PARK, NJ, 07035"
+ },
+ "386 Hudson St., Hackensack NJ 07601": {
+  "lat": 40.865940577755,
+  "lon": -74.039096686397,
+  "matched": "386 HUDSON ST, HACKENSACK, NJ, 07601"
+ },
+ "12 Hollywood Ave.": null,
+ "230 Diamond Spring Road, Denville, NJ 07834": {
+  "lat": 40.901809076701,
+  "lon": -74.467640022332,
+  "matched": "230 DIAMOND SPRING RD, DENVILLE, NJ, 07834"
+ },
+ "2 Merwick Road, Princeton NJ 08540": {
+  "lat": 40.353141559054,
+  "lon": -74.61478933225,
+  "matched": "2 MERWICK RD, PRINCETON, NJ, 08540"
+ },
+ "471 Main St., Little Falls, NJ. 07424": {
+  "lat": 40.885934703648,
+  "lon": -74.243953274163,
+  "matched": "471 MAIN ST, LITTLE FALLS, NJ, 07424"
+ },
+ "1089 creek road Bellmawr NJ 08031": {
+  "lat": 39.870392527191,
+  "lon": -75.117490409795,
+  "matched": "1089 CREEK RD, BELLMAWR, NJ, 08031"
+ },
+ "226 Wanaque Ave Pompton Lakes, NJ 07442": {
+  "lat": 41.004771643722,
+  "lon": -74.291783645191,
+  "matched": "226 WANAQUE AVE, POMPTON LAKES, NJ, 07442"
+ },
+ "6 Kingsbridge Road, Unit 3, Fairfield, NJ 07004": {
+  "lat": 40.880374483475,
+  "lon": -74.271006232716,
+  "matched": "6 KINGSBRIDGE RD, FAIRFIELD, NJ, 07004"
+ },
+ "10 Oak Drive": {
+  "lat": 40.053189789492,
+  "lon": -80.697380400243,
+  "matched": "10 OAK DRIVE CIR, WHEELING, WV, 26003"
+ },
+ "8 St Cloud Pl, West Orange, NJ 07052": null,
+ "15 Halko Drive, Cedar Knolls, NJ 07927": {
+  "lat": 40.824042935703,
+  "lon": -74.448717328138,
+  "matched": "15 HALKO DR, CEDAR KNOLLS, NJ, 07927"
+ },
+ "260 South Main Street, Lodi, N.J. 07644": {
+  "lat": 40.882830639094,
+  "lon": -74.083220219294,
+  "matched": "260 MAIN ST, LODI, NJ, 07644"
+ },
+ "11 Spencer Lane, Annandale, NJ 08801": {
+  "lat": 40.645955869252,
+  "lon": -74.859305067513,
+  "matched": "11 SPENCER LN, ANNANDALE, NJ, 08801"
+ },
+ "20 Jefferson St.": {
+  "lat": 33.39401545239,
+  "lon": -84.769265995316,
+  "matched": "20 JEFFERSON ST EXD, NEWNAN, GA, 30263"
+ },
+ "1667 E Landis Ave Vineland NJ": {
+  "lat": 39.484789287881,
+  "lon": -74.997728443079,
+  "matched": "1667 E LANDIS AVE, VINELAND, NJ, 08361"
+ },
+ "101 Executive Drive, Moorestown, NJ 08057": {
+  "lat": 39.970480634841,
+  "lon": -74.98950437493,
+  "matched": "101 EXECUTIVE DR, MOORESTOWN, NJ, 08057"
+ },
+ "311 Walton Avenue, Mount Laurel, NJ 08034": {
+  "lat": 39.957555158457,
+  "lon": -74.904257186708,
+  "matched": "311 WALTON AVE, MOUNT LAUREL, NJ, 08054"
+ },
+ "400 Route 73, c/o Florence V. Evans Elem School, Marlton, NJ 08053": null,
+ "One High Point Center Way Morganville NJ 07751": {
+  "lat": 40.388581585868,
+  "lon": -74.233230254232,
+  "matched": "1 HIGH POINT CENTER WAY, MORGANVILLE, NJ, 07751"
+ },
+ "45 County Road 519, Bloomsbury, NJ 08804": {
+  "lat": 40.634209347303,
+  "lon": -75.134704874563,
+  "matched": "45 CO RD 519, BLOOMSBURY, NJ, 08804"
+ },
+ "500 Elwood Rd, Elwood, NJ 08217": null,
+ "c/o Medford Memorial, 55 Mill Street, Medford, NJ 08055": {
+  "lat": 39.890141065755,
+  "lon": -74.826791843687,
+  "matched": "55 MILL ST, MEDFORD, NJ, 08055"
+ },
+ "243 Pine St. Mt.Holly, NJ 08060": {
+  "lat": 39.985882982912,
+  "lon": -74.783772755181,
+  "matched": "243 PINE ST, MOUNT HOLLY, NJ, 08060"
+ },
+ "1304 Laurel Oak Road, Voorhees, NJ 08043": {
+  "lat": 39.849161719404,
+  "lon": -74.969344190309,
+  "matched": "1304 LAUREL OAK RD, VOORHEES, NJ, 08043"
+ },
+ "1137 Globe Avenue, Mountainside NJ 07092": {
+  "lat": 40.679185972413,
+  "lon": -74.339468408415,
+  "matched": "1137 GLOBE AVE, MOUNTAINSIDE, NJ, 07092"
+ },
+ "2127 CHURCH ROAD, CHERRY HILL, NJ 08002": {
+  "lat": 39.942701235998,
+  "lon": -75.01603350443,
+  "matched": "2127 CHURCH RD, CHERRY HILL, NJ, 08002"
+ },
+ "2200 Cottontail lane, Somerset NJ 08873": {
+  "lat": 40.531457053891,
+  "lon": -74.549345128261,
+  "matched": "2200 COTTONTAIL LN, SOMERSET, NJ, 08873"
+ },
+ "152 VOSSELLER AVENUE": null,
+ "1115 Green Grove Road, Neptune NJ 07753": null,
+ "270 Industrial Way West, Eatontown, NJ 07724": {
+  "lat": 40.275765754059,
+  "lon": -74.053272731804,
+  "matched": "270 INDUSTRIAL WAY W, EATONTOWN, NJ, 07724"
+ },
+ "11 CONNECTICUT AVE, CHERRY HILL, NJ 08002": {
+  "lat": 39.915963420808,
+  "lon": -75.019617619911,
+  "matched": "11 CONNECTICUT AVE, CHERRY HILL, NJ, 08002"
+ },
+ "16 Monsignor Owens Place, Nutley, NJ, 07110": {
+  "lat": 40.811354799311,
+  "lon": -74.148006478985,
+  "matched": "16 MONSIGNOR OWENS PL, NUTLEY, NJ, 07110"
+ },
+ "777 Paramus Rd.": {
+  "lat": 40.979580062817,
+  "lon": -74.088927441346,
+  "matched": "777 PARAMUS RD, PARAMUS, NJ, 07652"
+ },
+ "86 River Drive, Titusville NJ 08560-1727": {
+  "lat": 40.304361002554,
+  "lon": -74.87704190072,
+  "matched": "86 RIVER DR, TITUSVILLE, NJ, 08560"
+ },
+ "125 RIDGEDALE AVE": null,
+ "87 Pearson Drive Hamilton, NJ 08610": {
+  "lat": 40.186817725686,
+  "lon": -74.705537153105,
+  "matched": "87 PEARSON DR, HAMILTON, NJ, 08610"
+ },
+ "56 Chestnut Street Lumberton NJ. 08048": {
+  "lat": 39.966770706019,
+  "lon": -74.806558497213,
+  "matched": "56 CHESTNUT ST, LUMBERTON, NJ, 08048"
+ },
+ "60 High Street Carteret, NJ 07730": {
+  "lat": 40.572786581733,
+  "lon": -74.223701773757,
+  "matched": "60 HIGH ST, CARTERET, NJ, 07008"
+ },
+ "45 Highland Ave, Whippany, NJ 07981": {
+  "lat": 40.82507434981,
+  "lon": -74.409831549136,
+  "matched": "45 HIGHLAND AVE, WHIPPANY, NJ, 07981"
+ },
+ "65 highland Avenue": null,
+ "238 North Farview Ave": null,
+ "21 Lum Avenue, Chatham, NJ 07928": {
+  "lat": 40.739901116526,
+  "lon": -74.38668805078,
+  "matched": "21 LUM AVE, CHATHAM, NJ, 07928"
+ },
+ "520 N. 4th Street, Building 1, Vineland NJ 08360": {
+  "lat": 39.481010670935,
+  "lon": -75.029120033587,
+  "matched": "520 S 4TH ST, VINELAND, NJ, 08360"
+ },
+ "302 N Franklin Tpke, Ho-Ho-Kus, NJ 07423": {
+  "lat": 41.006619831211,
+  "lon": -74.116077888927,
+  "matched": "302 N FRANKLIN TPKE, HO HO KUS, NJ, 07423"
+ },
+ "45 Sawmill Road, Alloway NJ 08001": {
+  "lat": 39.549552065852,
+  "lon": -75.363058161183,
+  "matched": "45 SAWMILL RD, ALLOWAY, NJ, 08001"
+ },
+ "199 Scoles Avenue Clifton, NJ 07012": {
+  "lat": 40.851815152765,
+  "lon": -74.153296048175,
+  "matched": "199 SCOLES AVE, CLIFTON, NJ, 07012"
+ },
+ "1143 Delsea Drive": null,
+ "1481 Main Ave. Clifton NJ 07011": {
+  "lat": 40.8845894192,
+  "lon": -74.149274510098,
+  "matched": "1481 MAIN AVE, CLIFTON, NJ, 07011"
+ },
+ "15 Union Ave. Clifton, NJ 07011": {
+  "lat": 40.877007772946,
+  "lon": -74.139387294491,
+  "matched": "15 UNION AVE, CLIFTON, NJ, 07011"
+ },
+ "1810 Burnt Mills Road, Bedminster, NJ 07921": {
+  "lat": 40.644999890892,
+  "lon": -74.650877598737,
+  "matched": "1810 BURNT MILLS RD, BEDMINSTER, NJ, 07921"
+ },
+ "1958B Lawrenceville Rd., Lawrenceville, NJ 08648": {
+  "lat": 40.275180242601,
+  "lon": -74.732974757225,
+  "matched": "1958B LAWRENCEVILLE RD, LAWRENCEVILLE, NJ, 08648"
+ },
+ "151 Ryders Lane/ 25 Gibbons Circle, New Brunswick, NJ 08901": {
+  "lat": 40.485494365572,
+  "lon": -74.430628537781,
+  "matched": "25 GIBBONS CIR, NEW BRUNSWICK, NJ, 08901"
+ },
+ "671 Hoes Lane West Piscataway, NJ 08854": {
+  "lat": 40.526552429419,
+  "lon": -74.470947326019,
+  "matched": "671 HOES LN W, PISCATAWAY, NJ, 08854"
+ }
+}
