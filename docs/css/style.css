@@ -393,3 +393,19 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
   .reveal .w { opacity: 1 !important; }
   .wipe { display: none; }
 }
+
+/* ---- round 3: tinted pages, deep-blue key paragraph, wider number boxes ---- */
+:root { --paper: #f3f6fa; }
+.bg-white { background: #fbfcfd; }
+.bg-blue { background: var(--blue); color: #fff; }
+.bg-blue .kicker { color: #bfe3b4; }
+.bg-blue .big-text { color: #fff; }
+.bg-blue .big-text b { font-weight: 800; }
+.bg-blue .reveal .w { opacity: var(--o, .35); }
+.hl { color: inherit; background: linear-gradient(transparent 58%, rgba(127, 201, 104, .55) 58%, rgba(127, 201, 104, .55) 92%, transparent 92%);
+  background-repeat: no-repeat; background-size: 0% 100%; transition: background-size 1.1s var(--ease-out) .2s; padding: 0 .05em; }
+.hl.on { background-size: 100% 100%; }
+.wavy { text-decoration: underline wavy #7fc968; text-decoration-thickness: 2px; text-underline-offset: .22em; }
+.tiles { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+.tile .big { font-size: clamp(2.6rem, 4.4vw, 4.2rem); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .hl { background-size: 100% 100%; transition: none; } }
