@@ -446,3 +446,11 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 .page-head .how { max-width: 46em; font-size: 1.05rem; color: var(--ink); margin-top: var(--s2); }
 .foot-map { font-weight: 700; }
 @media (max-width: 860px) { .sol-grid { grid-template-columns: 1fr; } .sol-map { transform: none; } }
+
+/* wavy "water" underline that draws in left to right: a band-colored strip slides off the wave */
+.wavy { text-decoration: none; padding-bottom: 7px; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  background-image: linear-gradient(var(--blue), var(--blue)), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6' viewBox='0 0 16 6'%3E%3Cpath d='M0 3q4-4 8 0t8 0' fill='none' stroke='%237fc968' stroke-width='1.8'/%3E%3C/svg%3E");
+  background-repeat: no-repeat, repeat-x; background-position: 100% 100%, 0 100%; background-size: 100% 7px, 16px 6px;
+  transition: background-size 2.4s cubic-bezier(.4,.1,.2,1) .5s; }
+.wavy.on { background-size: 0% 7px, 16px 6px; }
+@media (prefers-reduced-motion: reduce) { .wavy { background-size: 0% 7px, 16px 6px; transition: none; } }
