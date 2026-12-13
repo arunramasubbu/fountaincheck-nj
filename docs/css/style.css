@@ -501,3 +501,11 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 @keyframes gavel { 0% { transform: rotate(-55deg); } 70% { transform: rotate(4deg); } 85% { transform: rotate(-3deg); } 100% { transform: rotate(0); } }
 @keyframes slash { from { stroke-dashoffset: 300; } to { stroke-dashoffset: 0; } }
 @keyframes shake { 30% { transform: translateY(3px); } 60% { transform: translateY(-2px); } }
+
+/* 2016 */
+.s2016 .sign { transform-box: fill-box; transform-origin: top center; }
+.s2016.play .sign { animation: flip .5s var(--d) cubic-bezier(.3,1.5,.5,1) both; }
+.s2016.play .ticker { animation: ticker 14s linear infinite; }
+@keyframes flip { from { transform: perspective(200px) rotateX(-95deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-1300px); } }
+.s2016:not(.play) .ticker text { transform: translateX(-380px); }
