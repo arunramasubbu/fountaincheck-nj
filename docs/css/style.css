@@ -476,3 +476,18 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 @media (max-width: 860px) { .ev-grid { grid-template-columns: 1fr; } .ev-arrow { margin-left: calc(59% - 29px); } }
 
 .team-note { margin-top: var(--s5); max-width: 46em; font-size: 1.05rem; }
+
+/* ---- Problem page: full-screen scenes (one background throughout) ---- */
+.story-steps .step { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: var(--s6) 0; }
+.scene-art { max-width: 640px; margin: var(--s5) 0 var(--s3); }
+.scene-art svg { width: 100%; height: auto; max-height: 56vh; display: block; }
+.scene-art figcaption { font-size: .95rem; color: var(--ink-soft); margin-top: 8px; }
+.tw { font-family: "Courier New", Courier, ui-monospace, monospace; font-weight: 700; fill: #3d3020; }
+/* 1988 */
+.s1988.play .stamp { animation: thump .55s 1s cubic-bezier(.2,1.6,.4,1) both; transform-box: fill-box; transform-origin: center; }
+.s1988.play .cooler { animation: rise .7s .1s ease-out both; }
+.s1988.play .check rect { animation: blink 1.2s 1.8s 2 steps(2); }
+@keyframes thump { from { opacity: 0; transform: scale(2.6) rotate(8deg); } to { opacity: 1; transform: none; } }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes blink { 50% { stroke: #c8102e; } }
+@media (max-width: 860px) { .story-steps .step { min-height: 88vh; } .scene-art svg { max-height: none; } }
