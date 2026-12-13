@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><clipPath id="h"><polygon points="60,32 46,56.25 18,56.25 4,32 18,7.75 46,7.75"/></clipPath></defs>
+  <g transform="rotate(-10 32 32)" clip-path="url(#h)">
+    <rect width="64" height="64" fill="#1B4079"/>
+    <path d="M0 35 C 14 25, 22 25, 32 32 S 50 40, 64 29 L64 64 L0 64 Z" fill="#1D6D0D"/>
+    <path d="M0 35 C 14 25, 22 25, 32 32 S 50 40, 64 29" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
