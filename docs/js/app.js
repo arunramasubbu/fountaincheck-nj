@@ -7,6 +7,8 @@
     : Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const $ = (s, el = document) => el.querySelector(s);
+  const fmtET = (iso) => iso ? new Date(iso.replace("Z", ":00Z")).toLocaleString("en-US", { timeZone: "America/New_York",
+    month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" : "—";
 
   // Plain-English link status, grouped for filtering
   const LINK = {
@@ -54,6 +56,7 @@
   // ---------- load ----------
   fetch("data/site.json").then((r) => r.json()).then((d) => {
     DATA = d;
+    d.stats.links_checked_et = fmtET(d.stats.links_checked_utc);
     (d.fountains || []).forEach((f) => { (fountainsBySchool[f.school_id] ||= []).push(f); });
     SCHOOLS = d.pins.map(([id, name, city, county, lat, lon, soa]) => {
       const r = soa ? d.soa[soa] : null;
@@ -77,6 +80,11 @@
     document.querySelectorAll("[data-stat]").forEach((el) => {
       const v = st[el.dataset.stat];
       el.textContent = typeof v === "number" ? fmt(v) : (v ?? "—");
+    });
+    // Tiles without a computed number are hidden, never shown as a dash
+    document.querySelectorAll(".tile").forEach((t) => {
+      const k = t.querySelector("[data-count]")?.dataset.count;
+      if (k && (st[k] === null || st[k] === undefined)) t.hidden = true;
     });
     if (st.somerset_fountains !== null) {
       const m = document.querySelector("[data-somerset-status]");
@@ -174,7 +182,7 @@
       if (s.lat === null) return;
       const st = status(s);
       const m = L.circleMarker([s.lat, s.lon], pinStyle(st, st === "ex" ? 6 : 5))
-        .bindTooltip(esc(s.name), { direction: "top", offset: [0, -4] })
+        .bindTooltip(tipHTML(s), { direction: "top", offset: [0, -4] })
         .on("click", () => openSchool(s.id));
       markers[s.id] = m; layer.addLayer(m);
     });
@@ -185,6 +193,14 @@
       const b = L.latLngBounds(filtered.filter((s) => s.lat !== null).map((s) => [s.lat, s.lon]));
       emap.fitBounds(b, { padding: [30, 30], maxZoom: 13 });
     }
+  }
+
+  function tipHTML(s) {
+    const r = soaOf(s);
+    if (!r) return `<b>${esc(s.name)}</b><br>No state report found`;
+    const d = r.testing_date ? new Date(r.testing_date + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "—";
+    return `<b>${esc(s.name)}</b><br>${esc(s.district)}<br>Last test: ${d}<br>Outlets tested: ${fmt(r.outlets_tested)}, over 15 ppb: ${fmt(r.exceeded_count)}<br>${esc((LINK[r.label] || {}).text || "")}` +
+      (r.group === "district" ? `<br><i>District-level report, not this building</i>` : "");
   }
 
   function renderMore() {
@@ -280,7 +296,7 @@
     h += `<div class="facts">
       <div class="fact"><b>${date(r.testing_date)}</b><span>Testing completed (most recent posted)</span></div>
       <div class="fact"><b>${fmt(r.outlets_tested)}</b><span>Outlets tested</span></div>
-      <div class="fact"><b style="color:${r.exceeded_count > 0 ? COLORS.ex : "inherit"}">${fmt(r.exceeded_count)}</b><span>Outlets over 15 ppb</span></div>
+      <div class="fact"><b style="color:${r.exceeded_count > 0 ? COLORS.ex : "inherit"}">${fmt(r.exceeded_count)}</b><span>Outlets over 15 ppb (reported by the district to NJDOE)</span></div>
       <div class="fact"><b>${date(r.submission_date)}</b><span>Report filed with the state</span></div>
     </div>`;
     if (r.soa_impossible)
@@ -295,7 +311,7 @@
       ${r.link_url ? `<p><a class="btn" href="${esc(r.link_url)}" target="_blank" rel="noopener">${isPdf ? "View original PDF" : "Open the results link"}</a></p>
       <p class="small" style="word-break:break-all">${esc(r.link_url)}</p>` : ""}
     </div>`;
-    h += `<div><h3>Fountain by fountain</h3>`;
+    h += `<div><h3>Fountain by fountain</h3><p class="small">Readings we extracted from the district’s own PDFs.</p>`;
     if (f.length) {
       h += `<div class="table-scroll"><table><thead><tr><th>Outlet</th><th>Result</th><th>Date</th><th>Source</th></tr></thead><tbody>` +
         f.map((o) => {
@@ -310,7 +326,7 @@
     } else {
       h += `<p class="small">Fountain-level readings cover Somerset County only, for now. Use the results link above to see this district’s full results.</p>`;
     }
-    h += `</div><p class="small">Results reflect the most recent posted test, not current water quality. Source: <a href="${esc(DATA.sources.soa)}">NJDOE 2024–25 Statement of Assurance data</a>. Link checked ${esc(DATA.stats.links_checked_utc)} UTC.</p>`;
+    h += `</div><p class="small">Results reflect the most recent posted test, not current water quality. Source: <a href="${esc(DATA.sources.soa)}">NJDOE 2024–25 Statement of Assurance data</a>. Link checked ${esc(DATA.stats.links_checked_et)}.</p>`;
     return h;
   }
   function closeDrawer() {

@@ -76,7 +76,7 @@
         <li>
           <span class="yr">2016</span>
           <p>Newark shuts off drinking water in 30 school buildings after high lead readings. New Jersey starts requiring schools to test.</p>
-          <a class="src" href="https://www.nj.gov/dep/newsrel/2016/16_0012.htm">Source: NJ DEP, March 2016</a>
+          <a class="src" href="https://www.nj.gov/health/news/2016/approved/20160309b.shtml">Source: NJ Dept. of Health, March 2016</a>
         </li>
         <li>
           <span class="yr">2018</span>
@@ -89,7 +89,7 @@
           <a class="src" href="https://www.nj.gov/education/lead/">Source: NJ Dept. of Education</a>
         </li>
       </ol>
-      <p class="core">The results exist. They&rsquo;re scattered across hundreds of district websites, and <span class="serif">no one checks them.</span></p>
+      <p class="core">The results exist. They&rsquo;re scattered across hundreds of district websites, and <span class="serif">we found no public check of them.</span></p>
     </div>
   </section>
 
@@ -97,7 +97,7 @@
   <section class="block" aria-labelledby="solution-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="solution-h">So we checked. <span class="serif">All of it.</span></h2>
+        <h2 id="solution-h">So we <span class="serif">checked.</span></h2>
       </div>
       <div class="cards">
         <article class="card bg-orange">
@@ -115,8 +115,8 @@
         <article class="card bg-pink">
           <span class="num">3</span>
           <h3>One searchable map</h3>
-          <p>Every New Jersey public school, its district&rsquo;s latest state report, and whether the results link works.</p>
-          <span class="meta"><span data-stat="schools_mapped">—</span> schools mapped</span>
+          <p>All <span data-stat="nces_public_schools">—</span> public schools in the federal school directory, plus special-education schools, each with its district&rsquo;s latest state report where we found one.</p>
+          <span class="meta"><span data-stat="schools_mapped">—</span> schools mapped with a state report</span>
         </article>
       </div>
     </div>
@@ -143,7 +143,7 @@
         <a class="tile bg-lavender" href="methods.html#stat-outlets">
           <span class="big" data-count="k12_outlets_over_15">—</span>
           <span class="what">outlets over 15 ppb reported by NJ schools in 2024&ndash;25, out of <span data-stat="k12_outlets_tested">—</span> tested</span>
-          <span class="src">Source: NJDOE SOA data</span>
+          <span class="src">Reported by districts to NJDOE</span>
         </a>
         <a class="tile bg-pink" href="methods.html#stat-map">
           <span class="big" data-count="schools_mapped">—</span>
@@ -153,25 +153,25 @@
         <a class="tile bg-yellow" href="methods.html#stat-childcare">
           <span class="big" data-count="childcare_no_submission">—</span>
           <span class="what">of <span data-stat="childcare_listed">—</span> listed childcare centers never filed a 2024&ndash;25 report</span>
-          <span class="src">Source: NJDOE SOA data</span>
+          <span class="src">Reported to NJDOE</span>
         </a>
         <a class="tile bg-orange" href="methods.html#stat-somerset" data-pending="somerset_fountains">
           <span class="big" data-count="somerset_fountains">—</span>
           <span class="what">Somerset County fountains with readings we extracted</span>
-          <span class="src">Methods</span>
+          <span class="src">Extracted by us from district PDFs</span>
         </a>
         <a class="tile bg-lavender" href="methods.html#stat-somerset" data-pending="somerset_over_15">
           <span class="big" data-count="somerset_over_15">—</span>
           <span class="what">Somerset fountains over 15 ppb, New Jersey&rsquo;s action level</span>
-          <span class="src">Methods</span>
+          <span class="src">Extracted by us from district PDFs</span>
         </a>
         <a class="tile bg-pink" href="methods.html#stat-somerset" data-pending="somerset_over_1">
           <span class="big" data-count="somerset_over_1">—</span>
           <span class="what">Somerset fountains over 1 ppb, the level pediatricians recommend</span>
-          <span class="src">Methods</span>
+          <span class="src">Extracted by us from district PDFs</span>
         </a>
       </div>
-      <p class="note">&ldquo;—&rdquo; means we don&rsquo;t have that number yet. We never fill in an estimate. Links checked <span data-stat="links_checked_utc">—</span> (UTC).</p>
+      <p class="note">Numbers we haven&rsquo;t computed yet are left out, never estimated. Links checked <span data-stat="links_checked_et">—</span>.</p>
     </div>
   </section>
 
@@ -209,6 +209,7 @@
         </div>
         <div id="exploreMap" aria-label="Map of filtered schools"></div>
       </div>
+      <p class="std-note"><b>Results reflect the most recent posted test, not current water quality.</b> Dot colors come from district-level reports, not individual buildings.</p>
       <p class="std-note" id="limitNote">Red dots: the district reported at least one outlet over 15 ppb in 2024&ndash;25. The count covers the whole district, not one building.</p>
     </div>
   </section>
@@ -217,8 +218,7 @@
   <section class="block bg-pink about" aria-labelledby="about-h">
     <div class="wrap">
       <h2 id="about-h" class="sr-only">About us</h2>
-      <!-- TODO(owner): personalize this line in your own words -->
-      <p class="one">Built by a high school student who wanted one simple answer: was this school&rsquo;s water tested, and what did it show?</p>
+      <p class="one">Why we built FountainCheck NJ, and how we used AI to do it.</p>
       <details>
         <summary><span class="btn">Learn more</span></summary>
         <div class="more-text">
@@ -236,7 +236,7 @@
     <ul class="honesty">
       <li><b>Results are a snapshot.</b> They reflect the most recent posted test, not current water quality. Failing outlets must be shut off, so results may come from before a fix.</li>
       <li><b>15 ppb is not a safe level.</b> It&rsquo;s New Jersey&rsquo;s action level. The American Academy of Pediatrics recommends no more than 1 ppb from school fountains.</li>
-      <li><b>Water is one source.</b> For most children, old paint and dust are bigger sources of lead than water.</li>
+      <li><b>Water is one source.</b> &ldquo;Drinking water alone is not typically associated with elevated blood lead levels. It is the buildup of lead from all sources over time&rdquo; that matters. (<a href="https://www.nj.gov/health/news/2016/approved/20160309b.shtml">NJ Dept. of Health, 2016</a>)</li>
       <li><b>Fountain-level data is Somerset County only,</b> for now. Other counties show the district&rsquo;s summary report.</li>
     </ul>
     <div class="fine">
