@@ -459,3 +459,18 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 .pre { opacity: 0; transform: translateY(28px); }
 .pre.in { opacity: 1; transform: none; transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
 @media (prefers-reduced-motion: reduce) { .pre { opacity: 1; transform: none; } }
+
+/* ---- evidence snippet ---- */
+.mono, .tile .big, .lead, .fc-tipbody .fl { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: -0.02em; }
+.ev-grid { display: grid; grid-template-columns: .9fr 1.3fr; gap: var(--s7); align-items: center; }
+.ev-fig { margin: 0; position: relative; }
+.ev-img { position: relative; display: block; background: #fff; border: 1.5px solid var(--ink); border-radius: 6px; transform: rotate(-1.5deg); box-shadow: 6px 6px 0 #d6dfec; overflow: hidden; }
+.ev-img img { display: block; width: 100%; height: auto; }
+.ev-ink { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ev-arrow { width: 160px; margin: 0 0 0 calc(59% - 29px); display: block; }
+.ink { stroke-dasharray: 420; stroke-dashoffset: 420; }
+.evidence .in .ink, .evidence .ink.on { stroke-dashoffset: 0; transition: stroke-dashoffset 1.2s var(--ease-out) .4s; }
+.ev-fig figcaption { font-size: .9rem; color: var(--ink-soft); margin-top: var(--s2); }
+.ev-text h2 .mono { color: var(--lead-o15); }
+@media (prefers-reduced-motion: reduce) { .ink { stroke-dashoffset: 0; } }
+@media (max-width: 860px) { .ev-grid { grid-template-columns: 1fr; } .ev-arrow { margin-left: calc(59% - 29px); } }
