@@ -1,0 +1,687 @@
+soa_id,soa_name,county,nces_leaid,nces_name,match_method,match_score
+district-0010,Absecon Public Schools District (0010),Atlantic,3400660,Absecon Public Schools District,exact_name_county,1.0
+district-0110,Atlantic City School District (0110),Atlantic,3400960,Atlantic City School District,exact_name_county,1.0
+district-0125,Atlantic County Special Services School District (0125),Atlantic,3400006,Atlantic County Special Services School District,exact_name_county,1.0
+district-0120,Atlantic County Vocational School District (0120),Atlantic,3400990,Atlantic County Vocational School District,exact_name_county,1.0
+district-0570,Brigantine Public School District (0570),Atlantic,3402340,Brigantine Public School District,exact_name_county,1.0
+district-0590,Buena Regional School District (0590),Atlantic,3402400,Buena Regional School District,exact_name_county,1.0
+district-0960,Corbin City School District (0960),Atlantic,3403510,Corbin City School District,fuzzy_name_statewide,1.0
+district-1300,Egg Harbor City School District (1300),Atlantic,3404530,Egg Harbor City School District,exact_name_county,1.0
+district-1310,Egg Harbor Township School District (1310),Atlantic,3404560,Egg Harbor Township School District,exact_name_county,1.0
+district-1410,Estell Manor School District (1410),Atlantic,3404860,Estell Manor School District,exact_name_county,1.0
+district-1540,Folsom Borough School District (1540),Atlantic,3405280,Folsom Borough School District,exact_name_county,1.0
+district-1690,Galloway Township Public School District (1690),Atlantic,3405730,Galloway Township Public School District,exact_name_county,1.0
+district-1790,Greater Egg Harbor Regional High School District (1790),Atlantic,3406060,Greater Egg Harbor Regional High School District,exact_name_county,1.0
+district-1940,Hamilton Township School District (1940),Atlantic,3406510,Hamilton Township School District,exact_name_county,1.0
+district-1960,Hammonton School District (1960),Atlantic,3406570,Hammonton School District,exact_name_county,1.0
+district-2680,Linwood City School District (2680),Atlantic,3408670,Linwood City School District,exact_name_county,1.0
+district-2780,Longport Board of Education (2780),Atlantic,3408671,Longport Board of Education,exact_name_county,1.0
+district-2910,Mainland Regional High School (2910),Atlantic,3409360,Mainland Regional High School,exact_name_county,1.0
+district-3020,Margate City School District (3020),Atlantic,3409690,Margate City School District,exact_name_county,1.0
+district-3480,Mullica Township School District (3480),Atlantic,3411070,Mullica Township School District,exact_name_county,1.0
+district-3720,Northfield City School District (3720),Atlantic,3411790,Northfield City School District,exact_name_county,1.0
+district-4180,Pleasantville Public School District (4180),Atlantic,3413200,Pleasantville Public School District,exact_name_county,1.0
+district-4240,Port Republic School District (4240),Atlantic,3413380,Port Republic School District,exact_name_county,1.0
+district-4800,Somers Point School District (4800),Atlantic,3415030,Somers Point School District,exact_name_county,1.0
+district-5350,Ventnor City School District (5350),Atlantic,3416680,Ventnor City School District,exact_name_county,1.0
+district-5760,Weymouth Township School District (5760),Atlantic,3417850,Weymouth Township School District,exact_name_county,1.0
+district-0040,Allendale Public School District (0040),Bergen,3400750,Allendale Public School District,exact_name_county,1.0
+district-0080,Alpine School District (0080),Bergen,3400870,Alpine Public School District,exact_name_county,1.0
+district-0285,Bergen County Special Services School District (0285),Bergen,3401450,Bergen County Special Services School District,exact_name_county,1.0
+district-0290,Bergen County Vocational Technical School District (0290),Bergen,3401470,Bergen County Vocational Technical School District,exact_name_county,1.0
+district-0300,Bergenfield Borough School District (0300),Bergen,3401500,Bergenfield Borough School District,exact_name_county,1.0
+district-0440,Bogota Public School District (0440),Bergen,3401920,Bogota Public School District,exact_name_county,1.0
+district-0740,Carlstadt Public School District (0740),Bergen,3402790,Carlstadt Public School District,exact_name_county,1.0
+district-0745,Carlstadt-East Rutherford Regional High School District (0745),Bergen,3402800,Carlstadt-East Rutherford Regional High School District,exact_name_county,1.0
+district-0890,Cliffside Park School District (0890),Bergen,3403270,Cliffside Park School District,exact_name_county,1.0
+district-0930,Closter Public School District (0930),Bergen,3403390,Closter Public School District,exact_name_county,1.0
+district-0990,Cresskill Public School District (0990),Bergen,3403600,Cresskill Public School District,exact_name_county,1.0
+district-1070,Demarest School District (1070),Bergen,3403810,Demarest School District,exact_name_county,1.0
+district-1130,Dumont Public School District (1130),Bergen,3403990,Dumont Public School District,exact_name_county,1.0
+district-1230,East Rutherford School District (1230),Bergen,3404290,East Rutherford School District,exact_name_county,1.0
+district-1270,Edgewater School District (1270),Bergen,3404440,Edgewater School District,exact_name_county,1.0
+district-1345,Elmwood Park School District (1345),Bergen,3404660,Elmwood Park School District,exact_name_county,1.0
+district-1360,Emerson Public School District (1360),Bergen,3404710,Emerson Public School District,exact_name_county,1.0
+district-1380,Englewood Cliffs School District (1380),Bergen,3404770,Englewood Cliffs School District,exact_name_county,1.0
+district-1370,Englewood Public School District (1370),Bergen,3404740,Englewood Public School District,exact_name_county,1.0
+district-1450,Fair Lawn Public School District (1450),Bergen,3404980,Fair Lawn Public School District,exact_name_county,1.0
+district-1470,Fairview Public School District (1470),Bergen,3405070,Fairview Public School District,exact_name_county,1.0
+district-1550,Fort Lee School District (1550),Bergen,3405310,Fort Lee School District,exact_name_county,1.0
+district-1580,Franklin Lakes School District (1580),Bergen,3405370,Franklin Lakes School District,exact_name_county,1.0
+district-1700,Garfield Public School District (1700),Bergen,3405760,Garfield Public School District,exact_name_county,1.0
+district-1760,Glen Rock Public School District (1760),Bergen,3405970,Glen Rock Public School District,exact_name_county,1.0
+district-1860,Hackensack School District (1860),Bergen,3406270,Hackensack School District,exact_name_county,1.0
+district-2050,Harrington Park School District (2050),Bergen,3406840,Harrington Park School District,exact_name_county,1.0
+district-2080,Hasbrouck Heights School District (2080),Bergen,3406930,Hasbrouck Heights School District,exact_name_county,1.0
+district-2090,Haworth Public School District (2090),Bergen,3406960,Haworth Public School District,exact_name_county,1.0
+district-2180,Hillsdale School District (2180),Bergen,3407260,Hillsdale School District,exact_name_county,1.0
+district-2200,Ho-Ho-Kus School District (2200),Bergen,3407320,Ho-Ho-Kus School District,exact_name_county,1.0
+district-2620,Leonia Public School District (2620),Bergen,3408520,Leonia Public School District,exact_name_county,1.0
+district-2710,Little Ferry Public School District (2710),Bergen,3408760,Little Ferry Public School District,exact_name_county,1.0
+district-2740,Lodi School District (2740),Bergen,3408850,Lodi School District,exact_name_county,1.0
+district-2860,Lyndhurst Public School District (2860),Bergen,3409210,Lyndhurst Public School District,exact_name_county,1.0
+district-2900,Mahwah Township Public School District (2900),Bergen,3409330,Mahwah Township Public School District,exact_name_county,1.0
+district-3060,Maywood School District (3060),Bergen,3409810,Maywood School District,exact_name_county,1.0
+district-3170,Midland Park School District (3170),Bergen,3410140,Midland Park School District,exact_name_county,1.0
+district-3330,Montvale Board of Education School District (3330),Bergen,3410620,Montvale Board of Education School District,exact_name_county,1.0
+district-3350,Moonachie School District (3350),Bergen,3410680,Moonachie School District,exact_name_county,1.0
+district-3550,New Milford Public School District (3550),Bergen,3411280,New Milford Public School District,exact_name_county,1.0
+district-3600,North Arlington School District (3600),Bergen,3411430,North Arlington School District,exact_name_county,1.0
+district-3700,Northern Highlands Regional High School District (3700),Bergen,3411730,Northern Highlands Regional High School District,exact_name_county,1.0
+district-3710,Northern Valley Regional High School District (3710),Bergen,3411760,Northern Valley Regional High School District,exact_name_county,1.0
+district-3730,Northvale Public School District (3730),Bergen,3411820,Northvale Public School District,exact_name_county,1.0
+district-3740,Norwood Public School District (3740),Bergen,3411850,Norwood Public School District,exact_name_county,1.0
+district-3760,Oakland Public School District (3760),Bergen,3411910,Oakland Public School District,exact_name_county,1.0
+district-3850,Old Tappan Public School District (3850),Bergen,3412180,Old Tappan Public School District,exact_name_county,1.0
+district-3870,Oradell Public School District (3870),Bergen,3412240,Oradell Public School District,exact_name_county,1.0
+district-3910,Palisades Park School District (3910),Bergen,3412360,Palisades Park School District,exact_name_county,1.0
+district-3930,Paramus Public School District (3930),Bergen,3412420,Paramus Public School District,exact_name_county,1.0
+district-3940,Park Ridge School District (3940),Bergen,3412450,Park Ridge School District,exact_name_county,1.0
+district-3960,Pascack Valley Regional High School District (3960),Bergen,3412510,Pascack Valley Regional High School District,exact_name_county,1.0
+district-4300,Ramapo Indian Hills Regional High School District (4300),Bergen,3413560,Ramapo Indian Hills Regional High School District,exact_name_county,1.0
+district-4310,Ramsey School District (4310),Bergen,3413590,Ramsey School District,exact_name_county,1.0
+district-4380,Ridgefield Park Public School District (4380),Bergen,3413800,Ridgefield Park Public School District,exact_name_county,1.0
+district-4370,Ridgefield School District (4370),Bergen,3413770,Ridgefield School District,exact_name_county,1.0
+district-4390,Ridgewood Public School District (4390),Bergen,3413830,Ridgewood Public School District,exact_name_county,1.0
+district-4405,River Dell Regional School District (4405),Bergen,3412260,River Dell Regional School District,exact_name_county,1.0
+district-4410,River Edge School District (4410),Bergen,3413890,River Edge School District,exact_name_county,1.0
+district-4430,River Vale Public School District (4430),Bergen,3413950,River Vale Public School District,exact_name_county,1.0
+district-4470,Rochelle Park School District (4470),Bergen,3414070,Rochelle Park School District,exact_name_county,1.0
+district-4500,Rockleigh School District (4500),Bergen,3414160,Rockleigh School District,exact_name_county,1.0
+district-4600,Rutherford School District (4600),Bergen,3414460,Rutherford School District,exact_name_county,1.0
+district-4610,Saddle Brook School District (4610),Bergen,3414490,Saddle Brook School District,exact_name_county,1.0
+district-4620,Saddle River School District (4620),Bergen,3414520,Saddle River School District,exact_name_county,1.0
+district-4845,South Bergen Jointure Commission School District (4845),Bergen,3400007,South  Bergen Jointure Commission School District,exact_name_county,1.0
+district-4870,South Hackensack School District (4870),Bergen,3415240,South Hackensack School District,exact_name_county,1.0
+district-5150,Teaneck School District (5150),Bergen,3416080,Teaneck School District,exact_name_county,1.0
+district-5160,Tenafly Public School District (5160),Bergen,3416110,Tenafly Public School District,exact_name_county,1.0
+district-5330,Upper Saddle River School District (5330),Bergen,3416620,Upper Saddle River School District,exact_name_county,1.0
+district-5410,Waldwick School District (5410),Bergen,3416860,Waldwick School District,exact_name_county,1.0
+district-5430,Wallington Boro School District (5430),Bergen,3416920,Wallington Boro School District,exact_name_county,1.0
+district-5755,Westwood Regional School District (5755),Bergen,3417820,Westwood Regional School District,exact_name_county,1.0
+district-5880,Woodcliff Lake School District (5880),Bergen,3418210,Woodcliff Lake School District,exact_name_county,1.0
+district-5830,Wood-Ridge School District (5830),Bergen,3418300,Wood-Ridge School District,exact_name_county,1.0
+district-5920,Wyckoff Township Public School District (5920),Bergen,3418360,Wyckoff Township Public School District,exact_name_county,1.0
+district-0200,Bass River Township Board of Education (0200),Burlington,3401200,Bass River Township Board of Education,exact_name_county,1.0
+district-0380,Beverly City School District (0380),Burlington,3401740,Beverly City School District,exact_name_county,1.0
+district-0475,Bordentown Regional School District (0475),Burlington,3402030,Bordentown Regional School District,exact_name_county,1.0
+district-0600,Burlington City Public School District (0600),Burlington,3402430,Burlington City Public School District,exact_name_county,1.0
+district-0610,Burlington County Institute of Technology School District (0610),Burlington,3402490,Burlington County Institute of Technology School District,exact_name_county,1.0
+district-0605,Burlington County Special Services School District (0605),Burlington,3402440,Burlington County Special Services School District,exact_name_county,1.0
+district-0620,Burlington Township School District (0620),Burlington,3402460,Burlington Township School District,exact_name_county,1.0
+district-0830,Chesterfield Township School District (0830),Burlington,3403090,Chesterfield Township School District,exact_name_county,1.0
+district-0840,Cinnaminson Township School District (0840),Burlington,3403120,Cinnaminson Township School District,exact_name_county,1.0
+district-1030,Delanco Township School District (1030),Burlington,3403690,Delanco Township School District,exact_name_county,1.0
+district-1060,Delran Township School District (1060),Burlington,3403780,Delran Township School District,exact_name_county,1.0
+district-1250,Eastampton Township School District (1250),Burlington,3404350,Eastampton Township School District,exact_name_county,1.0
+district-1280,Edgewater Park Township School District (1280),Burlington,3404470,Edgewater Park Township School District,exact_name_county,1.0
+district-1420,Evesham Township School District (1420),Burlington,3404890,Evesham Township School District,exact_name_county,1.0
+district-1520,Florence Township School District (1520),Burlington,3405220,Florence Township School District,exact_name_county,1.0
+district-1910,Hainesport Township School District (1910),Burlington,3406420,Hainesport Township School District,exact_name_county,1.0
+district-2610,Lenape Regional High School District (2610),Burlington,3408490,Lenape Regional High School District,exact_name_county,1.0
+district-2850,Lumberton Township Board of Education (2850),Burlington,3409180,Lumberton Township Board of Education,exact_name_county,1.0
+district-2960,Mansfield Township School District (2960),Burlington,3409510,Mansfield Township School District,exact_name_county,1.0
+district-3010,Maple Shade School District (3010),Burlington,3409660,Maple Shade School District,exact_name_county,1.0
+district-3070,Medford Lakes School District (3070),Burlington,3409840,Medford Lakes School District,exact_name_county,1.0
+district-3080,Medford Township School District (3080),Burlington,3409870,Medford Township School District,exact_name_county,1.0
+district-3360,Moorestown Township Public School District (3360),Burlington,3410710,Moorestown Township Public School District,exact_name_county,1.0
+district-3430,Mount Holly Township Public School District (3430),Burlington,3410920,Mount Holly Township Public School District,exact_name_county,1.0
+district-3440,Mount Laurel Township School District (3440),Burlington,3410950,Mount Laurel Township School District,exact_name_county,1.0
+district-3540,New Hanover Township (3540),Burlington,3411250,New Hanover Township,exact_name_county,1.0
+district-3650,North Hanover Township School District (3650),Burlington,3411580,North Hanover Township School District,exact_name_county,1.0
+district-3690,Northern Burlington County Regional School District (3690),Burlington,3411700,Northern Burlington County Regional School District,exact_name_county,1.0
+district-3920,Palmyra Public School District (3920),Burlington,3412390,Palmyra Public School District,exact_name_county,1.0
+district-4050,Pemberton Township School District (4050),Burlington,3412810,Pemberton Township School District,exact_name_county,1.0
+district-4320,Rancocas Valley Regional High School District (4320),Burlington,3413620,Rancocas Valley Regional High School District,exact_name_county,1.0
+district-4450,Riverside Township School District (4450),Burlington,3414010,Riverside Township School District,exact_name_county,1.0
+district-4460,Riverton School District (4460),Burlington,3414040,Riverton School District,exact_name_county,1.0
+district-4740,Shamong Township School District (4740),Burlington,3414880,Shamong Township School District,exact_name_county,1.0
+district-4930,Southampton Township School District (4930),Burlington,3415420,Southampton Township School District,exact_name_county,1.0
+district-5010,Springfield Township School District (5010),Burlington,3415660,Springfield Township School District,exact_name_county,1.0
+district-5130,Tabernacle Township School District (5130),Burlington,3416020,Tabernacle Township School District,exact_name_county,1.0
+district-5490,Washington Township School District (5490),Burlington,3417040,Washington Township School District,exact_name_county,1.0
+district-5720,Westampton Township Public School District (5720),Burlington,3417730,Westampton Township Public School District,exact_name_county,1.0
+district-5805,Willingboro Public School District (5805),Burlington,3418000,Willingboro Public School District,exact_name_county,1.0
+district-5890,Woodland Township School District (5890),Burlington,3418240,Woodland Township School District,exact_name_county,1.0
+district-0150,Audubon Public School District (0150),Camden,3401050,Audubon Public School District,exact_name_county,1.0
+district-0190,Barrington School District (0190),Camden,3401170,Barrington School District,exact_name_county,1.0
+district-0260,Bellmawr Public School District (0260),Camden,3401380,Bellmawr Public School District,exact_name_county,1.0
+district-0330,Berlin Borough School District (0330),Camden,3401590,Berlin Borough School District,exact_name_county,1.0
+district-0340,Berlin Township School District (0340),Camden,3401620,Berlin Township School District,exact_name_county,1.0
+district-0390,Black Horse Pike Regional School District (0390),Camden,3401770,Black Horse Pike Regional School District,exact_name_county,1.0
+district-0580,Brooklawn Public School District (0580),Camden,3402370,Brooklawn Public School District,exact_name_county,1.0
+district-0680,Camden City School District (0680),Camden,3402640,Camden City School District,exact_name_county,1.0
+district-0695,Camden County Educational Services Commission (0695),Camden,3480340,Camden County Educational Services Commission,exact_name_county,1.0
+district-0700,Camden County Technical School District (0700),Camden,3402670,Camden County Technical School District,exact_name_county,1.0
+district-1801,"Camden Prep, Inc. (1801)",Camden,3400776,Camden Prep Inc.,exact_name_county,1.0
+district-0800,Cherry Hill School District (0800),Camden,3403000,Cherry Hill School District,exact_name_county,1.0
+district-0810,Chesilhurst Board of Education (0810),Camden,3403030,Chesilhurst Board of Education,exact_name_county,1.0
+district-0880,Clementon Elementary School District (0880),Camden,3403240,Clementon Elementary School District,exact_name_county,1.0
+district-0940,Collingswood Public School District (0940),Camden,3403420,Collingswood Public School District,exact_name_county,1.0
+district-1255,Eastern Camden County Regional School District (1255),Camden,3404380,Eastern Camden County Regional School District,exact_name_county,1.0
+district-1720,Gibbsboro Elementary School District (1720),Camden,3405850,Gibbsboro Elementary School District,exact_name_county,1.0
+district-1770,Gloucester City Public School District (1770),Camden,3406000,Gloucester City Public School District,exact_name_county,1.0
+district-1780,Gloucester Township Public Schools (1780),Camden,3406030,Gloucester Township Public Schools,exact_name_county,1.0
+district-1880,HADDON HEIGHTS School District (1880),Camden,3406330,HADDON HEIGHTS School District,exact_name_county,1.0
+district-1890,Haddon Township School District (1890),Camden,3406360,Haddon Township School District,exact_name_county,1.0
+district-1900,Haddonfield School District (1900),Camden,3406390,Haddonfield School District,exact_name_county,1.0
+district-2130,Hi Nella (2130),Camden,3407080,Hi Nella,exact_name_county,1.0
+district-1799,"KIPP: Cooper Norcross, A New Jersey Nonprofit Corporation (1799)",Camden,3400777,KIPP: Cooper Norcross A New Jersey Nonprofit Corporation,exact_name_county,1.0
+district-2540,Laurel Springs School District (2540),Camden,3408280,Laurel Springs School District,exact_name_county,1.0
+district-2560,Lawnside School District (2560),Camden,3408340,Lawnside School District,exact_name_county,1.0
+district-2670,Lindenwold Public School District (2670),Camden,3408640,Lindenwold Public School District,exact_name_county,1.0
+district-2890,Magnolia School District (2890),Camden,3409300,Magnolia School District,exact_name_county,1.0
+district-1802,"Mastery Schools of Camden, Inc. (1802)",Camden,3400772,Mastery Schools of Camden Inc.,exact_name_county,1.0
+district-3110,Merchantville School District (3110),Camden,3409960,Merchantville School District,exact_name_county,1.0
+district-3420,Mt. Ephraim School District (3420),Camden,3410890,Mt. Ephraim School District,exact_name_county,1.0
+district-3770,Oaklyn Public School District (3770),Camden,3411940,Oaklyn Public School District,exact_name_county,1.0
+district-4060,Pennsauken Township Board of Education School District (4060),Camden,3412870,Pennsauken Township Board of Education School District,exact_name_county,1.0
+district-4110,Pine Hill School District (4110),Camden,3412990,Pine Hill School District,exact_name_county,1.0
+district-4590,Runnemede Public School District (4590),Camden,3414430,Runnemede Public School District,exact_name_county,1.0
+district-4790,Somerdale School District (4790),Camden,3415000,Somerdale School District,exact_name_county,1.0
+district-5035,Sterling Regional School District (5035),Camden,3402880,Sterling Regional School District,exact_name_county,1.0
+district-5080,Stratford School District (5080),Camden,3415870,Stratford School District,exact_name_county,1.0
+district-5400,Voorhees Township School District (5400),Camden,3416830,Voorhees Township School District,exact_name_county,1.0
+district-5560,Waterford Township School District (5560),Camden,3417250,Waterford Township School District,exact_name_county,1.0
+district-5820,Winslow Township School District (5820),Camden,3418060,Winslow Township School District,exact_name_county,1.0
+district-5900,Woodlynne School District (5900),Camden,3418270,Woodlynne School District,exact_name_county,1.0
+district-0170,Avalon School District (0170),Cape May,3401110,Avalon School District,exact_name_county,1.0
+district-0710,Cape May City School District (0710),Cape May,3402700,Cape May City School District,exact_name_county,1.0
+district-0715,Cape May County Special Services School District (0715),Cape May,3402740,Cape May County Special Services School District,exact_name_county,1.0
+district-0720,Cape May County Technical High School District (0720),Cape May,3402730,Cape May County Technical High School District,exact_name_county,1.0
+district-0730,Cape May Point School District (0730),Cape May,3402760,Cape May Point School District,exact_name_county,1.0
+district-1080,Dennis Township School District (1080),Cape May,3403840,Dennis Township School District,exact_name_county,1.0
+district-2820,Lower Cape May Regional School District (2820),Cape May,3409090,Lower Cape May Regional School District,exact_name_county,1.0
+district-2840,Lower Township Elementary School District (2840),Cape May,3409150,Lower Township Elementary School District,exact_name_county,1.0
+district-3130,Middle Township Public School District (3130),Cape May,3410020,Middle Township Public School District,exact_name_county,1.0
+district-3680,North Wildwood School District (3680),Cape May,3411670,North Wildwood School District,exact_name_county,1.0
+district-3780,Ocean City School District (3780),Cape May,3411970,Ocean City School District,exact_name_county,1.0
+district-4700,Sea Isle City Board of Education (4700),Cape May,3414760,Sea Isle City Board of Education,exact_name_county,1.0
+district-5060,Stone Harbor School District (5060),Cape May,3415810,Stone Harbor School District,exact_name_county,1.0
+district-5340,Upper Township School District (5340),Cape May,3416650,Upper Township School District,exact_name_county,1.0
+district-5610,West Cape May School District (5610),Cape May,3417400,West Cape May School District,exact_name_county,1.0
+district-5700,West Wildwood School District (5700),Cape May,3417670,West Wildwood School District,exact_name_county,1.0
+district-5790,Wildwood City School District (5790),Cape May,3417940,Wildwood City School District,exact_name_county,1.0
+district-5800,Wildwood Crest Borough School District (5800),Cape May,3417970,Wildwood Crest Borough School District,exact_name_county,1.0
+district-5840,Woodbine School District (5840),Cape May,3418090,Woodbine School District,exact_name_county,1.0
+district-0540,Bridgeton City School District (0540),Cumberland,3402250,Bridgeton City School District,exact_name_county,1.0
+district-0950,Commercial Township School District (0950),Cumberland,3403480,Commercial Township School District,exact_name_county,1.0
+district-0995,Cumberland County Board of Vocational Education (0995),Cumberland,3403610,Cumberland County Board of Vocational Education,exact_name_county,1.0
+district-0997,Cumberland Regional School District (0997),Cumberland,3403620,Cumberland Regional School District,exact_name_county,1.0
+district-1020,Deerfield Township School District (1020),Cumberland,3403660,Deerfield Township School District,exact_name_county,1.0
+district-1120,Downe Township School District (1120),Cumberland,3403960,Downe Township School District,exact_name_county,1.0
+district-1460,Fairfield Township School District (1460),Cumberland,3405040,Fairfield Township School District,exact_name_county,1.0
+district-1820,Greenwich Township School District (1820),Cumberland,3406150,Greenwich Township School District,exact_name_county,1.0
+district-2270,Hopewell Township School District (2270),Cumberland,3407500,Hopewell Township School District,exact_name_county,1.0
+district-2570,Lawrence Township School District (2570),Cumberland,3408370,Lawrence Township School District,exact_name_county,1.0
+district-3050,Maurice River Township School District (3050),Cumberland,3409780,Maurice River Township School District,exact_name_county,1.0
+district-3230,Millville School District (3230),Cumberland,3410320,Millville School District,exact_name_county,1.0
+district-5070,Stow Creek Township School District (5070),Cumberland,3415840,Stow Creek Township School District,exact_name_county,1.0
+district-5300,Upper Deerfield Township School District (5300),Cumberland,3416530,Upper Deerfield Township School District,exact_name_county,1.0
+district-5390,Vineland Public School District (5390),Cumberland,3416800,Vineland Public School District,exact_name_county,1.0
+district-0410,Bloomfield Township School District (0410),Essex,3401830,Bloomfield Township School District,exact_name_county,1.0
+district-0660,Caldwell-West School District (0660),Essex,3402580,Caldwell-West School District,exact_name_county,1.0
+district-0760,Cedar Grove Township School District (0760),Essex,3402850,Cedar Grove Township School District,exact_name_county,1.0
+district-1210,East Orange School District (1210),Essex,3404230,East Orange School District,exact_name_county,1.0
+district-1390,Essex County Schools of Technology (1390),Essex,3404800,Essex County Schools of Technology,exact_name_county,1.0
+district-1400,Essex Fells School District (1400),Essex,3404830,Essex Fells School District,exact_name_county,1.0
+district-1387,Essex Regional Educational Services Commission (1387),Essex,3480300,Essex Regional Educational Services Commission,exact_name_county,1.0
+district-1465,Fairfield Public School District (1465),Essex,3405010,Fairfield Public School District,exact_name_county,1.0
+district-1750,Glen Ridge Public School District (1750),Essex,3405940,Glen Ridge Public School District,exact_name_county,1.0
+district-2330,Irvington Public School District (2330),Essex,3407680,Irvington Public School District,exact_name_county,1.0
+district-2730,Livingston Board of Education School District (2730),Essex,3408820,Livingston Board of Education School District,exact_name_county,1.0
+district-3190,Millburn Township School District (3190),Essex,3410200,Millburn Township School District,exact_name_county,1.0
+district-3310,Montclair Public School District (3310),Essex,3410560,Montclair Public School District,exact_name_county,1.0
+district-3570,Newark Public School District (3570),Essex,3411340,Newark Public School District,exact_name_county,1.0
+district-3630,North Caldwell School District (3630),Essex,3411520,North Caldwell School District,exact_name_county,1.0
+district-3750,Nutley Public School District (3750),Essex,3411880,Nutley Public School District,exact_name_county,1.0
+district-3880,ORANGE BOARD OF EDUCATION School District (3880),Essex,3412270,ORANGE BOARD OF EDUCATION School District,exact_name_county,1.0
+district-4530,Roseland School District (4530),Essex,3414250,Roseland School District,exact_name_county,1.0
+district-4900,South Orange-Maplewood School District (4900),Essex,3415330,South Orange-Maplewood School District,exact_name_county,1.0
+district-5370,Verona Public School District (5370),Essex,3416740,Verona Public School District,exact_name_county,1.0
+district-5630,West Essex Regional School District (5630),Essex,3417460,West Essex Regional School District,exact_name_county,1.0
+district-5680,West Orange Public Schools (5680),Essex,3417610,West Orange Public Schools,exact_name_county,1.0
+district-0860,Clayton Public School District (0860),Gloucester,3403180,Clayton Public School District,exact_name_county,1.0
+district-0870,Clearview Regional High School District (0870),Gloucester,3403210,Clearview Regional High School District,exact_name_county,1.0
+district-4940,Delsea Regional High School District (4940),Gloucester,3415450,Delsea Regional High School District,exact_name_county,1.0
+district-1100,Deptford Township Public School District (1100),Gloucester,3403900,Deptford Township Public School District,exact_name_county,1.0
+district-1180,East Greenwich Township School District (1180),Gloucester,3404140,East Greenwich Township School District,exact_name_county,1.0
+district-1330,Elk Township School District (1330),Gloucester,3404620,Elk Township School District,exact_name_county,1.0
+district-1715,Gateway Regional High School District (1715),Gloucester,3405820,Gateway Regional High School District,exact_name_county,1.0
+district-1730,Glassboro School District (1730),Gloucester,3405880,Glassboro School District,exact_name_county,1.0
+district-1774,Gloucester County Special Services School District (1774),Gloucester,3480363,Gloucester County Special Services School District,exact_name_county,1.0
+district-1775,Gloucester County Vocational-Technical School District (1775),Gloucester,3406040,Gloucester County Vocational-Technical School District,exact_name_county,1.0
+district-1830,Greenwich Township School District (1830),Gloucester,3406180,Greenwich Township School District,exact_name_county,1.0
+district-2070,Harrison Township School District (2070),Gloucester,3406900,Harrison Township School District,exact_name_county,1.0
+district-2440,Kingsway Regional School District (2440),Gloucester,3407980,Kingsway Regional School District,exact_name_county,1.0
+district-2750,Logan Township School District (2750),Gloucester,3408880,Logan Township School District,exact_name_county,1.0
+district-2990,Mantua Township School District (2990),Gloucester,3409600,Mantua Township School District,exact_name_county,1.0
+district-3280,Monroe Township Public School District (3280),Gloucester,3410470,Monroe Township Public School District,exact_name_county,1.0
+district-3490,National Park Boro School District (3490),Gloucester,3411100,National Park Boro School District,exact_name_county,1.0
+district-3580,Newfield Boro School District (3580),Gloucester,3411370,Newfield Boro School District,fuzzy_name_statewide,1.0
+district-4020,Paulsboro School District (4020),Gloucester,3412720,Paulsboro School District,exact_name_county,1.0
+district-4140,Pitman Boro School District (4140),Gloucester,3413080,Pitman Boro School District,exact_name_county,1.0
+district-4880,South Harrison Township School District (4880),Gloucester,3415270,South Harrison Township School District,exact_name_county,1.0
+district-5120,Swedesboro-Woolwich School District (5120),Gloucester,3415990,Swedesboro-Woolwich School District,exact_name_county,1.0
+district-1590,Township of Franklin School District (1590),Gloucester,3405430,Township of Franklin School District,exact_name_county,1.0
+district-5500,Washington Township School District (5500),Gloucester,3417070,Washington Township School District,exact_name_county,1.0
+district-5590,Wenonah Boro School District (5590),Gloucester,3417340,Wenonah  Boro School District,exact_name_county,1.0
+district-5620,West Deptford Township School District (5620),Gloucester,3417430,West Deptford Township School District,exact_name_county,1.0
+district-5740,Westville Boro Public School District (5740),Gloucester,3417790,Westville Boro Public School District,exact_name_county,1.0
+district-5860,Woodbury City Public School District (5860),Gloucester,3418150,Woodbury City Public School District,exact_name_county,1.0
+district-5870,Woodbury Heights Public School District (5870),Gloucester,3418180,Woodbury Heights Public School District,exact_name_county,1.0
+district-0220,Bayonne School District (0220),Hudson,3401260,Bayonne School District,exact_name_county,1.0
+district-1200,East Newark School District (1200),Hudson,3404200,East Newark School District,exact_name_county,1.0
+district-1850,Guttenberg School District (1850),Hudson,3406240,Guttenberg School District,exact_name_county,1.0
+district-2060,Harrison Public Schools (2060),Hudson,3406870,Harrison Public Schools,exact_name_county,1.0
+district-2210,Hoboken Public School District (2210),Hudson,3407350,Hoboken Public School District,exact_name_county,1.0
+district-2295,Hudson County Schools of Technology School District (2295),Hudson,3407570,Hudson County Schools of Technology School District,exact_name_county,1.0
+district-2390,Jersey City Public Schools (2390),Hudson,3407830,Jersey City Public Schools,exact_name_county,1.0
+district-2410,Kearny (2410),Hudson,3407890,Kearny,exact_name_county,1.0
+district-3610,North Bergen School District (3610),Hudson,3411460,North Bergen School District,exact_name_county,1.0
+district-4730,Secaucus School District (4730),Hudson,3414850,Secaucus School District,exact_name_county,1.0
+district-5240,Union City School District (5240),Hudson,3416380,Union City School District,exact_name_county,1.0
+district-5580,Weehawken Public School District (5580),Hudson,3417310,Weehawken Public School District,exact_name_county,1.0
+district-5670,West New York School District (5670),Hudson,3417580,West New York School District,exact_name_county,1.0
+district-0020,Alexandria Township School District (0020),Hunterdon,3400690,Alexandria Township School District,exact_name_county,1.0
+district-0370,Bethlehem Township School District (0370),Hunterdon,3401710,Bethlehem Township School District,exact_name_county,1.0
+district-0430,Bloomsbury Borough School District (0430),Hunterdon,3401890,Bloomsbury Borough School District,exact_name_county,1.0
+district-0670,Califon Borough School District (0670),Hunterdon,3402610,Califon Borough School District,exact_name_county,1.0
+district-0920,Clinton Township School District (0920),Hunterdon,3403360,Clinton Township School District,exact_name_county,1.0
+district-0910,Clinton-Glen Gardner School District (0910),Hunterdon,3403330,Clinton-Glen Gardner School District,exact_name_county,1.0
+district-1040,Delaware Township School District (1040),Hunterdon,3403720,Delaware Township School District,exact_name_county,1.0
+district-1050,Delaware Valley Regional High School District (1050),Hunterdon,3403750,Delaware Valley Regional High School District,exact_name_county,1.0
+district-1160,East Amwell Township School District (1160),Hunterdon,3404080,East Amwell Township School District,exact_name_county,1.0
+district-1510,Flemington-Raritan Regional School District (1510),Hunterdon,3405190,Flemington-Raritan Regional School District,exact_name_county,1.0
+district-1600,Franklin Township School District (1600),Hunterdon,3405460,Franklin Township School District,exact_name_county,1.0
+district-1680,Frenchtown Borough School District (1680),Hunterdon,3405700,Frenchtown Borough School District,exact_name_county,1.0
+district-1970,Hampton Borough School District (1970),Hunterdon,3406600,Hampton Borough School District,exact_name_county,1.0
+district-2140,High Bridge Borough School District (2140),Hunterdon,3407110,High Bridge Borough School District,exact_name_county,1.0
+district-2220,Holland Township School District (2220),Hunterdon,3407380,Holland Township School District,exact_name_county,1.0
+district-2300,Hunterdon Central Regional High School District (2300),Hunterdon,3407590,Hunterdon Central Regional High School District,exact_name_county,1.0
+district-2305,Hunterdon County Educational Services Commission (2305),Hunterdon,3480360,Hunterdon County Educational Services Commission,exact_name_county,1.0
+district-2308,Hunterdon County Vocational School District (2308),Hunterdon,3400050,Hunterdon County Vocational School District,exact_name_county,1.0
+district-2450,Kingwood Township School District (2450),Hunterdon,3408010,Kingwood Township School District,exact_name_county,1.0
+district-2590,Lebanon Borough School District (2590),Hunterdon,3408430,Lebanon Borough School District,exact_name_county,1.0
+district-2600,Lebanon Township School District (2600),Hunterdon,3408460,Lebanon Township School District,exact_name_county,1.0
+district-3180,Milford Borough School District (3180),Hunterdon,3410170,Milford Borough School District,exact_name_county,1.0
+district-3660,North Hunterdon-Voorhees Regional High School District (3660),Hunterdon,3411610,North Hunterdon-Voorhees Regional High School District,exact_name_county,1.0
+district-4350,Readington Township School District (4350),Hunterdon,3413710,Readington Township School District,exact_name_county,1.0
+district-1376,South Hunterdon Regional School District (1376),Hunterdon,3400769,South Hunterdon Regional School District,exact_name_county,1.0
+district-5180,Tewksbury Township School District (5180),Hunterdon,3416170,Tewksbury Township School District,exact_name_county,1.0
+district-5270,Union Township School District (5270),Hunterdon,3416440,Union Township School District,exact_name_county,1.0
+district-3105,Area Vocational Technical School District of Mercer County (3105),Mercer,3409950,Area Vocational Technical School District of Mercer County,exact_name_county,1.0
+district-1245,East Windsor Regional School District (1245),Mercer,3404320,East Windsor Regional School District,exact_name_county,1.0
+district-1430,Ewing Township School District (1430),Mercer,3404920,Ewing Township School District,exact_name_county,1.0
+district-1950,Hamilton Township Public School District (1950),Mercer,3406540,Hamilton Township Public School District,exact_name_county,1.0
+district-2280,Hopewell Valley Regional School District (2280),Mercer,3407530,Hopewell Valley Regional School District,exact_name_county,1.0
+district-2580,Lawrence Township Public School District (2580),Mercer,3408400,Lawrence Township Public School District,exact_name_county,1.0
+district-1431,Marie H. Katzenbach School for the Deaf (1431),Mercer,3400778,Marie H. Katzenbach School for the Deaf,exact_name_county,1.0
+district-3103,Mercer County Special Services School District (3103),Mercer,3480200,Mercer County Special Services School District,exact_name_county,1.0
+district-4255,Princeton Public School District (4255),Mercer,3413410,Princeton Public School District,exact_name_county,1.0
+district-5510,Robbinsville Public School District (5510),Mercer,3417100,Robbinsville Public School District,exact_name_county,1.0
+district-5210,Trenton Public School District (5210),Mercer,3416290,Trenton Public School District,exact_name_county,1.0
+district-5715,West Windsor-Plainsboro Regional School District (5715),Mercer,3417700,West Windsor-Plainsboro Regional School District,exact_name_county,1.0
+district-0750,Carteret Public School District (0750),Middlesex,3402820,Carteret Public School District,exact_name_county,1.0
+district-0970,Cranbury Township School District (0970),Middlesex,3403540,Cranbury Township School District,exact_name_county,1.0
+district-1140,Dunellen Public School District (1140),Middlesex,3404020,Dunellen Public School District,exact_name_county,1.0
+district-1170,East Brunswick Township School District (1170),Middlesex,3404110,East Brunswick Township School District,exact_name_county,1.0
+district-1290,Edison Township School District (1290),Middlesex,3404500,Edison Township School District,exact_name_county,1.0
+district-3145,Educational Services Commission of New Jersey (3145),Middlesex,3480180,Educational Services Commission of New Jersey,exact_name_county,1.0
+district-2150,Highland Park Boro School District (2150),Middlesex,3407170,Highland Park Boro School District,exact_name_county,1.0
+district-2370,Jamesburg Public School District (2370),Middlesex,3407770,Jamesburg Public School District,exact_name_county,1.0
+district-3120,Metuchen Public School District (3120),Middlesex,3409990,Metuchen Public School District,exact_name_county,1.0
+district-3140,Middlesex Borough School District (3140),Middlesex,3410050,Middlesex Borough School District,exact_name_county,1.0
+district-3150,Middlesex County Vocational and Technical School District (3150),Middlesex,3410080,Middlesex County Vocational and Technical School District,exact_name_county,1.0
+district-3220,Milltown School District (3220),Middlesex,3410290,Milltown School District,exact_name_county,1.0
+district-3290,Monroe Township School District (3290),Middlesex,3410500,Monroe Township School District,exact_name_county,1.0
+district-3530,New Brunswick School District (3530),Middlesex,3411220,New Brunswick School District,exact_name_county,1.0
+district-3620,North Brunswick Township School District (3620),Middlesex,3411490,North Brunswick Township School District,exact_name_county,1.0
+district-3845,Old Bridge Township School District (3845),Middlesex,3409270,Old Bridge Township School District,exact_name_county,1.0
+district-4090,Perth Amboy Public School District (4090),Middlesex,3412930,Perth Amboy Public School District,exact_name_county,1.0
+district-4130,Piscataway Township School District (4130),Middlesex,3413050,Piscataway Township School District,exact_name_county,1.0
+district-4660,Sayreville School District (4660),Middlesex,3414640,Sayreville School District,exact_name_county,1.0
+district-4830,South Amboy School District (4830),Middlesex,3415120,South Amboy School District,exact_name_county,1.0
+district-4860,South Brunswick School District (4860),Middlesex,3415210,South Brunswick School District,exact_name_county,1.0
+district-4910,South Plainfield School District (4910),Middlesex,3415360,South Plainfield School District,exact_name_county,1.0
+district-4920,South River Public School District (4920),Middlesex,3415390,South River Public School District,exact_name_county,1.0
+district-4970,Spotswood Public School District (4970),Middlesex,3415540,Spotswood Public School District,exact_name_county,1.0
+district-5850,Woodbridge Township School District (5850),Middlesex,3418120,Woodbridge Township School District,exact_name_county,1.0
+district-0050,Allenhurst School District (0050),Monmouth,3400780,Allenhurst School District,exact_name_county,1.0
+district-0100,Asbury Park School District (0100),Monmouth,3400930,Asbury Park School District,exact_name_county,1.0
+district-0180,Avon Boro School District (0180),Monmouth,3401140,Avon Boro School District,exact_name_county,1.0
+district-0225,Bayshore Jointure Commission School District (0225),Monmouth,3400069,Bayshore Jointure Commission School District,exact_name_county,1.0
+district-0270,Belmar Elementary School District (0270),Monmouth,3401410,Belmar Elementary School District,exact_name_county,1.0
+district-0500,Bradley Beach School District (0500),Monmouth,3402130,Bradley Beach School District,exact_name_county,1.0
+district-0560,Brielle Boro School District (0560),Monmouth,3402310,Brielle Boro School District,exact_name_county,1.0
+district-0945,Colts Neck Township School District (0945),Monmouth,3403450,Colts Neck Township School District,exact_name_county,1.0
+district-1000,Deal Boro School District (1000),Monmouth,3403630,Deal Boro School District,exact_name_county,1.0
+district-1260,Eatontown Public School District (1260),Monmouth,3404410,Eatontown Public School District,exact_name_county,1.0
+district-1440,Fair Haven School District (1440),Monmouth,3404950,Fair Haven School District,exact_name_county,1.0
+district-1490,Farmingdale Public School District (1490),Monmouth,3405130,Farmingdale Public School District,exact_name_county,1.0
+district-1640,Freehold Borough School District (1640),Monmouth,3405580,Freehold Borough School District,exact_name_county,1.0
+district-1650,Freehold Regional High School District (1650),Monmouth,3405610,Freehold Regional High School District,exact_name_county,1.0
+district-1660,Freehold Township School District (1660),Monmouth,3405640,Freehold Township School District,exact_name_county,1.0
+district-2105,Hazlet Township Public School District (2105),Monmouth,3413680,Hazlet Township Public School District,exact_name_county,1.0
+district-1456,Henry Hudson Regional School District (1456),Monmouth,3407050,Henry Hudson Regional School District,fuzzy_name_county,1.0
+district-2230,Holmdel Township School District (2230),Monmouth,3407410,Holmdel Township School District,exact_name_county,1.0
+district-2290,Howell Township Public School District (2290),Monmouth,3407560,Howell Township Public School District,exact_name_county,1.0
+district-2320,Interlaken School District (2320),Monmouth,3407650,Interlaken School District,exact_name_county,1.0
+district-2400,Keansburg School District (2400),Monmouth,3407860,Keansburg School District,exact_name_county,1.0
+district-2430,Keyport School District (2430),Monmouth,3407950,Keyport School District,exact_name_county,1.0
+district-4840,Lake Como School District (4840),Monmouth,3415150,Lake Como School District,exact_name_county,1.0
+district-2720,Little Silver Boro School District (2720),Monmouth,3408790,Little Silver Boro School District,exact_name_county,1.0
+district-5645,Loch Arbour School District (5645),Monmouth,3400790,Loch Arbour School District,exact_name_county,1.0
+district-2770,LONG BRANCH PUBLIC SCHOOL District (2770),Monmouth,3408940,LONG BRANCH PUBLIC SCHOOL District,exact_name_county,1.0
+district-2920,Manalapan-Englishtown Regional School District (2920),Monmouth,3409390,Manalapan-Englishtown Regional School District,exact_name_county,1.0
+district-2930,Manasquan School District (2930),Monmouth,3409420,Manasquan School District,exact_name_county,1.0
+district-3030,Marlboro Township School District (3030),Monmouth,3409720,Marlboro Township School District,exact_name_county,1.0
+district-3040,Matawan-Aberdeen Regional School District (3040),Monmouth,3409750,Matawan-Aberdeen Regional School District,exact_name_county,1.0
+district-3160,Middletown Township Public School District (3160),Monmouth,3410110,Middletown Township Public School District,exact_name_county,1.0
+district-3200,Millstone Township School District (3200),Monmouth,3410230,Millstone Township School District,exact_name_county,1.0
+district-3250,Monmouth Beach School District (3250),Monmouth,3410380,Monmouth Beach School District,exact_name_county,1.0
+district-3260,Monmouth County Vocational School District (3260),Monmouth,3417500,Monmouth County Vocational School District,exact_name_county,1.0
+district-3270,Monmouth Regional High School (3270),Monmouth,3410440,Monmouth Regional High School,exact_name_county,1.0
+district-3255,Monmouth-Ocean Educational Services Commission School Distri (3255),Monmouth,3480240,Monmouth-Ocean Educational Services Commission School Distri,exact_name_county,1.0
+district-3500,Neptune City School District (3500),Monmouth,3411130,Neptune City School District,exact_name_county,1.0
+district-3510,Neptune Township School District (3510),Monmouth,3411160,Neptune Township School District,exact_name_county,1.0
+district-3830,Oceanport School District (3830),Monmouth,3412120,Oceanport School District,exact_name_county,1.0
+district-4360,Red Bank Borough Public School District (4360),Monmouth,3413740,Red Bank Borough Public School District,exact_name_county,1.0
+district-4365,Red Bank Regional School District (4365),Monmouth,3413750,Red Bank Regional School District,exact_name_county,1.0
+district-4520,Roosevelt Borough Public School District (4520),Monmouth,3414220,Roosevelt Borough Public School District,exact_name_county,1.0
+district-4570,Rumson Borough School District (4570),Monmouth,3414370,Rumson Borough School District,exact_name_county,1.0
+district-4580,Rumson-Fair Haven Regional High School District (4580),Monmouth,3414400,Rumson-Fair Haven Regional High School District,exact_name_county,1.0
+district-4690,Sea Girt Borough School District (4690),Monmouth,3414730,Sea Girt Borough School District,exact_name_county,1.0
+district-4760,Shore Regional High School District (4760),Monmouth,3414940,Shore Regional High School District,exact_name_county,1.0
+district-4770,Shrewsbury Borough School District (4770),Monmouth,3414970,Shrewsbury Borough School District,exact_name_county,1.0
+district-4980,Spring Lake Borough (4980),Monmouth,3415570,Spring Lake Borough,exact_name_county,1.0
+district-4990,Spring Lake Heights School District (4990),Monmouth,3415600,Spring Lake Heights School District,exact_name_county,1.0
+district-5185,Tinton Falls School District (5185),Monmouth,3416200,Tinton Falls School District,exact_name_county,1.0
+district-3810,Township of Ocean School District (3810),Monmouth,3412060,Township of Ocean School District,exact_name_county,1.0
+district-5230,Union Beach Public School District (5230),Monmouth,3416350,Union Beach Public School District,exact_name_county,1.0
+district-5310,Upper Freehold Regional School District (5310),Monmouth,3416560,Upper Freehold Regional School District,exact_name_county,1.0
+district-5420,Wall Township Public School District (5420),Monmouth,3416890,Wall Township Public School District,exact_name_county,1.0
+district-5640,West Long Branch School District (5640),Monmouth,3417490,West Long Branch School District,exact_name_county,1.0
+district-0450,Boonton Town Public School District (0450),Morris,3401950,Boonton Town Public School District,exact_name_county,1.0
+district-0460,Boonton Township School District (0460),Morris,3401980,Boonton Township School District,exact_name_county,1.0
+district-0630,Butler Public School District (0630),Morris,3402520,Butler Public School District,exact_name_county,1.0
+district-0820,Chester Township School District (0820),Morris,3403060,Chester Township School District,exact_name_county,1.0
+district-1090,Denville Township K-8 School District (1090),Morris,3403870,Denville Township K-8 School District,exact_name_county,1.0
+district-1110,Dover Public School District (1110),Morris,3403930,Dover Public School District,exact_name_county,1.0
+district-1190,East Hanover Township School District (1190),Morris,3404170,East Hanover Township School District,exact_name_county,1.0
+district-3364,Educational Services Commission of Morris County (3364),Morris,3480260,Educational Services Commission of Morris County,exact_name_county,1.0
+district-1530,Florham Park School District (1530),Morris,3405250,Florham Park School District,exact_name_county,1.0
+district-1990,Hanover Park Regional High School District (1990),Morris,3406660,Hanover Park Regional High School District,exact_name_county,1.0
+district-2000,Hanover Township School District (2000),Morris,3406690,Hanover Township School District,exact_name_county,1.0
+district-2010,Harding Township School District (2010),Morris,3406720,Harding Township School District,exact_name_county,1.0
+district-2380,Jefferson Township Public School District (2380),Morris,3407800,Jefferson Township Public School District,exact_name_county,1.0
+district-2460,Kinnelon School District (2460),Morris,3408040,Kinnelon School District,exact_name_county,1.0
+district-2650,Lincoln Park School District (2650),Morris,3408580,Lincoln Park School District,exact_name_county,1.0
+district-4000,Long Hill Township School District (4000),Morris,3412660,Long Hill Township School District,exact_name_county,1.0
+district-2870,Madison Public School District (2870),Morris,3409240,Madison Public School District,exact_name_county,1.0
+district-3090,Mendham Borough School District (3090),Morris,3409900,Mendham Borough School District,exact_name_county,1.0
+district-3100,Mendham Township School District (3100),Morris,3409930,Mendham Township School District,exact_name_county,1.0
+district-3240,Mine Hill Township School District (3240),Morris,3410350,Mine Hill Township School District,exact_name_county,1.0
+district-3340,Montville Township School District (3340),Morris,3410650,Montville Township School District,exact_name_county,1.0
+district-3365,Morris County Vocational School District (3365),Morris,3410720,Morris County Vocational School District,exact_name_county,1.0
+district-3370,Morris Hills Regional School District (3370),Morris,3410740,Morris Hills Regional School District,exact_name_county,1.0
+district-3380,Morris Plains School District (3380),Morris,3410770,Morris Plains School District,exact_name_county,1.0
+district-3385,Morris School District (3385),Morris,3410810,Morris School District,exact_name_county,1.0
+district-3410,Mount Arlington Public School District (3410),Morris,3410860,Mount Arlington Public School District,exact_name_county,1.0
+district-3450,Mount Olive Township School District (3450),Morris,3410980,Mount Olive Township School District,exact_name_county,1.0
+district-3460,Mountain Lakes Public School District (3460),Morris,3411010,Mountain Lakes Public School District,exact_name_county,1.0
+district-3520,Netcong School District (3520),Morris,3411190,Netcong School District,exact_name_county,1.0
+district-3950,Parsippany-Troy Hills Township School District (3950),Morris,3412480,Parsippany-Troy Hills Township School District,exact_name_county,1.0
+district-4080,Pequannock Township School District (4080),Morris,3412900,Pequannock Township School District,exact_name_county,1.0
+district-4330,Randolph Township School District (4330),Morris,3413650,Randolph Township School District,exact_name_county,1.0
+district-4440,Riverdale School District (4440),Morris,3413980,Riverdale School District,exact_name_county,1.0
+district-4480,Rockaway Borough School District (4480),Morris,3414100,Rockaway Borough School District,exact_name_county,1.0
+district-4490,Rockaway Township School District (4490),Morris,3414130,Rockaway Township School District,exact_name_county,1.0
+district-4560,Roxbury Township School District (4560),Morris,3414340,Roxbury Township School District,exact_name_county,1.0
+district-0785,School District of the Chathams (0785),Morris,3400004,School District of the Chathams,exact_name_county,1.0
+district-5520,Washington Township School District (5520),Morris,3417130,Washington Township School District,exact_name_county,1.0
+district-5660,West Morris Regional High School District (5660),Morris,3417550,West Morris Regional High School District,exact_name_county,1.0
+district-5770,Wharton Borough School District (5770),Morris,3417880,Wharton Borough School District,exact_name_county,1.0
+district-0185,Barnegat Township School District (0185),Ocean,3416470,Barnegat Township School District,exact_name_county,1.0
+district-0210,Bay Head Borough School District (0210),Ocean,3401230,Bay Head Borough School District,exact_name_county,1.0
+district-0230,Beach Haven School District (0230),Ocean,3401290,Beach Haven School District,exact_name_county,1.0
+district-0320,Berkeley Township School District (0320),Ocean,3401560,Berkeley Township School District,exact_name_county,1.0
+district-0530,Brick Township Public School District (0530),Ocean,3402220,Brick Township Public School District,exact_name_county,1.0
+district-0770,Central Regional School District (0770),Ocean,3402910,Central Regional School District,exact_name_county,1.0
+district-1150,Eagleswood Township School District (1150),Ocean,3404050,Eagleswood Township School District,exact_name_county,1.0
+district-2350,Island Heights School District (2350),Ocean,3407710,Island Heights School District,exact_name_county,1.0
+district-2360,Jackson Township School District (2360),Ocean,3407740,Jackson Township School District,exact_name_county,1.0
+district-2480,Lacey Township School District (2480),Ocean,3408100,Lacey Township School District,exact_name_county,1.0
+district-2500,Lakehurst School District (2500),Ocean,3408160,Lakehurst School District,exact_name_county,1.0
+district-2520,Lakewood Township School District (2520),Ocean,3408220,Lakewood Township School District,exact_name_county,1.0
+district-2550,Lavallette Borough School District (2550),Ocean,3408310,Lavallette Borough School District,exact_name_county,1.0
+district-2690,Little Egg Harbor Township School District (2690),Ocean,3408700,Little Egg Harbor Township School District,exact_name_county,1.0
+district-2760,Long Beach Island Consolidated School District (2760),Ocean,3408910,Long Beach Island School District,manual_review,1.0
+district-2940,Manchester Township School District (2940),Ocean,3409450,Manchester Township School District,exact_name_county,1.0
+district-3790,Ocean County Vocational Technical School District (3790),Ocean,3411980,Ocean County Vocational Technical School District,exact_name_county,1.0
+district-3800,Ocean Gate School District (3800),Ocean,3412030,Ocean Gate School District,exact_name_county,1.0
+district-3820,Ocean Township School District (3820),Ocean,3412090,Ocean Township School District,exact_name_county,1.0
+district-4105,Pinelands Regional School District (4105),Ocean,3413000,Pinelands Regional School District,exact_name_county,1.0
+district-4190,Plumsted Township School District (4190),Ocean,3413230,Plumsted Township School District,exact_name_county,1.0
+district-4220,Point Pleasant Beach School District (4220),Ocean,3413320,Point Pleasant Beach School District,exact_name_county,1.0
+district-4210,Point Pleasant Borough School District (4210),Ocean,3413290,Point Pleasant Borough School District,exact_name_county,1.0
+district-4710,Seaside Heights School District (4710),Ocean,3414790,Seaside Heights School District,exact_name_county,1.0
+district-4720,Seaside Park Borough School District (4720),Ocean,3414820,Seaside Park Borough School District,exact_name_county,1.0
+district-4950,Southern Regional School District (4950),Ocean,3415480,Southern Regional School District,exact_name_county,1.0
+district-5020,Stafford Township School District (5020),Ocean,3415690,Stafford Township School District,exact_name_county,1.0
+district-5190,Toms River Regional School District (5190),Ocean,3416230,Toms River Regional School District,exact_name_county,1.0
+district-5220,Tuckerton Borough School District (5220),Ocean,3416320,Tuckerton Borough School District,exact_name_county,1.0
+district-0420,Bloomingdale School District (0420),Passaic,3401860,Bloomingdale School District,exact_name_county,1.0
+district-0900,Clifton Public School District (0900),Passaic,3403300,Clifton Public School District,exact_name_county,1.0
+district-1920,Haledon Public School District (1920),Passaic,3406450,Haledon Public School District,exact_name_county,1.0
+district-2100,Hawthorne Public School District (2100),Passaic,3406990,Hawthorne Public School District,exact_name_county,1.0
+district-2510,Lakeland Regional High School District (2510),Passaic,3408190,Lakeland Regional High School District,exact_name_county,1.0
+district-2700,Little Falls Township Public School District (2700),Passaic,3408730,Little Falls Township Public School District,exact_name_county,1.0
+district-3640,North Haledon School District (3640),Passaic,3411550,North Haledon School District,exact_name_county,1.0
+district-3975,Northern Region Educational Services Commission (3975),Passaic,3480364,Northern Region Educational Services Commission,exact_name_county,1.0
+district-3970,Passaic City School District (3970),Passaic,3412540,Passaic City School District,exact_name_county,1.0
+district-3980,Passaic County Manchester Regional High School District (3980),Passaic,3412600,Passaic County Manchester Regional High School District,exact_name_county,1.0
+district-3995,Passaic County Technical-Vocational School District (3995),Passaic,3412630,Passaic County Technical-Vocational School District,exact_name_county,1.0
+district-3990,Passaic Valley Regional High School District (3990),Passaic,3412570,Passaic Valley Regional High School District,exact_name_county,1.0
+district-4010,Paterson Public School District (4010),Passaic,3412690,Paterson Public School District,exact_name_county,1.0
+district-4230,Pompton Lakes School District (4230),Passaic,3413350,Pompton Lakes School District,exact_name_county,1.0
+district-4270,Prospect Park Public School District (4270),Passaic,3413470,Prospect Park Public School District,exact_name_county,1.0
+district-4400,Ringwood School District (4400),Passaic,3413860,Ringwood School District,exact_name_county,1.0
+district-5200,Totowa Public School District (5200),Passaic,3416260,Totowa Public School District,exact_name_county,1.0
+district-5440,Wanaque School District (5440),Passaic,3416950,Wanaque School District,exact_name_county,1.0
+district-5570,Wayne Township Public School District (5570),Passaic,3417280,Wayne Township Public School District,exact_name_county,1.0
+district-5650,West Milford Township Public School District (5650),Passaic,3417520,West Milford Township Public School District,exact_name_county,1.0
+district-5690,Woodland Park School District (5690),Passaic,3417640,Woodland Park School District,exact_name_county,1.0
+district-0060,Alloway Twp School District (0060),Salem,3400810,Alloway Twp School District,exact_name_county,1.0
+district-1350,Elsinboro Township School District (1350),Salem,3404680,Elsinboro Township School District,exact_name_county,1.0
+district-2950,Mannington Township School District (2950),Salem,3409480,Mannington Township School District,exact_name_county,1.0
+district-3860,Oldmans Township School District (3860),Salem,3412210,Oldmans Township School District,exact_name_county,1.0
+district-4070,Penns Grove-Carneys Point Regional School District (4070),Salem,3412840,Penns Grove-Carneys Point Regional School District,exact_name_county,1.0
+district-4075,Pennsville School District (4075),Salem,3409120,Pennsville School District,exact_name_county,1.0
+district-4150,Pittsgrove Township School District (4150),Salem,3413110,Pittsgrove Township School District,exact_name_county,1.0
+district-4280,Quinton Township School District (4280),Salem,3413500,Quinton Township School District,exact_name_county,1.0
+district-4630,Salem City School District (4630),Salem,3414550,Salem City School District,exact_name_county,1.0
+district-4635,Salem County Special Services School District (4635),Salem,3480361,Salem County Special Services School District,exact_name_county,1.0
+district-4640,Salem County Vocational Technical School District (4640),Salem,3414580,Salem County Vocational Technical School District,exact_name_county,1.0
+district-2800,The Lower Alloways Creek School District (2800),Salem,3409030,The Lower Alloways Creek School District,exact_name_county,1.0
+district-5320,UPPER PITTSGROVE TWP School District (5320),Salem,3416590,UPPER PITTSGROVE TWP School District,exact_name_county,1.0
+district-5910,Woodstown-Pilesgrove Regional School District (5910),Salem,3418330,Woodstown-Pilesgrove Regional School District,exact_name_county,1.0
+district-0240,Bedminster Township Public School District (0240),Somerset,3401320,Bedminster Township Public School District,exact_name_county,1.0
+district-0350,Bernards Township School District (0350),Somerset,3401650,Bernards Township School District,exact_name_county,1.0
+district-0490,Bound Brook School District (0490),Somerset,3402100,Bound Brook School District,exact_name_county,1.0
+district-0510,Branchburg Township School District (0510),Somerset,3402160,Branchburg Township School District,exact_name_county,1.0
+district-0555,Bridgewater-Raritan Regional School District (0555),Somerset,3402280,Bridgewater-Raritan Regional School District,exact_name_county,1.0
+district-1610,Franklin Township Public School District (1610),Somerset,3405490,Franklin Township Public School District,exact_name_county,1.0
+district-1810,Green Brook Township Public School District (1810),Somerset,3406120,Green Brook Township Public School District,exact_name_county,1.0
+district-2170,Hillsborough Township Public School District (2170),Somerset,3407230,Hillsborough Township Public School District,exact_name_county,1.0
+district-3000,Manville School District (3000),Somerset,3409630,Manville School District,exact_name_county,1.0
+district-3320,Montgomery Township School District (3320),Somerset,3410590,Montgomery Township School District,exact_name_county,1.0
+district-3670,North Plainfield School District (3670),Somerset,3411640,North Plainfield School District,exact_name_county,1.0
+district-4805,Somerset County Educational Services Commission School Distr (4805),Somerset,3480280,Somerset County Educational Services Commission School Distr,exact_name_county,1.0
+district-4810,Somerset County Vocational and Technical School District (4810),Somerset,3415060,Somerset County Vocational and Technical School District,exact_name_county,1.0
+district-4815,Somerset Hills Regional School District (4815),Somerset,3400009,Somerset Hills Regional School District,exact_name_county,1.0
+district-4820,Somerville Public School District (4820),Somerset,3415090,Somerville Public School District,exact_name_county,1.0
+district-4850,South Bound Brook Public School District (4850),Somerset,3415180,South Bound Brook Public School District,exact_name_county,1.0
+district-5470,Warren Township School District (5470),Somerset,3416980,Warren Township School District,exact_name_county,1.0
+district-5540,Watchung Borough School District (5540),Somerset,3417190,Watchung Borough School District,exact_name_county,1.0
+district-5550,Watchung Hills Regional High School District (5550),Somerset,3417220,Watchung Hills Regional High School District,exact_name_county,1.0
+district-0090,Andover Regional School District (0090),Sussex,3400900,Andover Regional School District,exact_name_county,1.0
+district-0640,Byram Township School District (0640),Sussex,3402550,Byram Township School District,exact_name_county,1.0
+district-1560,Frankford Township Consolidated School District (1560),Sussex,3405340,Frankford Township Consolidated School District,exact_name_county,1.0
+district-1570,Franklin Borough School District (1570),Sussex,3405400,Franklin Borough School District,exact_name_county,1.0
+district-1630,Fredon Township School District (1630),Sussex,3405550,Fredon Township School District,exact_name_county,1.0
+district-1800,Green Township School District (1800),Sussex,3406090,Green Township School District,exact_name_county,1.0
+district-1930,Hamburg School District (1930),Sussex,3406480,Hamburg School District,exact_name_county,1.0
+district-1980,Hampton Township School District (1980),Sussex,3406630,Hampton Township School District,exact_name_county,1.0
+district-2030,Hardyston Township School District (2030),Sussex,3406780,Hardyston Township School District,exact_name_county,1.0
+district-2165,High Point Regional High School District (2165),Sussex,3407140,High Point Regional High School District,exact_name_county,1.0
+district-2240,Hopatcong Borough School District (2240),Sussex,3407440,Hopatcong Borough School District,exact_name_county,1.0
+district-2465,Kittatinny Regional School District (2465),Sussex,3408060,Kittatinny Regional School District,exact_name_county,1.0
+district-2490,Lafayette Township School District (2490),Sussex,3408130,Lafayette Township School District,exact_name_county,1.0
+district-2615,Lenape Valley Regional High School District (2615),Sussex,3408500,Lenape Valley Regional High School District,exact_name_county,1.0
+district-3300,Montague Township School District (3300),Sussex,3410530,Montague Township School District,exact_name_county,1.0
+district-3590,Newton Public School District (3590),Sussex,3411400,Newton Public School District,exact_name_county,1.0
+district-5105,Northern Hills Academy School District (5105),Sussex,,,unmatched,0.0
+district-3840,Ogdensburg Borough School District (3840),Sussex,3412150,Ogdensburg Borough School District,exact_name_county,1.0
+district-4650,Sandyston-Walpack Consolidated School District (4650),Sussex,3414610,Sandyston-Walpack Consolidated School District,exact_name_county,1.0
+district-4960,Sparta Township Public School District (4960),Sussex,3415510,Sparta Township Public School District,exact_name_county,1.0
+district-5030,Stanhope School District (5030),Sussex,3415720,Stanhope School District,exact_name_county,1.0
+district-5040,Stillwater Township School District (5040),Sussex,3415750,Stillwater Township School District,exact_name_county,1.0
+district-5110,Sussex County Technical School District (5110),Sussex,3415930,Sussex County Technical School District,exact_name_county,1.0
+district-5100,Sussex-Wantage Regional School District (5100),Sussex,3415960,Sussex-Wantage Regional School District,exact_name_county,1.0
+district-5360,Vernon Township School District (5360),Sussex,3416710,Vernon Township School District,exact_name_county,1.0
+district-5435,Wallkill Valley Regional High School (5435),Sussex,3416870,Wallkill Valley Regional High School,exact_name_county,1.0
+district-0310,Berkeley Heights School District (0310),Union,3401530,Berkeley Heights School District,exact_name_county,1.0
+district-0850,Clark Township Public School District (0850),Union,3403150,Clark Township Public School District,exact_name_county,1.0
+district-0980,Cranford Public School District (0980),Union,3403570,Cranford Public School District,exact_name_county,1.0
+district-1320,Elizabeth Public Schools (1320),Union,3404590,Elizabeth Public Schools,exact_name_county,1.0
+district-1710,Garwood Boro (1710),Union,3405790,Garwood Boro,fuzzy_name_county,0.889
+district-2190,Hillside Public School District (2190),Union,3407290,Hillside Public School District,exact_name_county,1.0
+district-2420,Kenilworth School District (2420),Union,3407920,Kenilworth School District,exact_name_county,1.0
+district-2660,Linden Public School District (2660),Union,3408610,Linden Public School District,exact_name_county,1.0
+district-3395,Morris-Union Jointure Commission School District (3395),Union,3400005,Morris-Union Jointure Commission School District,exact_name_county,1.0
+district-3470,Mountainside School District (3470),Union,3411040,Mountainside School District,exact_name_county,1.0
+district-3560,New Providence School District (3560),Union,3411310,New Providence School District,exact_name_county,1.0
+district-4160,Plainfield Public School District (4160),Union,3413140,Plainfield Public School District,exact_name_county,1.0
+district-4290,Rahway Public School District (4290),Union,3413530,Rahway Public School District,exact_name_county,1.0
+district-4550,Roselle Park Public School District (4550),Union,3414310,Roselle Park Public School District,exact_name_county,1.0
+district-4540,Roselle Public School District (4540),Union,3414280,Roselle Public School District,exact_name_county,1.0
+district-4670,Scotch Plains-Fanwood School District (4670),Union,3414670,Scotch Plains-Fanwood School District,exact_name_county,1.0
+district-5000,Springfield Public School District (5000),Union,3415630,Springfield Public School District,exact_name_county,1.0
+district-5090,Summit Public School District (5090),Union,3415900,Summit Public School District,exact_name_county,1.0
+district-5290,Township of Union School District (5290),Union,3416500,Township of Union School District,exact_name_county,1.0
+district-5245,Union County Educational Services Commission (5245),Union,3416400,Union County Educational Services Commission,exact_name_county,1.0
+district-5260,Union County Vocational-Technical School District (5260),Union,3418040,Union County Vocational-Technical School District,exact_name_county,1.0
+district-5730,Westfield Public School District (5730),Union,3417760,Westfield Public School District,exact_name_county,1.0
+district-5810,Winfield Township (5810),Union,3418030,Winfield Township,exact_name_county,1.0
+district-0030,Allamuchy Township School District (0030),Warren,3400720,Allamuchy Township School District,exact_name_county,1.0
+district-0070,Alpha Borough School District (0070),Warren,3400840,Alpha Borough School District,exact_name_county,1.0
+district-0280,Belvidere School District (0280),Warren,3401440,Belvidere School District,exact_name_county,1.0
+district-0400,Blairstown Elementary Township School District (0400),Warren,3401800,Blairstown Elementary Township School District,exact_name_county,1.0
+district-1620,Franklin Township School District (1620),Warren,3405520,Franklin Township School District,exact_name_county,1.0
+district-1670,Frelinghuysen Township School District (1670),Warren,3405670,Frelinghuysen Township School District,exact_name_county,1.0
+district-1785,Great Meadows Regional School District (1785),Warren,3400008,Great Meadows Regional School District,exact_name_county,1.0
+district-1840,Greenwich Township School District (1840),Warren,3406210,Greenwich Township School District,exact_name_county,1.0
+district-1870,Hackettstown Public School District (1870),Warren,3406300,Hackettstown Public School District,exact_name_county,1.0
+district-2040,Harmony Township School District (2040),Warren,3406810,Harmony Township School District,exact_name_county,1.0
+district-2250,Hope Township School District (2250),Warren,3407470,Hope Township School District,exact_name_county,1.0
+district-2470,Knowlton Township School District (2470),Warren,3408070,Knowlton Township School District,exact_name_county,1.0
+district-2790,Lopatcong Township School District (2790),Warren,3409000,Lopatcong Township School District,exact_name_county,1.0
+district-2970,Mansfield Township Elementary School District (2970),Warren,3409540,Mansfield Township Elementary School District,exact_name_county,1.0
+district-3675,North Warren Regional School District (3675),Warren,3409550,North Warren Regional,exact_name_county,1.0
+district-3890,Oxford Township School District (3890),Warren,3412300,Oxford Township School District,exact_name_county,1.0
+district-4100,Phillipsburg School District (4100),Warren,3412960,Phillipsburg School District,exact_name_county,1.0
+district-4200,Pohatcong Township School District (4200),Warren,3413260,Pohatcong Township School District,exact_name_county,1.0
+district-5450,Warren County Special Services School District (5450),Warren,3480362,Warren County Special Services School District,exact_name_county,1.0
+district-5460,Warren County Vocational Technical School (5460),Warren,3417920,Warren County Vocational Technical School,exact_name_county,1.0
+district-5465,Warren Hills Regional School District (5465),Warren,3416970,Warren Hills Regional School District,exact_name_county,1.0
+district-5480,Washington Borough School District (5480),Warren,3417010,Washington Borough School District,exact_name_county,1.0
+district-5530,Washington Township School District (5530),Warren,3417160,Washington Township School District,exact_name_county,1.0
+district-5780,White Township Consolidated School District (5780),Warren,3417910,White Township Consolidated School District,exact_name_county,1.0
+charter-6060,Atlantic Community Charter School (6060),Atlantic,3400771,Atlantic Community Charter School,exact_name_county,1.0
+charter-7410,Chartertech High School for the Performing Arts (7410),Atlantic,3400019,Chartertech High School for the Performing Arts,exact_name_county,1.0
+charter-6104,Principle Academy Charter School (6104),Atlantic,3400783,Principle Academy Charter School,exact_name_county,1.0
+charter-6013,Bergen Arts and Science Charter School (6013),Bergen,3400715,Bergen Arts and Science Charter School,exact_name_county,1.0
+charter-6430,Englewood on the Palisades Charter School (6430),Bergen,3400014,Englewood on the Palisades Charter School,exact_name_county,1.0
+charter-7890,Teaneck Community Charter School (7890),Bergen,3400015,Teaneck Community Charter School,exact_name_county,1.0
+charter-6076,Benjamin Banneker Preparatory Charter School (6076),Burlington,3400744,Benjamin Banneker Preparatory Charter School,exact_name_county,1.0
+charter-6026,Riverbank Charter School of Excellence (6026),Burlington,3400731,Riverbank Charter School of Excellence,exact_name_county,1.0
+charter-6107,Camden's Promise Charter School (6107),Camden,3400785,Camden's Promise Charter School,exact_name_county,1.0
+charter-6240,Freedom Prep Charter School (6240),Camden,,,unmatched,0.0
+charter-6086,Hope Community Charter School (6086),Camden,3400763,Hope Community Charter School,exact_name_county,1.0
+charter-7109,LEAP Academy University Charter School (7109),Camden,3400078,LEAP Academy University Charter School,exact_name_county,1.0
+charter-6100,Bridgeton Public Charter School (6100),Cumberland,3400782,Bridgeton Public Charter School,exact_name_county,1.0
+charter-6089,Compass Academy Charter School (6089),Cumberland,3400766,Compass Academy Charter School,exact_name_county,1.0
+charter-6069,Millville Public Charter School (6069),Cumberland,3400749,Millville Public Charter School District,exact_name_county,1.0
+charter-6028,Vineland Public Charter School (6028),Cumberland,3400729,Vineland Public Charter School,exact_name_county,1.0
+charter-6110,Achieve Community Charter School (6110),Essex,,,unmatched,0.0
+charter-6022,Burch Charter School of Excellence (6022),Essex,3400724,Burch Charter School of Excellence,exact_name_county,1.0
+charter-6320,Discovery Charter School (6320),Essex,3400020,Discovery Charter School,exact_name_county,1.0
+charter-6410,East Orange Community Charter School (6410),Essex,3400021,East Orange Community Charter School,exact_name_county,1.0
+charter-6665,Gray Charter School (6665),Essex,3400064,Gray Charter School,exact_name_county,1.0
+charter-6053,Great Oaks Legacy Charter School (6053),Essex,3400751,Great Oaks Legacy Charter School,exact_name_county,1.0
+charter-6109,LEAD Charter School (6109),Essex,3400788,LEAD Charter School,exact_name_county,1.0
+charter-6099,Link Community Charter School (6099),Essex,3400773,Link Community Charter School,exact_name_county,1.0
+charter-7735,Maria L. Varisco-Rogers Charter School (7735),Essex,3400026,Maria L. Varisco-Rogers Charter School,exact_name_county,1.0
+charter-7210,Marion P. Thomas Charter School (7210),Essex,3400022,Marion P. Thomas Charter School,exact_name_county,1.0
+charter-7290,New Horizons Community Charter School (7290),Essex,3400023,New Horizons Community Charter School,exact_name_county,1.0
+charter-6029,Newark Educators Community Charter School (6029),Essex,3400730,Newark Educators Community Charter School,exact_name_county,1.0
+charter-7320,North Star Academy Charter School (7320),Essex,3400024,North Star Academy Charter School,exact_name_county,1.0
+charter-7021,People's Achieve Community Charter School (7021),Essex,3480365,People's Achieve Community Charter School,exact_name_county,1.0
+charter-6057,Peoples Preparatory Charter School (6057),Essex,,,unmatched,0.0
+charter-6094,Phillip's Academy Charter School (6094),Essex,3400764,Phillip's Academy Charter School,exact_name_county,1.0
+charter-6020,Pride Academy Charter School District (6020),Essex,3400719,Pride Academy Charter School District,exact_name_county,1.0
+charter-7730,Robert Treat Academy Charter School (7730),Essex,3400025,Robert Treat Academy Charter School,exact_name_county,1.0
+charter-6058,Roseville Community Charter School (6058),Essex,3400755,Roseville Community Charter School,exact_name_county,1.0
+charter-7325,TEAM Academy Charter School (7325),Essex,3400070,TEAM Academy Charter School,exact_name_county,1.0
+charter-6082,BelovED Community Charter (6082),Hudson,3400759,BelovED Community Charter,exact_name_county,1.0
+charter-6064,Dr Lena Edwards Academic Charter School (6064),Hudson,3400756,Dr Lena Edwards Academic Charter School,exact_name_county,1.0
+charter-6420,Elysian Charter School (6420),Hudson,3400029,Elysian Charter School,exact_name_county,1.0
+charter-6103,Empowerment Academy Charter School (6103),Hudson,3400781,Empowerment Academy Charter School,exact_name_county,1.0
+charter-6720,Hoboken Charter School (6720),Hudson,3400032,Hoboken Charter School District,exact_name_county,1.0
+charter-6036,Hoboken Dual Language Charter School (6036),Hudson,3400734,Hoboken Dual Language Charter School,exact_name_county,1.0
+charter-6105,Hudson Arts and Science Charter School (6105),Hudson,3400787,Hudson Arts and Science Charter School,exact_name_county,1.0
+charter-6910,Jersey City Community Charter School (6910),Hudson,3400033,Jersey City Community Charter School,exact_name_county,1.0
+charter-6093,Jersey City Global Charter School (6093),Hudson,3400767,Jersey City Global Charter School,exact_name_county,1.0
+charter-6915,Jersey City Golden Door Charter School (6915),Hudson,3400034,Jersey City Golden Door Charter School,exact_name_county,1.0
+charter-7898,Kindle Education Public Charter School (7898),Hudson,3480366,Kindle Education Public Charter School,exact_name_county,1.0
+charter-7830,Soaring Heights Charter School (7830),Hudson,3400036,Soaring Heights Charter School,exact_name_county,1.0
+charter-6030,The Ethical Community Charter School School Distirct (6030),Hudson,3400727,The Ethical Community Charter School School Distirct,exact_name_county,1.0
+charter-7115,The Learning Community Charter School (7115),Hudson,3400035,The Learning Community Charter School,exact_name_county,1.0
+charter-8060,University Academy Charter High School (8060),Hudson,3400073,University Academy Charter High School,exact_name_county,1.0
+charter-7895,Achievers Early College Prep Charter School (7895),Mercer,3400794,Achievers Early College Prep Charter School,exact_name_county,1.0
+charter-6017,Foundation Academy Charter School (6017),Mercer,3400717,Foundation Academy Charter School,exact_name_county,1.0
+charter-6810,International Charter School of Trenton (6810),Mercer,3400041,International Charter School of Trenton,exact_name_county,1.0
+charter-7500,Pace Charter School of Hamilton (7500),Mercer,3400042,Pace Charter School of Hamilton,exact_name_county,1.0
+charter-6025,Paul Robeson Charter School for the Humanities (6025),Mercer,3400723,Paul Robeson Charter School for the Humanities,exact_name_county,1.0
+charter-7540,Princeton Charter School (7540),Mercer,3400043,Princeton Charter School,exact_name_county,1.0
+charter-8140,The Village Charter School (8140),Mercer,3400046,The Village Charter School,exact_name_county,1.0
+charter-6183,Trenton Stem-to-Civics Charter School (6183),Mercer,3400770,Trenton STEM-to-Civics Charter School,exact_name_county,1.0
+charter-6635,Greater Brunswick Charter School (6635),Middlesex,3400047,Greater Brunswick Charter School,exact_name_county,1.0
+charter-6041,Hatikvah International Academy Charter School (6041),Middlesex,3400735,Hatikvah International Academy Charter School,exact_name_county,1.0
+charter-7896,Middlesex County STEM Charter School (7896),Middlesex,3400795,Middlesex County STEM Charter School,exact_name_county,1.0
+charter-6010,Academy Charter High School (6010),Monmouth,3400048,Academy Charter High School,exact_name_county,1.0
+charter-7891,College Achieve Greater Asbury Park Charter School (7891),Monmouth,3400791,College Achieve Greater Asbury Park Charter School Distr,exact_name_county,1.0
+charter-6740,Hope Academy Charter School (6740),Monmouth,3400076,Hope Academy Charter School,exact_name_county,1.0
+charter-7720,Red Bank Charter School (7720),Monmouth,3400049,Red Bank Charter School,exact_name_county,1.0
+charter-8050,Unity Charter School (8050),Morris,3400051,Unity Charter School,exact_name_county,1.0
+charter-7893,Ocean Academy Charter School (7893),Ocean,3400789,Ocean Academy Charter School,exact_name_county,1.0
+charter-7899,Brilla New Jersey Charter School (7899),Passaic,3480367,Brilla New Jersey Charter School,exact_name_county,1.0
+charter-6230,Classical Academy Charter School of Clifton (6230),Passaic,3400052,Classical Academy Charter School of Clifton,exact_name_county,1.0
+charter-7892,College Achieve Paterson Charter School (7892),Passaic,3400793,College Achieve Paterson Charter School,exact_name_county,1.0
+charter-6021,Community Charter School of Paterson (6021),Passaic,3400718,Community Charter School of Paterson,exact_name_county,1.0
+charter-6079,John P Holland Charter School School District (6079),Passaic,3400748,John P Holland Charter School School District,exact_name_county,1.0
+charter-6080,Passaic Arts and Science Charter School (6080),Passaic,3400745,Passaic Arts and Science Charter School,exact_name_county,1.0
+charter-6096,Paterson Arts and Science Charter School (6096),Passaic,3400765,Paterson Arts and Science Charter School,exact_name_county,1.0
+charter-7503,Paterson Charter School for Science and Technology (7503),Passaic,3400087,Paterson Charter School for Science and Technology,exact_name_county,1.0
+charter-6106,Philip's Academy Charter School of Paterson (6106),Passaic,3400784,Philip's Academy Charter School of Paterson,exact_name_county,1.0
+charter-7897,Creativity CoLaboratory Charter School (7897),Salem,3400805,Creativity CoLaboratory Charter School,exact_name_county,1.0
+charter-6018,Central Jersey College Prep Charter School (6018),Somerset,3400090,Central Jersey College Prep Charter School,exact_name_county,1.0
+charter-6081,Thomas Edison EnergySmart Charter School (6081),Somerset,3400746,Thomas Edison EnergySmart Charter School,exact_name_county,1.0
+charter-7850,Sussex County Technology Charter School (7850),Sussex,3400055,Sussex County Technology Charter School,exact_name_county,1.0
+charter-6101,College Achieve Central Charter School (6101),Union,3400779,College Achieve Central Charter School,exact_name_county,1.0
+charter-6102,Cresthaven Academy Charter School (6102),Union,3400786,Cresthaven Academy Charter School,exact_name_county,1.0
+charter-6033,The Barack Obama Green Charter High School District (6033),Union,3400740,The Barack Obama Green Charter High School District,exact_name_county,1.0
+charter-7600,The Queen City Academy Charter School District (7600),Union,3400061,The Queen City Academy Charter School District,exact_name_county,1.0
+charter-8010,Union County TEAMS Charter School-High School/College LA (8010),Union,3400083,Union County TEAMS Charter School-High School/College LA,exact_name_county,1.0
+charter-7727,Ridge and Valley Charter School (7727),Warren,3400082,Ridge and Valley Charter School,exact_name_county,1.0

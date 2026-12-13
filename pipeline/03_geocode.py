@@ -33,7 +33,7 @@ NCES = ROOT / "data" / "raw" / "nces"
 AUDIT = ROOT / "data" / "audit.csv"
 OUT = ROOT / "data" / "schools_geo.csv"
 MATCHES = ROOT / "data" / "geocode_matches.csv"
-CENSUS_CACHE = ROOT / "data" / "raw" / "census_geocode_cache.json"
+CENSUS_CACHE = ROOT / "data" / "raw" / "census_geocode_cache_v2.json"
 
 URLS = {"SCH": "https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICSCH_2425.zip",
         "LEA": "https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICLEA_2425.zip"}
@@ -120,12 +120,49 @@ def match_leas(soa: pd.DataFrame, lea: pd.DataFrame) -> pd.DataFrame:
     return m
 
 
+def county_shapes() -> dict:
+    """NJ county polygons (built by step 7; downloaded here too if missing)."""
+    path = ROOT / "docs" / "data" / "nj_counties.geojson"
+    if path.exists():
+        gj = json.loads(path.read_text())
+        feats = gj["features"]
+    else:
+        gj = requests.get("https://raw.githubusercontent.com/plotly/datasets/master/"
+                          "geojson-counties-fips.json", timeout=120).json()
+        feats = [f for f in gj["features"] if f["properties"]["STATE"] == "34"]
+        for f in feats:
+            f["properties"]["name"] = f["properties"]["NAME"]
+    out = {}
+    for f in feats:
+        g = f["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        out[f["properties"]["name"]] = [p[0] for p in polys]  # outer rings
+    return out
+
+
+def in_county(x, y, rings) -> bool:
+    for ring in rings:  # ray casting
+        inside, j = False, len(ring) - 1
+        for i in range(len(ring)):
+            xi, yi = ring[i]
+            xj, yj = ring[j]
+            if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi:
+                inside = not inside
+            j = i
+        if inside:
+            return True
+    return False
+
+
 def census_geocode(addr: str):
+    q = addr if " nj" in addr.lower() else f"{addr}, NJ"  # many SOA addresses omit the state
     try:
         r = requests.get("https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
-                         params={"address": addr, "benchmark": "Public_AR_Current", "format": "json"},
+                         params={"address": q, "benchmark": "Public_AR_Current", "format": "json"},
                          timeout=30)
-        hits = r.json()["result"]["addressMatches"]
+        # Only accept matches inside New Jersey; a wrong dot is worse than no dot
+        hits = [h for h in r.json()["result"]["addressMatches"]
+                if h.get("addressComponents", {}).get("state") == "NJ"]
         if hits:
             c = hits[0]["coordinates"]
             return {"lat": c["y"], "lon": c["x"], "matched": hits[0]["matchedAddress"]}
@@ -169,9 +206,14 @@ def main():
         for a, res in zip(todo, pool.map(census_geocode, todo)):
             cache[a] = res
     CENSUS_CACHE.write_text(json.dumps(cache, indent=1))
+    counties = county_shapes()
     sp_rows = []
     for r in sped.itertuples():
         g = cache.get(r.address) if isinstance(r.address, str) else None
+        # A street address without a town can match the wrong NJ town: keep the point only
+        # if it falls inside the county the SOA lists for this school.
+        if g and r.county in counties and not in_county(g["lon"], g["lat"], counties[r.county]):
+            g = None
         sp_rows.append({"school_id": r.soa_id, "school_name": re.sub(r"\s*\(\d{4}\)\s*$", "", r.name),
                         "street": r.address, "city": "", "county": r.county,
                         "lat": g["lat"] if g else None, "lon": g["lon"] if g else None,

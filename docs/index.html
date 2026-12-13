@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FountainCheck NJ</title>
+  <meta name="description" content="New Jersey tests every school fountain for lead. We make the results findable, comparable and checkable.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c5 7 9 11.5 9 16.5A9 9 0 0 1 7 19.5C7 14.5 11 10 16 3z' fill='%231b1320'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="sr-only" href="#explore">Skip to the school map</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c5 7 9 11.5 9 16.5A9 9 0 0 1 7 19.5C7 14.5 11 10 16 3z" fill="#1b1320"/><circle cx="12.5" cy="19" r="2.2" fill="#ffdf4f"/></svg>
+      FountainCheck NJ
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#problem">The problem</a>
+      <a href="#numbers">The numbers</a>
+      <a href="methods.html">Methods &amp; data</a>
+      <a class="cta" href="#explore">Find a school</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 1. Hero -->
+  <section class="hero bg-yellow" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 id="hero-h">Is there lead in your school&rsquo;s <span class="serif">water?</span></h1>
+        <p class="lede">New Jersey tests every school fountain for lead. We make the results findable, comparable and checkable.</p>
+        <form class="search" role="search" data-search="hero" autocomplete="off">
+          <label class="sr-only" for="heroSearch">School, district or town</label>
+          <input id="heroSearch" type="search" placeholder="School, district or town" aria-autocomplete="list" aria-controls="heroSuggest" aria-expanded="false">
+          <button type="submit">Find</button>
+          <ul class="suggest" id="heroSuggest" role="listbox" hidden></ul>
+        </form>
+        <p class="small" style="margin-top:14px">Results reflect the most recent posted test, not current water quality.</p>
+      </div>
+      <div class="hero-map">
+        <div id="heroMap" role="img" aria-label="Map of New Jersey with a dot for every public school"></div>
+        <div class="hero-legend" aria-hidden="true">
+          <span><i class="dot ex"></i>District reported outlets over 15 ppb</span>
+          <span><i class="dot ok"></i>None reported</span>
+          <span><i class="dot na"></i>No state record found</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. The problem -->
+  <section class="block dotgrid" id="problem" aria-labelledby="problem-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="problem-h">The headlines moved on. <span class="serif">The lead didn&rsquo;t.</span></h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="yr">1988</span>
+          <p>After reports of lead in school water coolers, Congress passes the Lead Contamination Control Act. It does not require schools to test.</p>
+          <a class="src" href="https://law.justia.com/cases/federal/appellate-courts/F3/81/1387/530274/">Source: ACORN v. Edwards opinion</a>
+        </li>
+        <li>
+          <span class="yr">1996</span>
+          <p>A federal appeals court strikes down the part of the law that made states run school lead programs (ACORN v. Edwards).</p>
+          <a class="src" href="https://law.justia.com/cases/federal/appellate-courts/F3/81/1387/530274/">Source: 81 F.3d 1387 (5th Cir.)</a>
+        </li>
+        <li>
+          <span class="yr">2016</span>
+          <p>Newark shuts off drinking water in 30 school buildings after high lead readings. New Jersey starts requiring schools to test.</p>
+          <a class="src" href="https://www.nj.gov/dep/newsrel/2016/16_0012.htm">Source: NJ DEP, March 2016</a>
+        </li>
+        <li>
+          <span class="yr">2018</span>
+          <p>Federal auditors estimate 41% of US school districts, serving 12 million students, had not tested for lead.</p>
+          <a class="src" href="https://www.gao.gov/products/gao-18-382">Source: GAO-18-382</a>
+        </li>
+        <li>
+          <span class="yr">Today</span>
+          <p>NJ schools must test every outlet every 3 years (next: 2027&ndash;28) and post results online. The state collects links and yes/no answers, not the readings.</p>
+          <a class="src" href="https://www.nj.gov/education/lead/">Source: NJ Dept. of Education</a>
+        </li>
+      </ol>
+      <p class="core">The results exist. They&rsquo;re scattered across hundreds of district websites, and <span class="serif">no one checks them.</span></p>
+    </div>
+  </section>
+
+  <!-- 3. Our solution -->
+  <section class="block" aria-labelledby="solution-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="solution-h">So we checked. <span class="serif">All of it.</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card bg-orange">
+          <span class="num">1</span>
+          <h3>Statewide link check</h3>
+          <p>We opened every results link schools gave the state and recorded what a parent would actually find: results, a homepage, or an error.</p>
+          <span class="meta"><span data-stat="soa_rows_total">—</span> state records checked</span>
+        </article>
+        <article class="card bg-lavender">
+          <span class="num">2</span>
+          <h3>Fountain-level data</h3>
+          <p>For Somerset County we pull every fountain&rsquo;s reading out of district PDFs, then check our counts against the district&rsquo;s own.</p>
+          <span class="meta" data-somerset-status>Somerset County, in progress</span>
+        </article>
+        <article class="card bg-pink">
+          <span class="num">3</span>
+          <h3>One searchable map</h3>
+          <p>Every New Jersey public school, its district&rsquo;s latest state report, and whether the results link works.</p>
+          <span class="meta"><span data-stat="schools_mapped">—</span> schools mapped</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. The numbers -->
+  <section class="block bg-plum" id="numbers" aria-labelledby="numbers-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="numbers-h">What we <span class="serif">found</span></h2>
+        <p>Every number comes from our own data files. Click a tile to see where it comes from.</p>
+      </div>
+      <div class="tiles">
+        <a class="tile bg-yellow" href="methods.html#stat-links">
+          <span class="big"><span data-count="k12_pct_no_direct_results" data-decimals="1">—</span><small>%</small></span>
+          <span class="what">of K-12 results links don&rsquo;t lead straight to results: broken, missing, or just a homepage (<span data-stat="k12_no_direct_results">—</span> of <span data-stat="k12_entities_checked">—</span>)</span>
+          <span class="src">How we counted</span>
+        </a>
+        <a class="tile bg-orange" href="methods.html#stat-contradictions">
+          <span class="big" data-count="soa_said_no_but_counted">—</span>
+          <span class="what">state reports answer &ldquo;No&rdquo; to &ldquo;Any exceedances?&rdquo; while listing outlets over 15 ppb</span>
+          <span class="src">See the list</span>
+        </a>
+        <a class="tile bg-lavender" href="methods.html#stat-outlets">
+          <span class="big" data-count="k12_outlets_over_15">—</span>
+          <span class="what">outlets over 15 ppb reported by NJ schools in 2024&ndash;25, out of <span data-stat="k12_outlets_tested">—</span> tested</span>
+          <span class="src">Source: NJDOE SOA data</span>
+        </a>
+        <a class="tile bg-pink" href="methods.html#stat-map">
+          <span class="big" data-count="schools_mapped">—</span>
+          <span class="what">schools on our map, each linked to its state report</span>
+          <span class="src">How we matched them</span>
+        </a>
+        <a class="tile bg-yellow" href="methods.html#stat-childcare">
+          <span class="big" data-count="childcare_no_submission">—</span>
+          <span class="what">of <span data-stat="childcare_listed">—</span> listed childcare centers never filed a 2024&ndash;25 report</span>
+          <span class="src">Source: NJDOE SOA data</span>
+        </a>
+        <a class="tile bg-orange" href="methods.html#stat-somerset" data-pending="somerset_fountains">
+          <span class="big" data-count="somerset_fountains">—</span>
+          <span class="what">Somerset County fountains with readings we extracted</span>
+          <span class="src">Methods</span>
+        </a>
+        <a class="tile bg-lavender" href="methods.html#stat-somerset" data-pending="somerset_over_15">
+          <span class="big" data-count="somerset_over_15">—</span>
+          <span class="what">Somerset fountains over 15 ppb, New Jersey&rsquo;s action level</span>
+          <span class="src">Methods</span>
+        </a>
+        <a class="tile bg-pink" href="methods.html#stat-somerset" data-pending="somerset_over_1">
+          <span class="big" data-count="somerset_over_1">—</span>
+          <span class="what">Somerset fountains over 1 ppb, the level pediatricians recommend</span>
+          <span class="src">Methods</span>
+        </a>
+      </div>
+      <p class="note">&ldquo;—&rdquo; means we don&rsquo;t have that number yet. We never fill in an estimate. Links checked <span data-stat="links_checked_utc">—</span> (UTC).</p>
+    </div>
+  </section>
+
+  <!-- 5. Explore -->
+  <section class="block" id="explore" aria-labelledby="explore-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="explore-h">Find your <span class="serif">school</span></h2>
+        <p>Every school shows its district&rsquo;s latest report to the state. Somerset County schools will also show each fountain.</p>
+      </div>
+      <div class="explore-bar">
+        <label class="sr-only" for="fText">Search schools</label>
+        <input id="fText" type="search" placeholder="Filter by school, district or town">
+        <label class="sr-only" for="fCounty">County</label>
+        <select id="fCounty"><option value="">All counties</option></select>
+        <label class="sr-only" for="fLink">Results link</label>
+        <select id="fLink">
+          <option value="">Any results link</option>
+          <option value="opens">Link opens results or a page</option>
+          <option value="home">Link is only a homepage</option>
+          <option value="broken">Link broken or site down</option>
+          <option value="missing">No link given</option>
+          <option value="unchecked">Couldn&rsquo;t check automatically</option>
+        </select>
+        <label class="check"><input type="checkbox" id="fEx"> Reported outlets over the limit</label>
+        <div class="toggle" role="group" aria-label="Lead limit">
+          <button type="button" data-limit="15" aria-pressed="true">NJ limit: 15 ppb</button>
+          <button type="button" data-limit="1" aria-pressed="false">Pediatricians: 1 ppb</button>
+        </div>
+      </div>
+      <div class="split">
+        <div class="list" aria-label="Schools">
+          <div class="list-head" id="listHead" aria-live="polite">Loading schools…</div>
+          <ul id="list"></ul>
+        </div>
+        <div id="exploreMap" aria-label="Map of filtered schools"></div>
+      </div>
+      <p class="std-note" id="limitNote">Red dots: the district reported at least one outlet over 15 ppb in 2024&ndash;25. The count covers the whole district, not one building.</p>
+    </div>
+  </section>
+
+  <!-- 7. About -->
+  <section class="block bg-pink about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h" class="sr-only">About us</h2>
+      <!-- TODO(owner): personalize this line in your own words -->
+      <p class="one">Built by a high school student who wanted one simple answer: was this school&rsquo;s water tested, and what did it show?</p>
+      <details>
+        <summary><span class="btn">Learn more</span></summary>
+        <div class="more-text">
+          <p>We built FountainCheck NJ for the Blind Spot hackathon, whose theme is problems that left the news without being solved. Lead in school water made headlines in 2016. New Jersey responded with real rules: test every outlet, post every result. What&rsquo;s missing is anyone pulling those results together and checking them.</p>
+          <p>Everything here is built from public data, and every number links back to its source. We used Claude, an AI assistant, to help write code and read messy PDFs. Our <a href="methods.html">Methods &amp; data</a> page explains exactly how, and what we couldn&rsquo;t do.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2>Read this before you worry</h2>
+    <ul class="honesty">
+      <li><b>Results are a snapshot.</b> They reflect the most recent posted test, not current water quality. Failing outlets must be shut off, so results may come from before a fix.</li>
+      <li><b>15 ppb is not a safe level.</b> It&rsquo;s New Jersey&rsquo;s action level. The American Academy of Pediatrics recommends no more than 1 ppb from school fountains.</li>
+      <li><b>Water is one source.</b> For most children, old paint and dust are bigger sources of lead than water.</li>
+      <li><b>Fountain-level data is Somerset County only,</b> for now. Other counties show the district&rsquo;s summary report.</li>
+    </ul>
+    <div class="fine">
+      <a href="methods.html">Methods &amp; data</a>
+      <a href="https://www.nj.gov/education/lead/soa.shtml.shtml">State source data (NJDOE)</a>
+      <a href="https://nces.ed.gov/programs/edge/Geographic/SchoolLocations">School locations (NCES)</a>
+      <span>Map data &copy; OpenStreetMap contributors</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 6. School detail drawer -->
+<div class="drawer-backdrop" id="backdrop" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dName" hidden>
+  <div class="drawer-top">
+    <button class="close" id="dClose" aria-label="Close school details">&times;</button>
+    <span class="small" id="dWhere"></span>
+    <h2 id="dName"></h2>
+  </div>
+  <div class="drawer-body" id="dBody"></div>
+</aside>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

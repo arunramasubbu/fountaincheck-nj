@@ -4,7 +4,11 @@
   "lon": -74.554599037787,
   "matched": "1000 BURTON AVE, NORTHFIELD, NJ, 08225"
  },
- "140 Park St": null,
+ "140 Park St": {
+  "lat": 40.154478035132,
+  "lon": -74.705867697248,
+  "matched": "140 PARK ST, BORDENTOWN, NJ, 08505"
+ },
  "29-01 Berkshire Road, Fair Lawn, NJ 07410": {
   "lat": 40.920942423316,
   "lon": -74.105419547454,
@@ -15,8 +19,16 @@
   "lon": -74.05987929003,
   "matched": "347 N FARVIEW AVE, PARAMUS, NJ, 07652"
  },
- "46 Spring Street": null,
- "14 Hope Street": null,
+ "46 Spring Street": {
+  "lat": 39.941183163621,
+  "lon": -74.185936370289,
+  "matched": "46 SPRING ST, BEACHWOOD, NJ, 08722"
+ },
+ "14 Hope Street": {
+  "lat": 40.849128655979,
+  "lon": -74.114067414816,
+  "matched": "14 HOPE ST, EAST RUTHERFORD, NJ, 07073"
+ },
  "56 Passaic Street, Ridgewood, NJ 07450": {
   "lat": 40.978064248618,
   "lon": -74.119664169232,
@@ -37,11 +49,15 @@
   "lon": -75.122803001729,
   "matched": "200 STATE ST, CAMDEN, NJ, 08102"
  },
- "1009 bERLIN Road": null,
+ "1009 bERLIN Road": {
+  "lat": 39.885107021546,
+  "lon": -75.014076392,
+  "matched": "1009 BERLIN RD, CHERRY HILL, NJ, 08034"
+ },
  "800 Kings Highway": {
-  "lat": 41.153998814119,
-  "lon": -73.244441842603,
-  "matched": "800 KINGS HIGHWAY CUTOFF, FAIRFIELD, CT, 06824"
+  "lat": 39.923356110253,
+  "lon": -75.000224365611,
+  "matched": "800 KINGS HWY, CHERRY HILL, NJ, 08034"
  },
  "800 PENNSLYVANIA AVE, CHERRY HILL NJ 08002": {
   "lat": 39.917647955606,
@@ -63,7 +79,11 @@
   "lon": -74.289101307071,
   "matched": "24 DWIGHT PL, FAIRFIELD, NJ, 07004"
  },
- "28 Dwight Place": null,
+ "28 Dwight Place": {
+  "lat": 40.890646491986,
+  "lon": -73.971413484914,
+  "matched": "28 DWIGHT PL, ENGLEWOOD, NJ, 07631"
+ },
  "51 Old Road Livingston": null,
  "71-77 Okner Parkway Livingston": {
   "lat": 40.803230520042,
@@ -90,7 +110,11 @@
   "lon": -74.032241007372,
   "matched": "4511 LIBERTY AVE, NORTH BERGEN, NJ, 07047"
  },
- "761 Summit Avenue": null,
+ "761 Summit Avenue": {
+  "lat": 40.101581174826,
+  "lon": -74.110040055251,
+  "matched": "761 SUMMIT AVE, BRICK, NJ, 08724"
+ },
  "3071 Bordentown Avenue, Parlin NJ 08859": {
   "lat": 40.452949712971,
   "lon": -74.311598422242,
@@ -199,7 +223,11 @@
   "matched": "240 BROAD ST, EATONTOWN, NJ, 07724"
  },
  "1000 Cellar Avenue Scotch Plains NJ 07076": null,
- "6 Regent St": null,
+ "6 Regent St": {
+  "lat": 40.913409125581,
+  "lon": -74.013957941828,
+  "matched": "6 REGENT ST, BERGENFIELD, NJ, 07621"
+ },
  "73 Wickapecko Dr. Ocean Twp. NJ 07712": null,
  "381 Madison Aveenue New Milford, NJ 07646": {
   "lat": 40.940265172407,
@@ -277,7 +305,11 @@
   "lon": -74.039096686397,
   "matched": "386 HUDSON ST, HACKENSACK, NJ, 07601"
  },
- "12 Hollywood Ave.": null,
+ "12 Hollywood Ave.": {
+  "lat": 40.833406762191,
+  "lon": -74.147367104464,
+  "matched": "12 HOLLYWOOD AVE, CLIFTON, NJ, 07014"
+ },
  "230 Diamond Spring Road, Denville, NJ 07834": {
   "lat": 40.901809076701,
   "lon": -74.467640022332,
@@ -309,9 +341,9 @@
   "matched": "6 KINGSBRIDGE RD, FAIRFIELD, NJ, 07004"
  },
  "10 Oak Drive": {
-  "lat": 40.053189789492,
-  "lon": -80.697380400243,
-  "matched": "10 OAK DRIVE CIR, WHEELING, WV, 26003"
+  "lat": 40.226921813442,
+  "lon": -74.026283843857,
+  "matched": "10 OAK DR, ASBURY PARK, NJ, 07712"
  },
  "8 St Cloud Pl, West Orange, NJ 07052": null,
  "15 Halko Drive, Cedar Knolls, NJ 07927": {
@@ -330,9 +362,9 @@
   "matched": "11 SPENCER LN, ANNANDALE, NJ, 08801"
  },
  "20 Jefferson St.": {
-  "lat": 33.39401545239,
-  "lon": -84.769265995316,
-  "matched": "20 JEFFERSON ST EXD, NEWNAN, GA, 30263"
+  "lat": 40.802589409335,
+  "lon": -74.165777821251,
+  "matched": "20 JEFFERSON ST, BELLEVILLE, NJ, 07109"
  },
  "1667 E Landis Ave Vineland NJ": {
   "lat": 39.484789287881,
@@ -391,7 +423,11 @@
   "lon": -74.549345128261,
   "matched": "2200 COTTONTAIL LN, SOMERSET, NJ, 08873"
  },
- "152 VOSSELLER AVENUE": null,
+ "152 VOSSELLER AVENUE": {
+  "lat": 40.562932620658,
+  "lon": -74.540453426094,
+  "matched": "152 VOSSELLER AVE, BOUND BROOK, NJ, 08805"
+ },
  "1115 Green Grove Road, Neptune NJ 07753": null,
  "270 Industrial Way West, Eatontown, NJ 07724": {
   "lat": 40.275765754059,
@@ -418,7 +454,11 @@
   "lon": -74.87704190072,
   "matched": "86 RIVER DR, TITUSVILLE, NJ, 08560"
  },
- "125 RIDGEDALE AVE": null,
+ "125 RIDGEDALE AVE": {
+  "lat": 40.814831096297,
+  "lon": -74.387239009285,
+  "matched": "125 RIDGEDALE AVE, EAST HANOVER, NJ, 07936"
+ },
  "87 Pearson Drive Hamilton, NJ 08610": {
   "lat": 40.186817725686,
   "lon": -74.705537153105,
@@ -439,8 +479,16 @@
   "lon": -74.409831549136,
   "matched": "45 HIGHLAND AVE, WHIPPANY, NJ, 07981"
  },
- "65 highland Avenue": null,
- "238 North Farview Ave": null,
+ "65 highland Avenue": {
+  "lat": 40.946617473655,
+  "lon": -74.780504306945,
+  "matched": "65 HIGHLAND AVE, ANDOVER, NJ, 07821"
+ },
+ "238 North Farview Ave": {
+  "lat": 40.935705631167,
+  "lon": -74.062749168021,
+  "matched": "238 N FARVIEW AVE, PARAMUS, NJ, 07652"
+ },
  "21 Lum Avenue, Chatham, NJ 07928": {
   "lat": 40.739901116526,
   "lon": -74.38668805078,
@@ -466,7 +514,11 @@
   "lon": -74.153296048175,
   "matched": "199 SCOLES AVE, CLIFTON, NJ, 07012"
  },
- "1143 Delsea Drive": null,
+ "1143 Delsea Drive": {
+  "lat": 39.674717797683,
+  "lon": -75.09617330121,
+  "matched": "1143 DELSEA DR, CLAYTON, NJ, 08312"
+ },
  "1481 Main Ave. Clifton NJ 07011": {
   "lat": 40.8845894192,
   "lon": -74.149274510098,

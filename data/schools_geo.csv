@@ -2579,14 +2579,14 @@ special_ed-8212,BERGEN CENTER FOR CHILD DEVELOPMENT,140 Park St,,Bergen,,,specia
 special_ed-8310,"CTC ACADEMY, INC. - FAIR LAWN","29-01 Berkshire Road, Fair Lawn, NJ 07410",,Bergen,40.920942423316,-74.105419547454,special_ed-8310,US Census Geocoder (SOA address)
 special_ed-8233,DAVID GREGORY SCHOOL,"347 N Farview Ave, Paramus, NJ 07652",,Bergen,40.943237183438,-74.05987929003,special_ed-8233,US Census Geocoder (SOA address)
 special_ed-8253,HIGH POINT SCHOOL OF BERGEN COUNTY,46 Spring Street,,Bergen,,,special_ed-8253,not geocoded
-special_ed-8256,HOLMSTEAD SCHOOL,14 Hope Street,,Bergen,,,special_ed-8256,not geocoded
+special_ed-8256,HOLMSTEAD SCHOOL,14 Hope Street,,Bergen,40.849128655979,-74.114067414816,special_ed-8256,US Census Geocoder (SOA address)
 special_ed-8403,PARADIGM THERAPEUTIC DAY SCHOOL,,,Bergen,,,special_ed-8403,not geocoded
 special_ed-8319,WINDSOR BERGEN ACADEMY,"56 Passaic Street, Ridgewood, NJ 07450",,Bergen,40.978064248618,-74.119664169232,special_ed-8319,US Census Geocoder (SOA address)
 special_ed-8246,GARFIELD PARK ACADEMY,"24 Glenolden Lane, Willingboro, NJ 08046",,Burlington,40.019198310514,-74.877842757055,special_ed-8246,US Census Geocoder (SOA address)
 special_ed-8388,"Y.A.L.E. SCHOOL, NORTH II - KIRBY'S MILL","Chairville Elementary School, 36 Chairville Rd, Medford, NJ 08055",,Burlington,39.896712581936,-74.803579851923,special_ed-8388,US Census Geocoder (SOA address)
-special_ed-8404,ARCHWAY SCHOOL AT COOPER'S POYNT,200 State St. Camden NJ,,Camden,39.953540325345,-75.122803001729,special_ed-8404,US Census Geocoder (SOA address)
-special_ed-8214,BROOKFIELD ACADEMY,1009 bERLIN Road,,Camden,,,special_ed-8214,not geocoded
-special_ed-8382,BROOKFIELD ELEMENTARY SCHOOL,800 Kings Highway,,Camden,41.153998814119,-73.244441842603,special_ed-8382,US Census Geocoder (SOA address)
+special_ed-8404,ARCHWAY SCHOOL AT COOPER'S POYNT,200 State St. Camden NJ,,Camden,,,special_ed-8404,not geocoded
+special_ed-8214,BROOKFIELD ACADEMY,1009 bERLIN Road,,Camden,39.885107021546,-75.014076392,special_ed-8214,US Census Geocoder (SOA address)
+special_ed-8382,BROOKFIELD ELEMENTARY SCHOOL,800 Kings Highway,,Camden,39.923356110253,-75.000224365611,special_ed-8382,US Census Geocoder (SOA address)
 special_ed-8407,Y.A.L.E. WEST II,"800 PENNSLYVANIA AVE, CHERRY HILL NJ 08002",,Camden,39.917647955606,-75.020469466796,special_ed-8407,US Census Geocoder (SOA address)
 special_ed-8326,1ST CEREBRAL PALSY OF NEW JERSEY,"7 Sanford Avenue, Belleville NJ 07109",,Essex,40.786930130754,-74.176696504197,special_ed-8326,US Census Geocoder (SOA address)
 special_ed-8243,ESSEX VALLEY SCHOOL,1 Henderson Drive West Caldwell NJ 07006,,Essex,40.856511097831,-74.306913761205,special_ed-8243,US Census Geocoder (SOA address)
@@ -2606,7 +2606,7 @@ special_ed-8304,ST. JOSEPH'S SCHOOL FOR THE BLIND,761 Summit Avenue,,Hudson,,,sp
 special_ed-8401,CENTER FOR EDUCATIONAL ADVANCEMENT SCHOOL AT SOUTH HUNTERDON,,,Hunterdon,,,special_ed-8401,not geocoded
 special_ed-8281,NEWGRANGE SCHOOL,,,Mercer,,,special_ed-8281,not geocoded
 special_ed-8346,NEW ROAD SCHOOL OF PARLIN,"3071 Bordentown Avenue, Parlin NJ 08859",,Middlesex,40.452949712971,-74.311598422242,special_ed-8346,US Census Geocoder (SOA address)
-special_ed-8337,"COASTAL LEARNING CENTER, MONMOUTH","38 Arnold Blvd, Howell, NJ 07731",,Monmouth,40.112642158848,-74.175825736616,special_ed-8337,US Census Geocoder (SOA address)
+special_ed-8337,"COASTAL LEARNING CENTER, MONMOUTH","38 Arnold Blvd, Howell, NJ 07731",,Monmouth,,,special_ed-8337,not geocoded
 special_ed-8228,COLLIER SCHOOL,"160 Conover Road Wickatunk, NJ 07765",,Monmouth,,,special_ed-8228,not geocoded
 special_ed-8285,OAKWOOD SCHOOL,,,Monmouth,,,special_ed-8285,not geocoded
 special_ed-8218,CHANCELLOR ACADEMY,157 W Parkway Pompton Plains NJ 07444,,Morris,40.968528807248,-74.310762712212,special_ed-8218,US Census Geocoder (SOA address)
@@ -2650,7 +2650,7 @@ special_ed-8224,ACADEMY 360: LOWER SCHOOL,1 Sunset Ave Verona NJ 07044,,Essex,40
 special_ed-8292,PRINCETON CHILD DEVELOPMENT INST.,"300 Cold Soil Road Princeton, NJ 08540",,Mercer,40.331123995845,-74.732438148954,special_ed-8292,US Census Geocoder (SOA address)
 special_ed-8295,"RUGBY SCHOOL, INC., THE","1604 Woodfield Avenue, Wall, NJ 07719",,Monmouth,,,special_ed-8295,not geocoded
 special_ed-8349,LEHMANN SCHOOL,"1100 Airport Road, Lakewood, NJ 08701",,Ocean,40.056169206942,-74.179788949224,special_ed-8349,US Census Geocoder (SOA address)
-special_ed-8402,"CTC ACADEMY, INC. - OAKLAND","125 Bauer Drive, Oakland, NJ 07436",,Bergen,41.007340938523,-74.23953797569,special_ed-8402,US Census Geocoder (SOA address)
+special_ed-8402,"CTC ACADEMY, INC. - OAKLAND","125 Bauer Drive, Oakland, NJ 07436",,Bergen,,,special_ed-8402,not geocoded
 special_ed-8264,KINGSWAY LEARNING CENTER,"1000 Voorhees Drive Voorhees, NJ 08043",,Camden,39.847744868324,-74.980381037829,special_ed-8264,US Census Geocoder (SOA address)
 special_ed-8219,CHAPEL HILL ACADEMY,"31 Chapel Hill Road, Lincoln Park, NJ 07035",,Morris,40.921014850501,-74.303936533958,special_ed-8219,US Census Geocoder (SOA address)
 special_ed-8370,Y.C.S. GEORGE WASHINGTON SCHOOL,"386 Hudson St., Hackensack NJ 07601",,Bergen,40.865940577755,-74.039096686397,special_ed-8370,US Census Geocoder (SOA address)
@@ -2661,12 +2661,12 @@ special_ed-8210,BANYAN UPPER SCHOOL,"471 Main St., Little Falls, NJ. 07424",,Pas
 special_ed-8269,LARC SCHOOL,1089 creek road Bellmawr NJ 08031,,Camden,39.870392527191,-75.117490409795,special_ed-8269,US Census Geocoder (SOA address)
 special_ed-8320,WINDSOR SCHOOL,"226 Wanaque Ave Pompton Lakes, NJ 07442",,Passaic,41.004771643722,-74.291783645191,special_ed-8320,US Census Geocoder (SOA address)
 special_ed-8202,"ARC OF ESSEX COUNTY STEPPING STONE SCHOOL, THE","6 Kingsbridge Road, Unit 3, Fairfield, NJ 07004",,Essex,40.880374483475,-74.271006232716,special_ed-8202,US Census Geocoder (SOA address)
-special_ed-8268,LAKEVIEW SCHOOL,10 Oak Drive,,Middlesex,40.053189789492,-80.697380400243,special_ed-8268,US Census Geocoder (SOA address)
+special_ed-8268,LAKEVIEW SCHOOL,10 Oak Drive,,Middlesex,,,special_ed-8268,not geocoded
 special_ed-8266,"FEDCAP - 4T (TEACHING, TRAINING, TOWARDS TRANSITION)","8 St Cloud Pl, West Orange, NJ 07052",,Essex,,,special_ed-8266,not geocoded
 special_ed-8287,P.G. CHAMBERS SCHOOL,"15 Halko Drive, Cedar Knolls, NJ 07927",,Morris,40.824042935703,-74.448717328138,special_ed-8287,US Census Geocoder (SOA address)
 special_ed-8244,FELICIAN SCHOOL FOR EXCEPTIONAL CHILDREN,"260 South Main Street, Lodi, N.J. 07644",,Bergen,40.882830639094,-74.083220219294,special_ed-8244,US Census Geocoder (SOA address)
 special_ed-8258,HUNTERDON PREPARATORY SCHOOL,"11 Spencer Lane, Annandale, NJ 08801",,Hunterdon,40.645955869252,-74.859305067513,special_ed-8258,US Census Geocoder (SOA address)
-special_ed-8265,LAKELAND-ANDOVER SCHOOL,20 Jefferson St.,,Sussex,33.39401545239,-84.769265995316,special_ed-8265,US Census Geocoder (SOA address)
+special_ed-8265,LAKELAND-ANDOVER SCHOOL,20 Jefferson St.,,Sussex,,,special_ed-8265,not geocoded
 special_ed-8232,CREATIVE ACHIEVEMENT ACADEMY,1667 E Landis Ave Vineland NJ,,Cumberland,39.484789287881,-74.997728443079,special_ed-8232,US Census Geocoder (SOA address)
 special_ed-8380,BANCROFT EARLY CHILDCARE PROGRAM,"101 Executive Drive, Moorestown, NJ 08057",,Burlington,39.970480634841,-74.98950437493,special_ed-8380,US Census Geocoder (SOA address)
 special_ed-8379,"BANCROFT NEUROHEALTH SCHOOL, MT. LAUREL","311 Walton Avenue, Mount Laurel, NJ 08034",,Burlington,39.957555158457,-74.904257186708,special_ed-8379,US Census Geocoder (SOA address)
@@ -2680,26 +2680,26 @@ special_ed-8381,"BANCROFT NEUROHEALTH PEDIATRIC SCHOOL, VOORHEES","1304 Laurel O
 special_ed-8308,KOHLER ACADEMY - A Bancroft School,"1137 Globe Avenue, Mountainside NJ 07092",,Union,40.679185972413,-74.339468408415,special_ed-8308,US Census Geocoder (SOA address)
 special_ed-8322,"Y.A.L.E. SCHOOL, CHERRY HILL","2127 CHURCH ROAD, CHERRY HILL, NJ 08002",,Camden,39.942701235998,-75.01603350443,special_ed-8322,US Census Geocoder (SOA address)
 special_ed-8254,NEW ROAD SCHOOL OF SOMERSET,"2200 Cottontail lane, Somerset NJ 08873",,Somerset,40.531457053891,-74.549345128261,special_ed-8254,US Census Geocoder (SOA address)
-special_ed-8250,GREEN BROOK ACADEMY,152 VOSSELLER AVENUE,,Somerset,,,special_ed-8250,not geocoded
+special_ed-8250,GREEN BROOK ACADEMY,152 VOSSELLER AVENUE,,Somerset,40.562932620658,-74.540453426094,special_ed-8250,US Census Geocoder (SOA address)
 special_ed-8221,CHILDREN'S CENTER OF MONMOUTH COUNTY,"1115 Green Grove Road, Neptune NJ 07753",,Monmouth,,,special_ed-8221,not geocoded
 special_ed-8296,HAWKSWOOD SCHOOL(FORMERLY SCHOOL FOR CHILDREN),"270 Industrial Way West, Eatontown, NJ 07724",,Monmouth,40.275765754059,-74.053272731804,special_ed-8296,US Census Geocoder (SOA address)
 special_ed-8367,"Y.A.L.E. SCHOOL, WEST - ELLISBURG","11 CONNECTICUT AVE, CHERRY HILL, NJ 08002",,Camden,39.915963420808,-75.019617619911,special_ed-8367,US Census Geocoder (SOA address)
 special_ed-8290,PHOENIX CENTER,"16 Monsignor Owens Place, Nutley, NJ, 07110",,Essex,40.811354799311,-74.148006478985,special_ed-8290,US Census Geocoder (SOA address)
 special_ed-8206,"ALPINE LEARNING GROUP, INC.",777 Paramus Rd.,,Bergen,40.979580062817,-74.088927441346,special_ed-8206,US Census Geocoder (SOA address)
 special_ed-8316,THE TITUSVILLE ACADEMY,"86 River Drive, Titusville NJ 08560-1727",,Mercer,40.304361002554,-74.87704190072,special_ed-8316,US Census Geocoder (SOA address)
-special_ed-8204,ALLEGRO SCHOOL,125 RIDGEDALE AVE,,Morris,,,special_ed-8204,not geocoded
+special_ed-8204,ALLEGRO SCHOOL,125 RIDGEDALE AVE,,Morris,40.814831096297,-74.387239009285,special_ed-8204,US Census Geocoder (SOA address)
 special_ed-8235,DELAWARE VALLEY SCHOOL FOR EXCEPTIONAL CHILDREN,"87 Pearson Drive Hamilton, NJ 08610",,Mercer,40.186817725686,-74.705537153105,special_ed-8235,US Census Geocoder (SOA address)
 special_ed-8251,HAMPTON ACADEMY,56 Chestnut Street Lumberton NJ. 08048,,Burlington,39.966770706019,-74.806558497213,special_ed-8251,US Census Geocoder (SOA address)
 special_ed-8247,GATEWAY SCHOOL,"60 High Street Carteret, NJ 07730",,Middlesex,40.572786581733,-74.223701773757,special_ed-8247,US Census Geocoder (SOA address)
 special_ed-8215,CALAIS SCHOOL,"45 Highland Ave, Whippany, NJ 07981",,Morris,40.82507434981,-74.409831549136,special_ed-8215,US Census Geocoder (SOA address)
 special_ed-8274,MATHENY SCHOOL AND HOSPITAL,65 highland Avenue,,Somerset,,,special_ed-8274,not geocoded
-special_ed-8242,EDUCATIONAL PARTNERSHIP FOR INSTRUCTING CHILDREN,238 North Farview Ave,,Bergen,,,special_ed-8242,not geocoded
+special_ed-8242,EDUCATIONAL PARTNERSHIP FOR INSTRUCTING CHILDREN,238 North Farview Ave,,Bergen,40.935705631167,-74.062749168021,special_ed-8242,US Census Geocoder (SOA address)
 special_ed-8239,"E.C.L.C. OF NEW JERSEY, CHATHAM CAMPUS","21 Lum Avenue, Chatham, NJ 07928",,Morris,40.739901116526,-74.38668805078,special_ed-8239,US Census Geocoder (SOA address)
 special_ed-8354,PINELAND LEARNING CENTER INC,"520 N. 4th Street, Building 1, Vineland NJ 08360",,Cumberland,39.481010670935,-75.029120033587,special_ed-8354,US Census Geocoder (SOA address)
 special_ed-8342,"E.C.L.C. OF NEW JERSEY, HO-HO-KUS CAMPUS","302 N Franklin Tpke, Ho-Ho-Kus, NJ 07423",,Bergen,41.006619831211,-74.116077888927,special_ed-8342,US Census Geocoder (SOA address)
 special_ed-8306,STRANG SCHOOL,"45 Sawmill Road, Alloway NJ 08001",,Salem,39.549552065852,-75.363058161183,special_ed-8306,US Census Geocoder (SOA address)
 special_ed-8270,CROSSROADS ACADEMY (FORMERLY LCEC),"199 Scoles Avenue Clifton, NJ 07012",,Passaic,40.851815152765,-74.153296048175,special_ed-8270,US Census Geocoder (SOA address)
-special_ed-8207,ARCHBISHOP DAMIANO SCHOOL,1143 Delsea Drive,,Gloucester,,,special_ed-8207,not geocoded
+special_ed-8207,ARCHBISHOP DAMIANO SCHOOL,1143 Delsea Drive,,Gloucester,39.674717797683,-75.09617330121,special_ed-8207,US Census Geocoder (SOA address)
 special_ed-8289,NJEDDA ELEMENTARY SCHOOL,1481 Main Ave. Clifton NJ 07011,,Passaic,40.8845894192,-74.149274510098,special_ed-8289,US Census Geocoder (SOA address)
 special_ed-8353,NJEDDA HIGH SCHOOL,"15 Union Ave. Clifton, NJ 07011",,Passaic,40.877007772946,-74.139387294491,special_ed-8353,US Census Geocoder (SOA address)
 special_ed-8301,SOMERSET HILLS LEARNING INSTITUTE,"1810 Burnt Mills Road, Bedminster, NJ 07921",,Somerset,40.644999890892,-74.650877598737,special_ed-8301,US Census Geocoder (SOA address)

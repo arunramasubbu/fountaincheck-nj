@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FountainCheck NJ</title>
+  <meta name="description" content="How FountainCheck NJ checks New Jersey school lead-testing results: methods, accuracy checks, limitations and data downloads.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c5 7 9 11.5 9 16.5A9 9 0 0 1 7 19.5C7 14.5 11 10 16 3z' fill='%231b1320'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c5 7 9 11.5 9 16.5A9 9 0 0 1 7 19.5C7 14.5 11 10 16 3z" fill="#1b1320"/><circle cx="12.5" cy="19" r="2.2" fill="#ffdf4f"/></svg>
+      FountainCheck NJ
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#problem">The problem</a>
+      <a href="./#numbers">The numbers</a>
+      <a class="cta" href="./#explore">Find a school</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="wrap">
+    <h1>Methods &amp; <span class="serif">data</span></h1>
+    <p class="lede">How we built every number on this site, what we couldn&rsquo;t do, and where to download everything.</p>
+
+    <h2>How it works</h2>
+    <ol>
+      <li><b>State data.</b> We download the New Jersey Department of Education&rsquo;s <a href="https://www.nj.gov/education/lead/soa.shtml.shtml">2024&ndash;25 Statement of Assurance (SOA) spreadsheet</a>. Each row is one district, charter school, special-education school or childcare center. It holds a testing date, the number of outlets tested and over 15&nbsp;ppb, a yes/no &ldquo;any exceedances&rdquo; answer, and a link to the posted results. The state does not collect the readings themselves.</li>
+      <li><b>Link check.</b> We request every results link once, like a normal web browser, follow redirects, and record what comes back. Connections that fail are retried once, slowly, before we call them errors. Sites that refuse automated visits are labeled &ldquo;couldn&rsquo;t check&rdquo;, not broken. We don&rsquo;t try to get around them.</li>
+      <li><b>Map.</b> We match each district and charter to the federal <a href="https://nces.ed.gov/programs/edge/Geographic/SchoolLocations">NCES Public School Locations 2024&ndash;25</a> file by county and name, and place every one of its schools on the map. Special-education schools are private, so we locate them from their SOA street address with the <a href="https://geocoding.geo.census.gov/">US Census Geocoder</a>.</li>
+      <li><b>Somerset fountains.</b> For Somerset County we download each district&rsquo;s results documents and extract each outlet&rsquo;s reading. Results like &ldquo;ND&rdquo; or &ldquo;&lt;1&rdquo; are stored as &ldquo;not detected&rdquo; with their qualifier, never as zero. We never guess a number.</li>
+      <li><b>Accuracy check.</b> We compare our extracted counts per school with the district&rsquo;s own counts and publish pass/fail below.</li>
+    </ol>
+
+    <h2 id="stat-links">The link check</h2>
+    <p>K-12 entries only (districts, charters, special-education schools). &ldquo;Doesn&rsquo;t lead straight to results&rdquo; counts links that are missing, broken, failed to load twice, or point only to a homepage. It does not count Google Drive links or sites we couldn&rsquo;t check.</p>
+    <div class="table-scroll"><table id="labelTable"><thead><tr><th>What a parent finds</th><th>Count</th><th>Counted as &ldquo;not straight to results&rdquo;?</th></tr></thead><tbody></tbody></table></div>
+    <p class="small">Links checked <span data-stat="links_checked_utc">—</span> UTC. A link that works for us may break later, and vice versa. A &ldquo;working page&rdquo; means the page loaded. It doesn&rsquo;t prove the page contains current results.</p>
+
+    <h3 style="margin-top:28px">By county</h3>
+    <div class="table-scroll"><table id="countyTable"><thead><tr><th>County</th><th>K-12 entries</th><th>Not straight to results</th><th>%</th><th>Reports that contradict themselves</th></tr></thead><tbody></tbody></table></div>
+
+    <h2 id="stat-contradictions">Reports that contradict themselves</h2>
+    <p>These state records answer &ldquo;No&rdquo; to &ldquo;Any exceedances?&rdquo; while also listing one or more outlets over 15&nbsp;ppb. Both values are copied exactly as they appear in the state spreadsheet. (Five more records do the reverse: &ldquo;Yes&rdquo; with zero outlets. Those are in the full audit file.)</p>
+    <div class="table-scroll"><table id="contraTable"><thead><tr><th>Name</th><th>County</th><th>Outlets tested</th><th>Over 15 ppb</th><th>&ldquo;Any exceedances?&rdquo;</th></tr></thead><tbody></tbody></table></div>
+
+    <h2 id="stat-outlets">Outlets over 15 ppb</h2>
+    <p>The sum of the state spreadsheet&rsquo;s &ldquo;# Exceeded&rdquo; column across K-12 entries that filed a 2024&ndash;25 report (<span data-stat="k12_outlets_over_15">—</span> of <span data-stat="k12_outlets_tested">—</span> outlets tested). Testing dates vary, since NJ&rsquo;s cycle is every three years, and some reports may repeat an earlier test.</p>
+
+    <h2 id="stat-childcare">Childcare centers</h2>
+    <p>The state lists <span data-stat="childcare_listed">—</span> early childcare centers. <span data-stat="childcare_no_submission">—</span> have no submission date and no data in the 2024&ndash;25 spreadsheet. Childcare centers are included in the link check but not on the map.</p>
+
+    <h2 id="stat-map">How schools are matched</h2>
+    <p><span data-stat="schools_mapped">—</span> schools have a map location and a linked state report. Most districts matched by exact name within their county, and the rest by close spelling within the county. One match was checked by hand. Four state entries have no NCES match, and some schools in the NCES file belong to no state entry; those appear with a grey outline. The full match log is in <a href="data/geocode_matches.csv">geocode_matches.csv</a>.</p>
+    <p><b>Important:</b> a district files one report covering all its schools. A red dot means the <em>district</em> reported at least one outlet over 15&nbsp;ppb, not necessarily that building.</p>
+
+    <h2 id="stat-somerset">Somerset County fountain data</h2>
+    <div id="somersetBlock"><p>Extraction is in progress. Until it&rsquo;s done, the Somerset numbers on the homepage show &ldquo;—&rdquo; and no accuracy results are published.</p></div>
+
+    <h2>Limitations</h2>
+    <ul>
+      <li>Results reflect the most recent posted test, not current water quality. Outlets over the action level must be shut off, so results may predate repairs.</li>
+      <li>15&nbsp;ppb is New Jersey&rsquo;s action level, not a safe level. The American Academy of Pediatrics recommends no more than 1&nbsp;ppb from school fountains.</li>
+      <li>For most children, lead paint and dust are larger sources of exposure than water.</li>
+      <li>Fountain-level data covers Somerset County only, for now.</li>
+      <li>The SOA is self-reported by schools. We report what it says, including where it contradicts itself; we can&rsquo;t verify every value.</li>
+      <li>Link checks are a snapshot from one moment. Some sites block automated visitors.</li>
+    </ul>
+
+    <h2>How we used AI</h2>
+    <p>We used Claude, an AI assistant made by Anthropic, to help write the data pipeline and this website, and to read PDF layouts that automatic table extraction couldn&rsquo;t handle. Every value read this way is labeled with its extraction method, linked to its source page, and checked against the district&rsquo;s own counts. Rows a person checked by hand are marked &ldquo;human verified&rdquo; in the data. All headline numbers are computed by code from the files below, not written by AI.</p>
+
+    <h2>Download the data</h2>
+    <ul id="downloads">
+      <li><a href="data/audit.csv">audit.csv</a>: every SOA record with its link-check result (officials&rsquo; names and emails removed)</li>
+      <li><a href="data/audit_summary.csv">audit_summary.csv</a>: link-check totals statewide, by group and by county</li>
+      <li><a href="data/schools_geo.csv">schools_geo.csv</a>: every map pin and the state record it&rsquo;s linked to</li>
+      <li><a href="data/geocode_matches.csv">geocode_matches.csv</a>: how each state record was matched to federal data</li>
+    </ul>
+    <p class="small">Code and instructions to re-run everything are in the project&rsquo;s README.</p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap fine">
+    <a href="./">Home</a>
+    <a href="https://www.nj.gov/education/lead/soa.shtml.shtml">State source data (NJDOE)</a>
+    <a href="https://nces.ed.gov/programs/edge/Geographic/SchoolLocations">School locations (NCES)</a>
+    <span>County outlines: US Census Bureau (via plotly/datasets)</span>
+  </div>
+</footer>
+<script src="js/methods.js"></script>
+</body>
+</html>
