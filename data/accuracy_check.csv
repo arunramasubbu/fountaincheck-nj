@@ -1,0 +1,22 @@
+soa_id,district,soa_outlets_tested,soa_over_15,soa_answer,result,note,our_outlets,our_over_15,our_over_1,our_nondetect,outlet_difference
+district-240,Bedminster Township Public School District (0240),87.0,1.0,YES,not extracted,"results link is 'error', nothing to download",,,,,
+district-350,Bernards Township School District (0350),279.0,9.0,YES,not extracted,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser),,,,,
+district-490,Bound Brook School District (0490),78.0,0.0,NO,matches,,78.0,0.0,9.0,69.0,0.0
+district-510,Branchburg Township School District (0510),109.0,3.0,YES,over-15 count matches; outlet count differs by -1,,108.0,3.0,31.0,75.0,-1.0
+district-555,Bridgewater-Raritan Regional School District (0555),31.0,7.0,YES,not extracted,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser),,,,,
+district-1610,Franklin Township Public School District (1610),381.0,16.0,NO,not extracted,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser),,,,,
+district-1810,Green Brook Township Public School District (1810),50.0,2.0,NO,not extracted,"results link is 'broken_404', nothing to download",,,,,
+district-2170,Hillsborough Township Public School District (2170),512.0,12.0,YES,not extracted,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser),,,,,
+district-3000,Manville School District (3000),63.0,0.0,NO,not extracted,"results link is 'homepage_only', nothing to download",,,,,
+district-3320,Montgomery Township School District (3320),212.0,3.0,NO,over-15 count does not match,,267.0,4.0,89.0,178.0,55.0
+district-3670,North Plainfield School District (3670),97.0,0.0,NO,over-15 count matches; outlet count differs by -10,,87.0,0.0,2.0,84.0,-10.0
+district-4805,Somerset County Educational Services Commission School Distr (4805),29.0,0.0,NO,over-15 count matches; outlet count differs by -2,,27.0,0.0,2.0,24.0,-2.0
+district-4810,Somerset County Vocational and Technical School District (4810),59.0,0.0,NO,over-15 count matches; outlet count differs by -1,,58.0,0.0,10.0,47.0,-1.0
+district-4815,Somerset Hills Regional School District (4815),74.0,0.0,NO,not extracted,"results link is 'homepage_only', nothing to download",,,,,
+district-4820,Somerville Public School District (4820),80.0,0.0,NO,not extracted,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser),,,,,
+district-4850,South Bound Brook Public School District (4850),18.0,0.0,NO,not extracted,"results link is 'homepage_only', nothing to download",,,,,
+district-5470,Warren Township School District (5470),232.0,5.0,YES,not extracted,link opens a '404 Error' page (the server still answers 200 OK),,,,,
+district-5540,Watchung Borough School District (5540),59.0,4.0,YES,over-15 count matches; outlet count differs by -2,,57.0,4.0,29.0,28.0,-2.0
+district-5550,Watchung Hills Regional High School District (5550),72.0,2.0,YES,over-15 count matches; outlet count differs by -2,,70.0,2.0,23.0,47.0,-2.0
+charter-6018,Central Jersey College Prep Charter School (6018),17.0,0.0,,not extracted,"results link is 'broken_404', nothing to download",,,,,
+charter-6081,Thomas Edison EnergySmart Charter School (6081),38.0,0.0,,over-15 count matches; outlet count differs by -19,,19.0,0.0,0.0,19.0,-19.0

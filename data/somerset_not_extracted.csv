@@ -1,0 +1,14 @@
+soa_id,district,document,reason
+district-240,Bedminster Township Public School District (0240),,"results link is 'error', nothing to download"
+district-350,Bernards Township School District (0350),https://www.bernardsboe.com/cms/one.aspx?portalId=3096972&pageId=72079133,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
+district-490,Bound Brook School District (0490),https://files.smartsites.parentsquare.com/9630/water_testing_final_report-241_2.pdf,summary report only (no per-outlet table); used for the accuracy check
+district-555,Bridgewater-Raritan Regional School District (0555),https://www.brrsd.org/departments/facilities,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
+district-1610,Franklin Township Public School District (1610),https://www.franklinboe.org/page/lead-testing-in-ftps-copy,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
+district-1810,Green Brook Township Public School District (1810),https://www.gbtps.org/wp-content/uploads/2025/05/24-0913-Green-Brook-Lead-in-Water-Report.pdf,"results link is 'broken_404', nothing to download"
+district-2170,Hillsborough Township Public School District (2170),https://www.htps.us/documents/services/business-office/water-testing/water-testing-results-2025/826790,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
+district-3000,Manville School District (3000),https://www.manvilleschools.org/,"results link is 'homepage_only', nothing to download"
+district-4815,Somerset Hills Regional School District (4815),https://www.shsd.org/,"results link is 'homepage_only', nothing to download"
+district-4820,Somerville Public School District (4820),https://www.somervilleschools.org/documents/boe/board-of-education/lead-test/lead-test-12%2F2024/768464,site shows an automated 'Client Challenge' bot check; we don't bypass it (opens in a normal browser)
+district-4850,South Bound Brook Public School District (4850),https://www.southboundbrookk8.org/,"results link is 'homepage_only', nothing to download"
+district-5470,Warren Township School District (5470),https://www.warrentboe.org/pdf/Water-Testing-In-Our-Schools/December%202024/December%2010/,link opens a '404 Error' page (the server still answers 200 OK)
+charter-6018,Central Jersey College Prep Charter School (6018),https://www.cjcollegeprep.org/media/attachments/2025/08/14/cjcp-lead-water-testing-april-2025.pdf,"results link is 'broken_404', nothing to download"
