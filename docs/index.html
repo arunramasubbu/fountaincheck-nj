@@ -58,6 +58,7 @@
           <button class="btn" type="submit">Find</button>
           <ul class="suggest" id="heroSuggest" role="listbox" hidden></ul>
         </form>
+        <p class="hero-map"><a class="btn hero-map-btn" href="map.html">Open the map of every NJ school</a></p>
         <p class="small" style="margin-top:14px">Results reflect the most recent posted test, not current water quality.</p>
       </div>
 
@@ -116,35 +117,24 @@
   </section>
 
   <!-- Our solution -->
-  <section class="block bg-sage" aria-labelledby="solution-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="solution-h">So we <span class="serif accent">checked.</span></h2>
-        <p class="lede" data-reveal>We opened every results link schools gave the state, put the schools on one map, and started reading the fountain-by-fountain results that districts post as PDFs.</p>
+  <section class="block bg-sage solution" aria-labelledby="solution-h">
+    <div class="wrap sol-grid">
+      <div class="sol-text">
+        <p class="kicker">Our solution</p>
+        <h2 id="solution-h">One map. <span class="serif accent">Every school.</span></h2>
+        <p class="sol-claim">FountainCheck NJ puts every school&rsquo;s lead test results on one searchable map, so anyone can find, compare and check them in seconds.</p>
+        <ol class="sol-steps">
+          <li><b>We opened every link.</b> All <span data-stat="soa_rows_total">1,333</span> records schools sent the state, and wrote down what a parent would actually find. <a href="methods.html#stat-links">How we checked</a></li>
+          <li><b>We put <span data-stat="schools_mapped">2,605</span> schools on one map,</b> each with its district&rsquo;s latest state report. <a href="methods.html#stat-map">How we matched them</a></li>
+          <li><b>We read the PDFs.</b> In Somerset County we pulled <span id="somersetMeta"><span data-stat="somerset_fountains">771</span> readings from <span data-stat="somerset_districts_extracted">9</span> of <span data-stat="somerset_districts_total">21</span> districts</span>, each linked to its page. <a href="methods.html#stat-somerset">What we could read</a></li>
+        </ol>
+        <p class="small">The map makes results findable and checkable. It doesn&rsquo;t remove lead, and it shows the most recent posted test, not today&rsquo;s water.</p>
       </div>
-      <div class="cards">
-        <article class="card on-blue">
-          <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 26a7 7 0 0 0 10 0l6-6a7 7 0 0 0-10-10l-2 2"/><path d="M26 18a7 7 0 0 0-10 0l-6 6a7 7 0 0 0 10 10l2-2"/></svg>
-          <h3>Statewide link check</h3>
-          <p>We opened every results link schools gave the state and recorded what a parent would actually find: results, a homepage, or an error.</p>
-          <span class="meta" data-needs="soa_rows_total"><span data-stat="soa_rows_total">1,333</span> state records checked</span>
-          <a class="btn light" href="methods.html#stat-links" style="align-self:flex-start">How we checked</a>
-        </article>
-        <article class="card on-green">
-          <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6h14l8 8v24H12z"/><path d="M26 6v8h8"/><path d="M17 24h12M17 30h8"/></svg>
-          <h3>Fountain-level data</h3>
-          <p>For Somerset County, we pull every fountain&rsquo;s reading out of district PDFs, then check our counts against the district&rsquo;s own.</p>
-          <span class="meta" id="somersetMeta">Somerset County</span>
-          <a class="btn light" href="methods.html#stat-somerset" style="align-self:flex-start">See the results</a>
-        </article>
-        <article class="card bg-white" style="border-color:var(--line)">
-          <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#1B4079" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 38s-11-10-11-19a11 11 0 0 1 22 0c0 9-11 19-11 19z"/><circle cx="22" cy="19" r="4"/></svg>
-          <h3>One searchable map</h3>
-          <p>All <span data-stat="nces_public_schools">2,575</span> public schools in the federal school directory, plus special-education schools, each with its district&rsquo;s latest state report where we found one.</p>
-          <span class="meta" data-needs="schools_mapped"><span data-stat="schools_mapped">2,605</span> schools mapped with a state report</span>
-          <a class="btn" href="map.html" style="align-self:flex-start">Open the map</a>
-        </article>
-      </div>
+      <a class="sol-map" href="map.html" aria-label="Open the map and find your school">
+        <img src="img/map-preview.jpg" width="640" height="640" loading="lazy" alt="Map of New Jersey covered in school dots: red where the district reported outlets over 15 ppb, blue where it reported none, white where no report was found.">
+        <span class="btn big-btn">Find your school</span>
+        <span class="map-credit">Map data &copy; OpenStreetMap contributors</span>
+      </a>
     </div>
   </section>
 
@@ -212,6 +202,7 @@
 <footer class="foot">
   <div class="wrap">
     <a class="brand" href="./"><img src="img/logo.svg" alt="" width="46" height="46">FountainCheck NJ</a>
+    <a class="link foot-map" href="map.html">Find your school on the map</a>
     <a class="link" href="methods.html">Methods &amp; Data</a>
   </div>
 </footer>
