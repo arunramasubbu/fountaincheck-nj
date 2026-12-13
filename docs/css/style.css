@@ -514,3 +514,13 @@ html.arrive .wipe { transform: none; animation: wipeOut .5s .05s cubic-bezier(.7
 .s2018 .nt path { fill: #b9c0cb; }
 .s2018.play .nt path { animation: gray .5s var(--d) ease-out both; }
 @keyframes gray { from { fill: #1b4079; } to { fill: #b9c0cb; } }
+
+/* Today scene, full size: logo sweeps the pile, then the map appears */
+.viz-today .sweep, .viz-today .mapimg { opacity: 0; }
+.viz-today.done .mapimg { opacity: 1; }
+.viz-today.play .sweep { animation: sweep 1.3s 1.1s cubic-bezier(.5,0,.3,1) both; }
+.viz-today.play .mapimg { animation: rowIn .7s 2.9s ease-out both; }
+@keyframes sweep { 0% { opacity: 0; transform: translate(-30px, 70px) scale(1.6); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(190px, 70px) scale(1.6) rotate(360deg); } }
+.our-solution { margin-top: var(--s4); padding: var(--s4) var(--s5); border: 1.5px solid var(--green); border-radius: 16px; background: #fff; }
+.our-solution p { margin: 0 0 var(--s3); font-size: 1.1rem; }
+.big-btn { font-size: 1.1rem; padding: 15px 28px; }
